@@ -35,6 +35,18 @@ spring:
                 redis-rate-limiter.replenishRate: 5
                 redis-rate-limiter.burstCapacity: 5
                 redis-rate-limiter.requestedTokens: 1
+        - id: orders
+          uri: ${ORDER_URL:http://localhost:8083}
+          predicates:
+            - Path=/api/orders/**
+          filters:
+            - StripPrefix=1
+        - id: payments
+          uri: ${PAYMENT_URL:http://localhost:8084}
+          predicates:
+            - Path=/api/payments/**
+          filters:
+            - StripPrefix=1
 management:
   endpoints:
     web:

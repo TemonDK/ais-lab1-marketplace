@@ -2,8 +2,14 @@ name: Lab 2 integration and evidence
 on:
   push:
     branches: [main]
-    paths-ignore:
-      - README.md
+    paths:
+      - '.github/workflows/lab2.yml'
+      - 'src/catalog-service/**'
+      - 'src/cart-service/**'
+      - 'docs/api/**'
+      - 'tests/pact/**'
+      - 'tests/test-api.sh'
+      - 'tests/rate-limit-demo.sh'
   workflow_dispatch:
 permissions:
   contents: write
@@ -44,7 +50,7 @@ jobs:
           mvn -B -ntp -pl src/catalog-service test | tee evidence/pact-provider-verification.log
       - name: Start Docker Compose
         run: |
-          docker compose up -d --build
+          docker compose up -d --build catalog-db cart-db redis catalog-service cart-service api-gateway
           for attempt in $(seq 1 120); do
             if curl -fsS http://localhost:8080/actuator/health >/dev/null; then break; fi
             sleep 2

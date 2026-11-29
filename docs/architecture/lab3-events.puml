@@ -1,0 +1,34 @@
+@startuml
+title ЛР № 3 — фактический исполняемый поток заказа
+autonumber
+actor Покупатель
+participant "API Gateway" as Gateway
+participant "Order Service" as Order
+database "Orders + outbox\nPostgreSQL" as OrdersDB
+queue "Kafka KRaft\norder-created (RF=3, minISR=2)" as Kafka
+participant "Schema Registry\nBACKWARD" as Registry
+participant "Payment Service" as Payment
+database "Payment DB\nUNIQUE(order_id)" as PaymentsDB
+
+Покупатель -> Gateway: POST /api/orders
+Gateway -> Order: POST /orders
+Order -> OrdersDB: Одна транзакция: заказ + outbox
+OrdersDB --> Order: COMMIT
+Order --> Gateway: 201 + orderId
+Gateway --> Покупатель: 201 Created
+loop Каждые 500 мс, если событие ожидает отправки
+  Order -> OrdersDB: SELECT FOR UPDATE SKIP LOCKED
+  Order -> Registry: Проверка ID схемы Avro (serializer)
+  Order -> Kafka: OrderCreatedEvent (Avro, acks=all)
+  Kafka --> Order: ACK от ISR
+  Order -> OrdersDB: Пометить outbox отправленным
+end
+Kafka -> Payment: Событие из payment-group
+Payment -> PaymentsDB: INSERT ... ON CONFLICT DO NOTHING
+PaymentsDB --> Payment: Создана 1 запись / уже обработано
+Payment -> Kafka: Commit offset после DB
+note over Payment,PaymentsDB
+  Replay безопасен: повтор события даёт REPLAY_SKIP.
+  Реального списания денег нет.
+end note
+@enduml

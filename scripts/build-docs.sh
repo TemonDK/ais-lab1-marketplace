@@ -25,4 +25,8 @@ java -jar "$jar" -failfast2 -tsvg -charset UTF-8 \
 for name in system-context containers context-map; do
     test -s "$root/evidence/$name.svg"
 done
-echo 'Generated three SVG diagrams in evidence/'
+mkdir -p "$root/evidence/lab3"
+java -jar "$jar" -failfast2 -tsvg -charset UTF-8 \
+    -o "$root/evidence/lab3" "$root/docs/architecture/lab3-events.puml"
+test -s "$root/evidence/lab3/lab3-events.svg"
+echo 'Generated three architecture SVGs and one Lab 3 event SVG.'

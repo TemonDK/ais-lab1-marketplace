@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "OrderCreatedEvent",
+  "namespace": "edu.temondk.events",
+  "doc": "Заказ сохранён; данные фиксируются в момент создания. Сумма в копейках, без ошибок double.",
+  "fields": [
+    {"name": "orderId", "type": "string"},
+    {"name": "buyerId", "type": "string"},
+    {"name": "amountCents", "type": "long"},
+    {"name": "currency", "type": "string", "default": "RUB"},
+    {"name": "occurredAt", "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

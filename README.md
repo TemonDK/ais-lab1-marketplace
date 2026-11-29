@@ -160,7 +160,7 @@ make lint
 | Consumer | Cart Service | Spring Boot 3, PostgreSQL; HTTP/REST запрос карточки товара в Catalog при добавлении позиции. |
 | Общий вход | API Gateway | Spring Cloud Gateway, Redis Token Bucket, 5 запросов/сек на IP и маршрут. |
 
-Пара `Cart → Catalog` уже показана на диаграмме контейнеров ЛР № 1. Это учебный исполняемый срез архитектуры: Ordering, Payment, Inventory, Fulfillment и Kafka пока остаются проектными частями. Redis этого среза хранит только счетчики квот шлюза; предусмотренный в полной архитектуре кэш каталога еще не реализован. Ни на одном сервисе нет опубликованного наружу порта; публичный вход только на шлюзе `:8080`.
+Пара `Cart → Catalog` уже показана на диаграмме контейнеров ЛР № 1. На этапе ЛР № 2 это был учебный исполняемый срез: Ordering, Payment, Inventory, Fulfillment и Kafka тогда оставались проектными частями. Redis этого среза хранит только счетчики квот шлюза; предусмотренный в полной архитектуре кэш каталога еще не реализован. Для бизнес API публичный вход только на шлюзе `:8080`; в ЛР № 3 отдельно опубликованы учебные порты Kafka, Schema Registry и Kafka UI.
 
 ### Контракт и границы данных
 
@@ -185,3 +185,48 @@ make down
 Отдельные JUnit-тесты проверяют бизнес-отказы Cart без записи в БД, а интеграционные тесты Catalog с PostgreSQL проверяют создание товара, обновление, отказ 422, ошибки 400 и 404. Для Pact consumer-тест использует HTTP-клиент Cart с Pact Mock Server и формирует `cart-service-catalog-service.json`; provider-тест поднимает **настоящий Catalog Service** и сверяет его ответы с этим файлом (предусловия `product SKU-123 exists` и `product SKU-OFF is inactive`); проверяются успешный ответ 200 и доменный отказ 422. Команда `make pact` требует Maven, JDK 21 и запущенную локальную PostgreSQL Catalog на `localhost:5433`. В GitHub Actions тест запускается с отдельным PostgreSQL, затем проверяется Docker Compose. Логи сохраняются как `evidence/pact-consumer-test.log`, `pact-provider-verification.log`, `test-api-run.log`, `rate-limit-demo-run.log`, `docker-compose-ps.log`. В `evidence/rate-limit-demo-github.jpg` приложен настоящий снимок опубликованного журнала с ответами HTTP 429. Метка `lab1-complete` фиксирует принятую ЛР № 1; `lab2-complete` отмечает первый законченный вариант ЛР № 2, а `lab2-verified` указывает на проверенный код и логи до добавления снимка.
 
 **Вывод:** синхронный контракт Catalog → Cart позволяет добавлять в корзину только существующий активный товар, сохраняя собственный снимок его цены. Шлюз отделяет внешний трафик от сервисов и ограничивает нагрузку, а Pact проверяет совместимость реальных HTTP ответов с ожиданиями клиента.
+
+## Лабораторная работа № 3. События заказов и отказоустойчивость Kafka
+
+**Студент:** Кузьмин Артём Дмитриевич, ДИФ-15. **Цель:** передавать факт создания заказа как типизированное событие Avro, выдерживать отказ одного брокера и безопасно перечитывать историю.
+
+ЛР № 2 реализовала синхронную пару Cart → Catalog. В ЛР № 3 добавлена пара **Order Service → Payment Service** из модели ЛР № 1: именно для неё в задании предусмотрено событийное оформление. Рабочий пример ЛР № 2 и его Pact-тесты сохранены. Прямого REST-вызова Order → Payment нет; Order Service не ожидает результата обработки события. Остальные компоненты полной модели (резервирование, реальный провайдер платежей, Fulfillment) здесь по-прежнему не исполняются.
+
+Редактируемая [диаграмма событийного потока](docs/architecture/lab3-events.puml) и её [SVG-версия](evidence/lab3/lab3-events.svg) фиксируют порядок записи в outbox, отправки Avro и обработки Payment. Диаграмма контейнеров ЛР № 1 описывает целевую полную систему, а эта схема показывает реализованный срез ЛР № 3.
+
+```mermaid
+flowchart LR
+  API["API Gateway"] --> O["Order Service"]
+  O --> DB["Orders + outbox, PostgreSQL"]
+  O --> K["Kafka, 3 брокера"]
+  K --> P["Payment Service"]
+  P --> PD["Payment DB, PostgreSQL"]
+  SR["Schema Registry: Avro, BACKWARD"] -. "контракт" .-> K
+```
+
+### Состав и гарантии
+
+- `kafka-1`, `kafka-2`, `kafka-3` образуют один KRaft-кворум в учебном combined mode, с раздельными постоянными томами. Топик `order-created` создаётся автоматически: одна партиция, **replication factor 3**, **min.insync.replicas 2**. Kafka UI доступен на `http://localhost:8085`, Schema Registry на `http://localhost:8081`. Порты брокеров для локальной диагностики: `9091`, `9092`, `9093`.
+- [`OrderCreatedEvent.avsc`](docs/schema/OrderCreatedEvent.avsc) определяет `orderId`, `buyerId`, `amountCents`, `currency`, `occurredAt` (`timestamp-millis`). Сумма целочисленная в копейках, чтобы избежать ошибок округления `double`. Maven генерирует типизированные Java-классы из этой схемы для обоих сервисов. Контракт регистрируется как `order-created-value` с политикой `BACKWARD` **до** запуска Producer и Consumer.
+- `POST /api/orders` принимает JSON `{"buyerId":"buyer-001","amountCents":12550}` и возвращает `201` с `orderId`. Одна транзакция PostgreSQL сохраняет заказ и запись outbox. Отдельный издатель посылает Avro в Kafka (`acks=all`, `enable.idempotence=true`) и помечает outbox после подтверждения брокера. При обрыве связи запись остаётся для повтора.
+- Payment Service читает `order-created` в группе `payment-group` с Avro-десериализатором. В учебной Payment DB он фиксирует **одну** условную запись на `orderId` (`PRIMARY KEY`, `ON CONFLICT DO NOTHING`), затем подтверждает offset. Это модель учёта, **без реального списания денег**. `GET /api/payments/{orderId}` читает запись, `GET /api/payments/stats` возвращает их число. Повтор после сбоя издателя или Replay пишет `REPLAY_SKIP`, но новую запись не создаёт.
+
+Идемпотентность Kafka Producer сама по себе не обеспечивает сквозную гарантию exactly-once в PostgreSQL. Здесь устойчивость достигается сочетанием outbox, подтверждённой записи в Kafka, ручного commit offset после фиксации данных и уникального ключа `orderId`. При потере двух брокеров запись с `min.insync.replicas=2` остановится, и outbox дождётся восстановления. Combined mode подходит для лабораторной эмуляции, а не для настоящего production-кластера на трёх физических машинах.
+
+### Запуск и проверка
+
+Нужны Linux/WSL2/macOS, Docker Engine с Compose, `make`, `curl` и Python 3; для всего набора контейнеров желательно не менее 8 ГБ свободной памяти. Из корня репозитория:
+
+```bash
+make deploy          # docker compose up -d --build, вместе с созданием топика и регистрацией схемы
+make verify-cluster  # RF=3, ISR=3, minISR=2, реестр схем, Kafka UI
+make chaos           # генератор → SIGKILL брокера-лидера → ISR=2 → восстановление → Replay
+make logs            # общий журнал Order Service и Payment Service (Ctrl+C для выхода)
+make down            # остановка с сохранением томов и истории
+```
+
+`make load` отдельно создаёт 80 заказов. `make replay` отдельно останавливает Payment, сбрасывает offset `payment-group` на earliest, запускает сервис и сверяет число записей до и после. `make chaos` выполняет этот же replay в конце сценария. Тест может занять несколько минут: ждите строк `CHAOS_OK` и `REPLAY_OK`. Скрипт убивает текущего лидера партиции через `SIGKILL`, а не предполагает, что лидером всегда будет `kafka-2`. Во время сбоя `verify-cluster.sh 2` проверяет сокращение ISR до двух узлов, после восстановления `verify-cluster.sh 3` подтверждает возвращение всех трёх. Созданные заказы и запись о платеже учитываются численно, логирование без ручного поиска контейнеров.
+
+Результаты фактического прогона публикуются в [`evidence/lab3/`](evidence/lab3/): `cluster-before.log`, `after-failure.log`, `recovered.log`, `chaos-replay.log`, `load.log`, `offset-reset.log`, `replay.log`, `processing.log`, `docker-compose-ps.log`. Сгенерированные логи CI показывают команды и итоги без придуманных результатов. Контрольная метка `lab3-complete` создаётся только после успешного сценария в GitHub Actions. Ссылка для сдачи: актуальная ветка `main` этого репозитория.
+
+**Вывод:** сервис заказа может принять заказ и пережить краткий отказ Kafka без потери записи для отправки. Репликация с ISR не меньше двух сохраняет подтверждённые события при падении одного брокера; повторное чтение старых событий не удваивает условные записи Payment.

@@ -1,0 +1,74 @@
+name: Lab 3 Kafka fault tolerance and replay
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lab3.yml'
+      - 'docker-compose.yml'
+      - 'src/order-service/**'
+      - 'src/payment-service/**'
+      - 'src/api-gateway/**'
+      - 'docs/schema/**'
+      - 'scripts/lab3/**'
+      - 'tests/load/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      COMPOSE_PARALLEL_LIMIT: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Compile Avro records and both services
+        run: mvn -B -ntp -pl src/order-service,src/payment-service test
+      - name: Launch complete system
+        run: |
+          docker compose up -d --build
+          for attempt in $(seq 1 120); do
+            if curl -fsS http://localhost:8080/actuator/health >/dev/null && \
+               curl -fsS http://localhost:8080/api/payments/stats >/dev/null; then break; fi
+            sleep 3
+          done
+          curl -fsS http://localhost:8080/api/payments/stats
+          docker compose ps
+      - name: Verify replication, schema, chaos and replay
+        run: |
+          set -o pipefail
+          mkdir -p evidence/lab3
+          bash scripts/lab3/verify-cluster.sh 3 | tee evidence/lab3/cluster-before.log
+          bash scripts/lab3/chaos-replay.sh | tee evidence/lab3/chaos-replay.log
+      - name: Publish actual evidence and annotated checkpoint
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/lab3/*.log evidence/lab3/*.png
+          if ! git diff --cached --quiet; then
+            git commit -m 'test(lab3): логи отказа брокера и Replay [skip ci]'
+            git push origin HEAD:main
+          fi
+          if ! git rev-parse lab3-complete >/dev/null 2>&1; then
+            git tag -a lab3-complete -m 'Лабораторная работа №3: проверенная событийная архитектура'
+            git push origin lab3-complete
+          fi
+      - name: Failure diagnostics
+        if: failure()
+        run: docker compose logs --tail=150 > lab3-failure.log || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab3-diagnostics
+          path: |
+            evidence/lab3/
+            lab3-failure.log
+          if-no-files-found: ignore

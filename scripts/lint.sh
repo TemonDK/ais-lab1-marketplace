@@ -20,12 +20,14 @@ cmp "$work/marketplace_ContextMap.puml" "$root/docs/architecture/context-map.pum
 java -jar "$jar" -failfast2 -checkonly -charset UTF-8 \
     "$root/docs/architecture/system-context.puml" \
     "$root/docs/architecture/containers.puml" \
-    "$root/docs/architecture/context-map.puml"
+    "$root/docs/architecture/context-map.puml" \
+    "$root/docs/architecture/lab3-events.puml"
 
 java -jar "$jar" -failfast2 -tsvg -charset UTF-8 -o "$work" \
     "$root/docs/architecture/system-context.puml" \
     "$root/docs/architecture/containers.puml" \
-    "$root/docs/architecture/context-map.puml"
+    "$root/docs/architecture/context-map.puml" \
+    "$root/docs/architecture/lab3-events.puml"
 
 # SVG element IDs may vary between Graphviz/PlantUML versions. Check that both
 # the newly rendered diagrams and the committed evidence are well-formed SVG.
@@ -45,4 +47,13 @@ for directory in map(Path, sys.argv[1:]):
         except (OSError, ET.ParseError, ValueError) as error:
             raise SystemExit(f"Invalid SVG {path}: {error}") from error
 print("CML, PlantUML and SVG XML are valid; Context Map source is in sync.")
+PY
+python3 - "$work" "$root/evidence/lab3" <<'PY'
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+for path in (Path(sys.argv[1]) / 'lab3-events.svg', Path(sys.argv[2]) / 'lab3-events.svg'):
+    root = ET.parse(path).getroot()
+    assert root.tag == '{http://www.w3.org/2000/svg}svg', path
+print('Lab 3 event diagram is valid SVG.')
 PY
