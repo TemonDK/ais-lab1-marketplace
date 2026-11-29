@@ -48,6 +48,11 @@ jobs:
           mkdir -p evidence/lab3
           bash scripts/lab3/verify-cluster.sh 3 | tee evidence/lab3/cluster-before.log
           bash scripts/lab3/chaos-replay.sh | tee evidence/lab3/chaos-replay.log
+      - name: Capture actual Payment terminal after replay
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xterm xvfb imagemagick fonts-dejavu-core
+          bash scripts/lab3/capture-terminal.sh
       - name: Publish actual evidence and annotated checkpoint
         run: |
           git config user.name "github-actions[bot]"

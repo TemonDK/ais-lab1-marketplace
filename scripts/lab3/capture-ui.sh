@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 name="${1:?Screenshot name required}"
-page="${2:-topics/order-created}"
+page="${2:-all-topics/order-created}"
 case "$name" in *[!a-z0-9-]*|'') exit 2;; esac
 mkdir -p evidence/lab3
 browser="$(command -v google-chrome || command -v chromium)"

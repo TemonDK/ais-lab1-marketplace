@@ -23,7 +23,7 @@ public class PaymentController {
 
   @GetMapping("/{orderId}")
   public Map<String, Object> get(@PathVariable UUID orderId) {
-    return db.query("select amount_cents,currency from payment_records where order_id=?",
+    return db.query("select amount_cents,currency from payment_records where order_id=?::uuid",
       (rs, n) -> Map.<String, Object>of("orderId", orderId.toString(),
         "amountCents", rs.getLong(1), "currency", rs.getString(2), "status", "RECORDED"),
       orderId.toString()).stream().findFirst().orElseThrow(

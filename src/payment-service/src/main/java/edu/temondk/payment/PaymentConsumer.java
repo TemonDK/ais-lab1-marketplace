@@ -21,7 +21,7 @@ public class PaymentConsumer {
     OrderCreatedEvent event = record.value();
     // A local ledger, not a call to a real bank. The primary key makes replay harmless.
     int inserted = db.update("insert into payment_records(order_id,amount_cents,currency) " +
-        "values (?,?,?) on conflict (order_id) do nothing",
+        "values (?::uuid,?,?) on conflict (order_id) do nothing",
       event.getOrderId(), event.getAmountCents(), event.getCurrency());
     if (inserted == 1) {
       log.info("PAYMENT_RECORDED orderId={} amountCents={} offset={}",

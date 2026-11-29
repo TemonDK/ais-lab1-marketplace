@@ -33,16 +33,16 @@ public class OrderController {
   @ResponseStatus(HttpStatus.CREATED)
   public Map<String, Object> create(@Valid @RequestBody CreateOrder input) {
     String orderId = UUID.randomUUID().toString();
-    db.update("insert into orders(order_id,buyer_id,amount_cents) values (?,?,?)",
+    db.update("insert into orders(order_id,buyer_id,amount_cents) values (?::uuid,?,?)",
       orderId, input.buyerId(), input.amountCents());
-    db.update("insert into order_outbox(order_id,buyer_id,amount_cents) values (?,?,?)",
+    db.update("insert into order_outbox(order_id,buyer_id,amount_cents) values (?::uuid,?,?)",
       orderId, input.buyerId(), input.amountCents());
     return Map.of("orderId", orderId, "status", "CREATED", "amountCents", input.amountCents());
   }
 
   @GetMapping("/{orderId}")
   public Map<String, Object> get(@PathVariable UUID orderId) {
-    return db.query("select buyer_id,amount_cents from orders where order_id=?",
+    return db.query("select buyer_id,amount_cents from orders where order_id=?::uuid",
       (rs, row) -> Map.<String, Object>of("orderId", orderId.toString(),
         "buyerId", rs.getString(1), "amountCents", rs.getLong(2), "status", "CREATED"),
       orderId.toString()).stream().findFirst().orElseThrow(
