@@ -57,7 +57,10 @@ public class OutboxPublisher {
         if (!Boolean.TRUE.equals(sent)) return;
       } catch (Exception ex) {
         // The DB transaction rolls back. The same outbox row is retried after recovery.
-        log.warn("OUTBOX_RETRY Kafka unavailable; event remains in PostgreSQL: {}", ex.toString());
+        Throwable root = ex;
+        while (root.getCause() != null) root = root.getCause();
+        log.warn("OUTBOX_RETRY event remains in PostgreSQL: {}: {}",
+          root.getClass().getSimpleName(), root.getMessage());
         return;
       }
     }

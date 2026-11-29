@@ -21,7 +21,7 @@ spring:
         delivery.timeout.ms: 20000
         request.timeout.ms: 10000
         schema.registry.url: ${SCHEMA_REGISTRY_URL:http://localhost:8081}
-        auto.register.schemas: false
+        auto.register.schemas: true
 management:
   endpoints:
     web:
