@@ -55,6 +55,8 @@ jobs:
           git add evidence/lab3/*.log evidence/lab3/*.png
           if ! git diff --cached --quiet; then
             git commit -m 'test(lab3): логи отказа брокера и Replay [skip ci]'
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
           if ! git rev-parse lab3-complete >/dev/null 2>&1; then

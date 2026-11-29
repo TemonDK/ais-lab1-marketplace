@@ -34,7 +34,7 @@ url='http://localhost:8081'
 read=lambda path:json.load(urllib.request.urlopen(url+path,timeout=10))
 schema=read('/subjects/order-created-value/versions/latest')
 compat=read('/config/order-created-value')
-assert schema['schemaType']=='AVRO',schema
+assert schema.get('schemaType','AVRO')=='AVRO',schema
 assert compat['compatibilityLevel']=='BACKWARD',compat
 print(f"SCHEMA_OK subject=order-created-value id={schema['id']} compatibility=BACKWARD")
 PY
