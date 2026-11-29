@@ -38,5 +38,15 @@ assert schema.get('schemaType','AVRO')=='AVRO',schema
 assert compat['compatibilityLevel']=='BACKWARD',compat
 print(f"SCHEMA_OK subject=order-created-value id={schema['id']} compatibility=BACKWARD")
 PY
-curl -fsSL --max-time 10 http://localhost:8085/ -o /dev/null
+ui_ready=0
+for attempt in $(seq 1 30); do
+  if curl -fsSL --max-time 10 http://localhost:8085/ -o /dev/null 2>/dev/null && \
+     curl -fsSL --max-time 10 http://localhost:8085/api/clusters/marketplace/topics/order-created \
+       -o /dev/null 2>/dev/null; then
+    ui_ready=1
+    break
+  fi
+  sleep 2
+done
+test "$ui_ready" -eq 1
 echo 'KAFKA_UI_OK http://localhost:8085/'
