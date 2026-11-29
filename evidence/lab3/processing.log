@@ -1,0 +1,587 @@
+payment-service-1  | Picked up JAVA_TOOL_OPTIONS: -Xmx256m
+payment-service-1  | 
+payment-service-1  |   .   ____          _            __ _ _
+payment-service-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+payment-service-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+payment-service-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+payment-service-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+payment-service-1  |  =========|_|==============|___/=/_/_/_/
+payment-service-1  | 
+payment-service-1  |  :: Spring Boot ::               (v3.4.13)
+payment-service-1  | 
+payment-service-1  | 2026-11-29T20:46:21.141Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Starting PaymentApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by root in /app)
+payment-service-1  | 2026-11-29T20:46:21.153Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : No active profile set, falling back to 1 default profile: "default"
+payment-service-1  | 2026-11-29T20:46:26.707Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+payment-service-1  | 2026-11-29T20:46:26.752Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+payment-service-1  | 2026-11-29T20:46:26.756Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+payment-service-1  | 2026-11-29T20:46:26.829Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+payment-service-1  | 2026-11-29T20:46:26.832Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5242 ms
+payment-service-1  | 2026-11-29T20:46:27.498Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+payment-service-1  | 2026-11-29T20:46:28.326Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@e5c2463
+payment-service-1  | 2026-11-29T20:46:28.330Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+payment-service-1  | 2026-11-29T20:46:30.498Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+payment-service-1  | 2026-11-29T20:46:30.965Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+payment-service-1  | 2026-11-29T20:46:31.041Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+payment-service-1  | 	allow.auto.create.topics = true
+payment-service-1  | 	auto.commit.interval.ms = 5000
+payment-service-1  | 	auto.include.jmx.reporter = true
+payment-service-1  | 	auto.offset.reset = earliest
+payment-service-1  | 	bootstrap.servers = [kafka-1:29092, kafka-2:29092, kafka-3:29092]
+payment-service-1  | 	check.crcs = true
+payment-service-1  | 	client.dns.lookup = use_all_dns_ips
+payment-service-1  | 	client.id = consumer-payment-group-1
+payment-service-1  | 	client.rack = 
+payment-service-1  | 	connections.max.idle.ms = 540000
+payment-service-1  | 	default.api.timeout.ms = 60000
+payment-service-1  | 	enable.auto.commit = false
+payment-service-1  | 	enable.metrics.push = true
+payment-service-1  | 	exclude.internal.topics = true
+payment-service-1  | 	fetch.max.bytes = 52428800
+payment-service-1  | 	fetch.max.wait.ms = 500
+payment-service-1  | 	fetch.min.bytes = 1
+payment-service-1  | 	group.id = payment-group
+payment-service-1  | 	group.instance.id = null
+payment-service-1  | 	group.protocol = classic
+payment-service-1  | 	group.remote.assignor = null
+payment-service-1  | 	heartbeat.interval.ms = 3000
+payment-service-1  | 	interceptor.classes = []
+payment-service-1  | 	internal.leave.group.on.close = true
+payment-service-1  | 	internal.throw.on.fetch.stable.offset.unsupported = false
+payment-service-1  | 	isolation.level = read_uncommitted
+payment-service-1  | 	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+payment-service-1  | 	max.partition.fetch.bytes = 1048576
+payment-service-1  | 	max.poll.interval.ms = 300000
+payment-service-1  | 	max.poll.records = 500
+payment-service-1  | 	metadata.max.age.ms = 300000
+payment-service-1  | 	metadata.recovery.strategy = none
+payment-service-1  | 	metric.reporters = []
+payment-service-1  | 	metrics.num.samples = 2
+payment-service-1  | 	metrics.recording.level = INFO
+payment-service-1  | 	metrics.sample.window.ms = 30000
+payment-service-1  | 	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+payment-service-1  | 	receive.buffer.bytes = 65536
+payment-service-1  | 	reconnect.backoff.max.ms = 1000
+payment-service-1  | 	reconnect.backoff.ms = 50
+payment-service-1  | 	request.timeout.ms = 30000
+payment-service-1  | 	retry.backoff.max.ms = 1000
+payment-service-1  | 	retry.backoff.ms = 100
+payment-service-1  | 	sasl.client.callback.handler.class = null
+payment-service-1  | 	sasl.jaas.config = null
+payment-service-1  | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+payment-service-1  | 	sasl.kerberos.min.time.before.relogin = 60000
+payment-service-1  | 	sasl.kerberos.service.name = null
+payment-service-1  | 	sasl.kerberos.ticket.renew.jitter = 0.05
+payment-service-1  | 	sasl.kerberos.ticket.renew.window.factor = 0.8
+payment-service-1  | 	sasl.login.callback.handler.class = null
+payment-service-1  | 	sasl.login.class = null
+payment-service-1  | 	sasl.login.connect.timeout.ms = null
+payment-service-1  | 	sasl.login.read.timeout.ms = null
+payment-service-1  | 	sasl.login.refresh.buffer.seconds = 300
+payment-service-1  | 	sasl.login.refresh.min.period.seconds = 60
+payment-service-1  | 	sasl.login.refresh.window.factor = 0.8
+payment-service-1  | 	sasl.login.refresh.window.jitter = 0.05
+payment-service-1  | 	sasl.login.retry.backoff.max.ms = 10000
+payment-service-1  | 	sasl.login.retry.backoff.ms = 100
+payment-service-1  | 	sasl.mechanism = GSSAPI
+payment-service-1  | 	sasl.oauthbearer.clock.skew.seconds = 30
+payment-service-1  | 	sasl.oauthbearer.expected.audience = null
+payment-service-1  | 	sasl.oauthbearer.expected.issuer = null
+payment-service-1  | 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+payment-service-1  | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+payment-service-1  | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+payment-service-1  | 	sasl.oauthbearer.jwks.endpoint.url = null
+payment-service-1  | 	sasl.oauthbearer.scope.claim.name = scope
+payment-service-1  | 	sasl.oauthbearer.sub.claim.name = sub
+payment-service-1  | 	sasl.oauthbearer.token.endpoint.url = null
+payment-service-1  | 	security.protocol = PLAINTEXT
+payment-service-1  | 	security.providers = null
+payment-service-1  | 	send.buffer.bytes = 131072
+payment-service-1  | 	session.timeout.ms = 45000
+payment-service-1  | 	socket.connection.setup.timeout.max.ms = 30000
+payment-service-1  | 	socket.connection.setup.timeout.ms = 10000
+payment-service-1  | 	ssl.cipher.suites = null
+payment-service-1  | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+payment-service-1  | 	ssl.endpoint.identification.algorithm = https
+payment-service-1  | 	ssl.engine.factory.class = null
+payment-service-1  | 	ssl.key.password = null
+payment-service-1  | 	ssl.keymanager.algorithm = SunX509
+payment-service-1  | 	ssl.keystore.certificate.chain = null
+payment-service-1  | 	ssl.keystore.key = null
+payment-service-1  | 	ssl.keystore.location = null
+payment-service-1  | 	ssl.keystore.password = null
+payment-service-1  | 	ssl.keystore.type = JKS
+payment-service-1  | 	ssl.protocol = TLSv1.3
+payment-service-1  | 	ssl.provider = null
+payment-service-1  | 	ssl.secure.random.implementation = null
+payment-service-1  | 	ssl.trustmanager.algorithm = PKIX
+payment-service-1  | 	ssl.truststore.certificates = null
+payment-service-1  | 	ssl.truststore.location = null
+payment-service-1  | 	ssl.truststore.password = null
+payment-service-1  | 	ssl.truststore.type = JKS
+payment-service-1  | 	value.deserializer = class io.confluent.kafka.serializers.KafkaAvroDeserializer
+payment-service-1  | 
+payment-service-1  | 2026-11-29T20:46:31.194Z  INFO 1 --- [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+payment-service-1  | 2026-11-29T20:46:31.666Z  INFO 1 --- [           main] i.c.k.s.KafkaAvroDeserializerConfig      : KafkaAvroDeserializerConfig values: 
+payment-service-1  | 	auto.register.schemas = true
+payment-service-1  | 	avro.reflection.allow.null = false
+payment-service-1  | 	avro.use.logical.type.converters = false
+payment-service-1  | 	basic.auth.credentials.source = URL
+payment-service-1  | 	basic.auth.user.info = [hidden]
+payment-service-1  | 	bearer.auth.cache.expiry.buffer.seconds = 300
+payment-service-1  | 	bearer.auth.client.id = null
+payment-service-1  | 	bearer.auth.client.secret = null
+payment-service-1  | 	bearer.auth.credentials.source = STATIC_TOKEN
+payment-service-1  | 	bearer.auth.custom.provider.class = null
+payment-service-1  | 	bearer.auth.identity.pool.id = null
+payment-service-1  | 	bearer.auth.issuer.endpoint.url = null
+payment-service-1  | 	bearer.auth.logical.cluster = null
+payment-service-1  | 	bearer.auth.scope = null
+payment-service-1  | 	bearer.auth.scope.claim.name = scope
+payment-service-1  | 	bearer.auth.sub.claim.name = sub
+payment-service-1  | 	bearer.auth.token = [hidden]
+payment-service-1  | 	context.name.strategy = class io.confluent.kafka.serializers.context.NullContextNameStrategy
+payment-service-1  | 	http.connect.timeout.ms = 60000
+payment-service-1  | 	http.read.timeout.ms = 60000
+payment-service-1  | 	id.compatibility.strict = true
+payment-service-1  | 	key.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
+payment-service-1  | 	latest.cache.size = 1000
+payment-service-1  | 	latest.cache.ttl.sec = -1
+payment-service-1  | 	latest.compatibility.strict = true
+payment-service-1  | 	max.retries = 3
+payment-service-1  | 	max.schemas.per.subject = 1000
+payment-service-1  | 	normalize.schemas = false
+payment-service-1  | 	propagate.schema.tags = false
+payment-service-1  | 	proxy.host = 
+payment-service-1  | 	proxy.port = -1
+payment-service-1  | 	retries.max.wait.ms = 20000
+payment-service-1  | 	retries.wait.ms = 1000
+payment-service-1  | 	rule.actions = []
+payment-service-1  | 	rule.executors = []
+payment-service-1  | 	rule.service.loader.enable = true
+payment-service-1  | 	schema.format = null
+payment-service-1  | 	schema.reflection = false
+payment-service-1  | 	schema.registry.basic.auth.user.info = [hidden]
+payment-service-1  | 	schema.registry.ssl.cipher.suites = null
+payment-service-1  | 	schema.registry.ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+payment-service-1  | 	schema.registry.ssl.endpoint.identification.algorithm = https
+payment-service-1  | 	schema.registry.ssl.engine.factory.class = null
+payment-service-1  | 	schema.registry.ssl.key.password = null
+payment-service-1  | 	schema.registry.ssl.keymanager.algorithm = SunX509
+payment-service-1  | 	schema.registry.ssl.keystore.certificate.chain = null
+payment-service-1  | 	schema.registry.ssl.keystore.key = null
+payment-service-1  | 	schema.registry.ssl.keystore.location = null
+payment-service-1  | 	schema.registry.ssl.keystore.password = null
+payment-service-1  | 	schema.registry.ssl.keystore.type = JKS
+payment-service-1  | 	schema.registry.ssl.protocol = TLSv1.3
+payment-service-1  | 	schema.registry.ssl.provider = null
+payment-service-1  | 	schema.registry.ssl.secure.random.implementation = null
+payment-service-1  | 	schema.registry.ssl.trustmanager.algorithm = PKIX
+order-service-1    | Picked up JAVA_TOOL_OPTIONS: -Xmx256m
+order-service-1    | 
+order-service-1    |   .   ____          _            __ _ _
+order-service-1    |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+order-service-1    | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+order-service-1    |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+order-service-1    |   '  |____| .__|_| |_|_| |_\__, | / / / /
+order-service-1    |  =========|_|==============|___/=/_/_/_/
+order-service-1    | 
+order-service-1    |  :: Spring Boot ::               (v3.4.13)
+order-service-1    | 
+order-service-1    | 2026-11-29T20:46:21.444Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : Starting OrderApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by root in /app)
+order-service-1    | 2026-11-29T20:46:21.459Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : No active profile set, falling back to 1 default profile: "default"
+order-service-1    | 2026-11-29T20:46:27.015Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+order-service-1    | 2026-11-29T20:46:27.053Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+order-service-1    | 2026-11-29T20:46:27.054Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+order-service-1    | 2026-11-29T20:46:27.115Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+order-service-1    | 2026-11-29T20:46:27.117Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5448 ms
+order-service-1    | 2026-11-29T20:46:27.838Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+order-service-1    | 2026-11-29T20:46:28.748Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@20cdb152
+order-service-1    | 2026-11-29T20:46:28.754Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+order-service-1    | 2026-11-29T20:46:31.733Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+order-service-1    | 2026-11-29T20:46:32.226Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+order-service-1    | 2026-11-29T20:46:32.375Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : Started OrderApplication in 14.22 seconds (process running for 17.611)
+order-service-1    | 2026-11-29T20:46:35.807Z  INFO 1 --- [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+order-service-1    | 2026-11-29T20:46:35.811Z  INFO 1 --- [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+order-service-1    | 2026-11-29T20:46:35.819Z  INFO 1 --- [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+order-service-1    | 2026-11-29T20:47:00.162Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+order-service-1    | 	acks = -1
+order-service-1    | 	auto.include.jmx.reporter = true
+order-service-1    | 	batch.size = 16384
+order-service-1    | 	bootstrap.servers = [kafka-1:29092, kafka-2:29092, kafka-3:29092]
+order-service-1    | 	buffer.memory = 33554432
+order-service-1    | 	client.dns.lookup = use_all_dns_ips
+order-service-1    | 	client.id = producer-1
+order-service-1    | 	compression.gzip.level = -1
+order-service-1    | 	compression.lz4.level = 9
+order-service-1    | 	compression.type = none
+order-service-1    | 	compression.zstd.level = 3
+order-service-1    | 	connections.max.idle.ms = 540000
+order-service-1    | 	delivery.timeout.ms = 20000
+order-service-1    | 	enable.idempotence = true
+order-service-1    | 	enable.metrics.push = true
+order-service-1    | 	interceptor.classes = []
+order-service-1    | 	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+order-service-1    | 	linger.ms = 0
+order-service-1    | 	max.block.ms = 60000
+order-service-1    | 	max.in.flight.requests.per.connection = 5
+order-service-1    | 	max.request.size = 1048576
+order-service-1    | 	metadata.max.age.ms = 300000
+order-service-1    | 	metadata.max.idle.ms = 300000
+order-service-1    | 	metadata.recovery.strategy = none
+order-service-1    | 	metric.reporters = []
+order-service-1    | 	metrics.num.samples = 2
+order-service-1    | 	metrics.recording.level = INFO
+order-service-1    | 	metrics.sample.window.ms = 30000
+order-service-1    | 	partitioner.adaptive.partitioning.enable = true
+order-service-1    | 	partitioner.availability.timeout.ms = 0
+order-service-1    | 	partitioner.class = null
+order-service-1    | 	partitioner.ignore.keys = false
+order-service-1    | 	receive.buffer.bytes = 32768
+order-service-1    | 	reconnect.backoff.max.ms = 1000
+order-service-1    | 	reconnect.backoff.ms = 50
+order-service-1    | 	request.timeout.ms = 10000
+order-service-1    | 	retries = 2147483647
+order-service-1    | 	retry.backoff.max.ms = 1000
+order-service-1    | 	retry.backoff.ms = 100
+order-service-1    | 	sasl.client.callback.handler.class = null
+order-service-1    | 	sasl.jaas.config = null
+order-service-1    | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+order-service-1    | 	sasl.kerberos.min.time.before.relogin = 60000
+order-service-1    | 	sasl.kerberos.service.name = null
+order-service-1    | 	sasl.kerberos.ticket.renew.jitter = 0.05
+order-service-1    | 	sasl.kerberos.ticket.renew.window.factor = 0.8
+order-service-1    | 	sasl.login.callback.handler.class = null
+order-service-1    | 	sasl.login.class = null
+order-service-1    | 	sasl.login.connect.timeout.ms = null
+order-service-1    | 	sasl.login.read.timeout.ms = null
+order-service-1    | 	sasl.login.refresh.buffer.seconds = 300
+order-service-1    | 	sasl.login.refresh.min.period.seconds = 60
+order-service-1    | 	sasl.login.refresh.window.factor = 0.8
+order-service-1    | 	sasl.login.refresh.window.jitter = 0.05
+order-service-1    | 	sasl.login.retry.backoff.max.ms = 10000
+order-service-1    | 	sasl.login.retry.backoff.ms = 100
+order-service-1    | 	sasl.mechanism = GSSAPI
+order-service-1    | 	sasl.oauthbearer.clock.skew.seconds = 30
+order-service-1    | 	sasl.oauthbearer.expected.audience = null
+order-service-1    | 	sasl.oauthbearer.expected.issuer = null
+order-service-1    | 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+order-service-1    | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+order-service-1    | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+order-service-1    | 	sasl.oauthbearer.jwks.endpoint.url = null
+order-service-1    | 	sasl.oauthbearer.scope.claim.name = scope
+order-service-1    | 	sasl.oauthbearer.sub.claim.name = sub
+order-service-1    | 	sasl.oauthbearer.token.endpoint.url = null
+order-service-1    | 	security.protocol = PLAINTEXT
+order-service-1    | 	security.providers = null
+order-service-1    | 	send.buffer.bytes = 131072
+order-service-1    | 	socket.connection.setup.timeout.max.ms = 30000
+order-service-1    | 	socket.connection.setup.timeout.ms = 10000
+order-service-1    | 	ssl.cipher.suites = null
+order-service-1    | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+order-service-1    | 	ssl.endpoint.identification.algorithm = https
+order-service-1    | 	ssl.engine.factory.class = null
+order-service-1    | 	ssl.key.password = null
+order-service-1    | 	ssl.keymanager.algorithm = SunX509
+order-service-1    | 	ssl.keystore.certificate.chain = null
+order-service-1    | 	ssl.keystore.key = null
+order-service-1    | 	ssl.keystore.location = null
+order-service-1    | 	ssl.keystore.password = null
+order-service-1    | 	ssl.keystore.type = JKS
+order-service-1    | 	ssl.protocol = TLSv1.3
+order-service-1    | 	ssl.provider = null
+order-service-1    | 	ssl.secure.random.implementation = null
+order-service-1    | 	ssl.trustmanager.algorithm = PKIX
+order-service-1    | 	ssl.truststore.certificates = null
+order-service-1    | 	ssl.truststore.location = null
+order-service-1    | 	ssl.truststore.password = null
+order-service-1    | 	ssl.truststore.type = JKS
+order-service-1    | 	transaction.timeout.ms = 60000
+order-service-1    | 	transactional.id = null
+order-service-1    | 	value.serializer = class io.confluent.kafka.serializers.KafkaAvroSerializer
+order-service-1    | 
+order-service-1    | 2026-11-29T20:47:00.214Z  INFO 1 --- [   scheduling-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+order-service-1    | 2026-11-29T20:47:00.280Z  INFO 1 --- [   scheduling-1] i.c.k.s.KafkaAvroSerializerConfig        : KafkaAvroSerializerConfig values: 
+order-service-1    | 	auto.register.schemas = true
+order-service-1    | 	avro.reflection.allow.null = false
+order-service-1    | 	avro.remove.java.properties = false
+order-service-1    | 	avro.use.logical.type.converters = false
+order-service-1    | 	basic.auth.credentials.source = URL
+order-service-1    | 	basic.auth.user.info = [hidden]
+order-service-1    | 	bearer.auth.cache.expiry.buffer.seconds = 300
+order-service-1    | 	bearer.auth.client.id = null
+order-service-1    | 	bearer.auth.client.secret = null
+order-service-1    | 	bearer.auth.credentials.source = STATIC_TOKEN
+order-service-1    | 	bearer.auth.custom.provider.class = null
+order-service-1    | 	bearer.auth.identity.pool.id = null
+order-service-1    | 	bearer.auth.issuer.endpoint.url = null
+order-service-1    | 	bearer.auth.logical.cluster = null
+order-service-1    | 	bearer.auth.scope = null
+order-service-1    | 	bearer.auth.scope.claim.name = scope
+order-service-1    | 	bearer.auth.sub.claim.name = sub
+order-service-1    | 	bearer.auth.token = [hidden]
+order-service-1    | 	context.name.strategy = class io.confluent.kafka.serializers.context.NullContextNameStrategy
+order-service-1    | 	http.connect.timeout.ms = 60000
+order-service-1    | 	http.read.timeout.ms = 60000
+order-service-1    | 	id.compatibility.strict = true
+order-service-1    | 	key.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
+order-service-1    | 	latest.cache.size = 1000
+order-service-1    | 	latest.cache.ttl.sec = -1
+order-service-1    | 	latest.compatibility.strict = true
+order-service-1    | 	max.retries = 3
+order-service-1    | 	max.schemas.per.subject = 1000
+order-service-1    | 	normalize.schemas = false
+order-service-1    | 	propagate.schema.tags = false
+order-service-1    | 	proxy.host = 
+order-service-1    | 	proxy.port = -1
+order-service-1    | 	retries.max.wait.ms = 20000
+order-service-1    | 	retries.wait.ms = 1000
+order-service-1    | 	rule.actions = []
+order-service-1    | 	rule.executors = []
+order-service-1    | 	rule.service.loader.enable = true
+order-service-1    | 	schema.format = null
+order-service-1    | 	schema.reflection = false
+order-service-1    | 	schema.registry.basic.auth.user.info = [hidden]
+order-service-1    | 	schema.registry.ssl.cipher.suites = null
+order-service-1    | 	schema.registry.ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+order-service-1    | 	schema.registry.ssl.endpoint.identification.algorithm = https
+order-service-1    | 	schema.registry.ssl.engine.factory.class = null
+order-service-1    | 	schema.registry.ssl.key.password = null
+order-service-1    | 	schema.registry.ssl.keymanager.algorithm = SunX509
+order-service-1    | 	schema.registry.ssl.keystore.certificate.chain = null
+order-service-1    | 	schema.registry.ssl.keystore.key = null
+order-service-1    | 	schema.registry.ssl.keystore.location = null
+order-service-1    | 	schema.registry.ssl.keystore.password = null
+order-service-1    | 	schema.registry.ssl.keystore.type = JKS
+order-service-1    | 	schema.registry.ssl.protocol = TLSv1.3
+order-service-1    | 	schema.registry.ssl.provider = null
+order-service-1    | 	schema.registry.ssl.secure.random.implementation = null
+order-service-1    | 	schema.registry.ssl.trustmanager.algorithm = PKIX
+order-service-1    | 	schema.registry.ssl.truststore.certificates = null
+order-service-1    | 	schema.registry.ssl.truststore.location = null
+order-service-1    | 	schema.registry.ssl.truststore.password = null
+order-service-1    | 	schema.registry.ssl.truststore.type = JKS
+order-service-1    | 	schema.registry.url = [http://schema-registry:8081]
+order-service-1    | 	schema.registry.url.randomize = false
+order-service-1    | 	use.latest.version = false
+order-service-1    | 	use.latest.with.metadata = null
+order-service-1    | 	use.schema.id = -1
+order-service-1    | 	value.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
+order-service-1    | 
+order-service-1    | 2026-11-29T20:47:00.568Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+order-service-1    | 2026-11-29T20:47:00.698Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.ProducerConfig    : These configurations '[schema.registry.url, auto.register.schemas]' were supplied but are not used yet.
+order-service-1    | 2026-11-29T20:47:00.705Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+order-service-1    | 2026-11-29T20:47:00.705Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+order-service-1    | 2026-11-29T20:47:00.705Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1795985220699
+order-service-1    | 2026-11-29T20:47:01.394Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
+order-service-1    | 2026-11-29T20:47:01.400Z  INFO 1 --- [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 2000 with epoch 0
+order-service-1    | 2026-11-29T20:47:01.812Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=365a8bb7-8317-44f5-8047-d758b8c176d0 partition=0 offset=0
+order-service-1    | 2026-11-29T20:47:01.832Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cfe72127-3e19-42c5-8d3b-48ec5725c007 partition=0 offset=1
+order-service-1    | 2026-11-29T20:47:01.853Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=f522a718-e9ae-4e29-8a6b-6b6a070d7c91 partition=0 offset=2
+order-service-1    | 2026-11-29T20:47:01.868Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=a696fad0-445e-4c4e-a241-7318eb271062 partition=0 offset=3
+order-service-1    | 2026-11-29T20:47:01.887Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=9c124aad-592b-482e-8eda-2bd0adc04415 partition=0 offset=4
+order-service-1    | 2026-11-29T20:47:01.903Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c509fade-fb2a-4a04-9fb9-771b5aacbac0 partition=0 offset=5
+order-service-1    | 2026-11-29T20:47:01.919Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8eff9e6e-142b-4b9e-bdb3-28a2113de156 partition=0 offset=6
+order-service-1    | 2026-11-29T20:47:01.935Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=f8952c1d-49d9-45c1-a762-49424d4df61d partition=0 offset=7
+order-service-1    | 2026-11-29T20:47:02.450Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=66d0c8f2-1468-4822-a634-bfa52a6c41df partition=0 offset=8
+order-service-1    | 2026-11-29T20:47:02.467Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=319d1f92-ad57-4a95-baf9-7097dfddbc23 partition=0 offset=9
+order-service-1    | 2026-11-29T20:47:02.481Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=521970c9-cdd3-42ad-b5dc-d5aa77b30843 partition=0 offset=10
+order-service-1    | 2026-11-29T20:47:02.992Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=58a016fe-9676-45dc-b641-af0e59d2c341 partition=0 offset=11
+order-service-1    | 2026-11-29T20:47:03.004Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=657fa551-cff9-42d1-a861-d339a3127173 partition=0 offset=12
+order-service-1    | 2026-11-29T20:47:03.523Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=a4363f97-9061-40c0-b85f-7207aaec3c67 partition=0 offset=13
+order-service-1    | 2026-11-29T20:47:03.549Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=515255d3-7dbb-4294-a268-5a51020b35fc partition=0 offset=14
+order-service-1    | 2026-11-29T20:47:03.590Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4449e493-e6da-4ce6-aef7-5c879d9d038f partition=0 offset=15
+order-service-1    | 2026-11-29T20:47:04.122Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e0e52f00-58ed-4c5e-b6d9-6521caa01f7a partition=0 offset=16
+order-service-1    | 2026-11-29T20:47:04.151Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4115a5ba-bb2f-495e-a3f9-9345ce64ca98 partition=0 offset=17
+order-service-1    | 2026-11-29T20:47:04.180Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=f4c66b7b-4b09-4fad-9130-eb3ce1aa39b9 partition=0 offset=18
+order-service-1    | 2026-11-29T20:47:04.695Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=0d84d1b7-54f0-46f0-ac4b-4080dadfe9e0 partition=0 offset=19
+order-service-1    | 2026-11-29T20:47:04.710Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=1cd3ba41-6a45-4c42-8030-40c86ebff22e partition=0 offset=20
+order-service-1    | 2026-11-29T20:47:05.062Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node 1 disconnected.
+order-service-1    | 2026-11-29T20:47:05.065Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node -1 disconnected.
+order-service-1    | 2026-11-29T20:47:14.772Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Disconnecting from node 1 due to socket connection setup timeout. The timeout value is 9546 ms.
+order-service-1    | 2026-11-29T20:47:14.829Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3d7ac133-5447-4693-a2f0-1677dabaae52 partition=0 offset=21
+order-service-1    | 2026-11-29T20:47:14.841Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3412eac3-2aeb-473b-ab41-2a58ef2e4ef9 partition=0 offset=22
+order-service-1    | 2026-11-29T20:47:14.872Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=59e5f946-0ef4-4bee-bb2d-53772e5ec289 partition=0 offset=23
+order-service-1    | 2026-11-29T20:47:14.911Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cc91f961-8141-4fac-ba8f-d92f33541c0b partition=0 offset=24
+order-service-1    | 2026-11-29T20:47:14.943Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c3cc46d9-0096-432c-b85e-6318912c5bab partition=0 offset=25
+order-service-1    | 2026-11-29T20:47:14.969Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=538ddac1-b54c-48db-9dae-93862f69cb4e partition=0 offset=26
+order-service-1    | 2026-11-29T20:47:14.985Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c53e9670-fb72-4b50-861d-dd5498082ff7 partition=0 offset=27
+order-service-1    | 2026-11-29T20:47:14.997Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7c9d2c1c-c222-40b1-9204-72994f25f3eb partition=0 offset=28
+order-service-1    | 2026-11-29T20:47:15.022Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cf1add2a-d42a-4654-8bce-d09be657234b partition=0 offset=29
+order-service-1    | 2026-11-29T20:47:15.041Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=593c57b9-a83a-44ce-a6b6-5639701d7df7 partition=0 offset=30
+order-service-1    | 2026-11-29T20:47:15.053Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=6853b96c-da54-409d-a8d2-863dd6713e52 partition=0 offset=31
+order-service-1    | 2026-11-29T20:47:15.064Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7f34c88c-0384-4136-b33d-206b48d46b17 partition=0 offset=32
+order-service-1    | 2026-11-29T20:47:15.081Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=1c170281-2794-46e9-bd9c-ff171fb2866f partition=0 offset=33
+order-service-1    | 2026-11-29T20:47:15.099Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7f9ea6c9-3ad8-47af-935c-5a5cfa293302 partition=0 offset=34
+order-service-1    | 2026-11-29T20:47:15.122Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b78b6bb4-527c-45cb-9246-e83b6ff0dd36 partition=0 offset=35
+order-service-1    | 2026-11-29T20:47:15.151Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=5f3cc5c4-4680-4e35-bbfb-ae1a01a53c32 partition=0 offset=36
+order-service-1    | 2026-11-29T20:47:15.171Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=5dcb5e62-1462-4d88-82e7-fb736473423b partition=0 offset=37
+order-service-1    | 2026-11-29T20:47:15.188Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=20b3944a-75a8-4831-889f-67a14a652595 partition=0 offset=38
+order-service-1    | 2026-11-29T20:47:15.226Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=f14339f2-9c13-4635-a930-562c131c1b0a partition=0 offset=39
+order-service-1    | 2026-11-29T20:47:15.251Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=5b1c3144-cf36-4ade-9408-8a2a01d3af68 partition=0 offset=40
+order-service-1    | 2026-11-29T20:47:15.261Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d18fe0fe-6af1-4670-b855-1a8525c3778a partition=0 offset=41
+order-service-1    | 2026-11-29T20:47:15.278Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=755e5989-52cc-4e09-983f-cb8261ee1537 partition=0 offset=42
+order-service-1    | 2026-11-29T20:47:15.295Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=5aa4fb01-67c5-4025-ad85-f8494b9197e9 partition=0 offset=43
+order-service-1    | 2026-11-29T20:47:15.309Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=50b7fb92-539a-462f-9561-92b33a3a453d partition=0 offset=44
+payment-service-1  | 	schema.registry.ssl.truststore.certificates = null
+payment-service-1  | 	schema.registry.ssl.truststore.location = null
+payment-service-1  | 	schema.registry.ssl.truststore.password = null
+payment-service-1  | 	schema.registry.ssl.truststore.type = JKS
+payment-service-1  | 	schema.registry.url = [http://schema-registry:8081]
+payment-service-1  | 	schema.registry.url.randomize = false
+payment-service-1  | 	specific.avro.key.type = null
+payment-service-1  | 	specific.avro.reader = true
+payment-service-1  | 	specific.avro.value.type = null
+payment-service-1  | 	use.latest.version = false
+payment-service-1  | 	use.latest.with.metadata = null
+payment-service-1  | 	use.schema.id = -1
+payment-service-1  | 	value.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
+payment-service-1  | 
+payment-service-1  | 2026-11-29T20:46:32.969Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : These configurations '[schema.registry.url, specific.avro.reader]' were supplied but are not used yet.
+payment-service-1  | 2026-11-29T20:46:32.971Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+payment-service-1  | 2026-11-29T20:46:32.980Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+payment-service-1  | 2026-11-29T20:46:32.980Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1795985192969
+payment-service-1  | 2026-11-29T20:46:33.119Z  INFO 1 --- [           main] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Subscribed to topic(s): order-created
+payment-service-1  | 2026-11-29T20:46:33.334Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Started PaymentApplication in 15.194 seconds (process running for 18.54)
+payment-service-1  | 2026-11-29T20:46:34.089Z  INFO 1 --- [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+payment-service-1  | 2026-11-29T20:46:34.089Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+payment-service-1  | 2026-11-29T20:46:34.111Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 22 ms
+payment-service-1  | 2026-11-29T20:46:34.990Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
+payment-service-1  | 2026-11-29T20:46:34.995Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-2:29092 (id: 2147483645 rack: null)
+payment-service-1  | 2026-11-29T20:46:35.006Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
+payment-service-1  | 2026-11-29T20:46:35.082Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Request joining group due to: need to re-join with the given member-id: consumer-payment-group-1-e5a232f0-a84f-425b-81ea-852bf4a15a46
+payment-service-1  | 2026-11-29T20:46:35.085Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
+payment-service-1  | 2026-11-29T20:46:35.110Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-payment-group-1-e5a232f0-a84f-425b-81ea-852bf4a15a46', protocol='range'}
+payment-service-1  | 2026-11-29T20:46:35.151Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Finished assignment for group at generation 1: {consumer-payment-group-1-e5a232f0-a84f-425b-81ea-852bf4a15a46=Assignment(partitions=[order-created-0])}
+payment-service-1  | 2026-11-29T20:46:35.182Z  INFO 1 --- [| payment-group] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-payment-group-1-e5a232f0-a84f-425b-81ea-852bf4a15a46', protocol='range'}
+payment-service-1  | 2026-11-29T20:46:35.184Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Notifying assignor about the new Assignment(partitions=[order-created-0])
+payment-service-1  | 2026-11-29T20:46:35.195Z  INFO 1 --- [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Adding newly assigned partitions: order-created-0
+payment-service-1  | 2026-11-29T20:46:35.267Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Found no committed offset for partition order-created-0
+payment-service-1  | 2026-11-29T20:46:35.366Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Resetting offset for partition order-created-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-1:29092 (id: 1 rack: null)], epoch=0}}.
+payment-service-1  | 2026-11-29T20:46:35.367Z  INFO 1 --- [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : payment-group: partitions assigned: [order-created-0]
+payment-service-1  | 2026-11-29T20:47:02.120Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=365a8bb7-8317-44f5-8047-d758b8c176d0 amountCents=12550 offset=0
+payment-service-1  | 2026-11-29T20:47:02.151Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cfe72127-3e19-42c5-8d3b-48ec5725c007 amountCents=12550 offset=1
+payment-service-1  | 2026-11-29T20:47:02.161Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=f522a718-e9ae-4e29-8a6b-6b6a070d7c91 amountCents=12550 offset=2
+payment-service-1  | 2026-11-29T20:47:02.170Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=a696fad0-445e-4c4e-a241-7318eb271062 amountCents=12550 offset=3
+payment-service-1  | 2026-11-29T20:47:02.177Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=9c124aad-592b-482e-8eda-2bd0adc04415 amountCents=12550 offset=4
+payment-service-1  | 2026-11-29T20:47:02.185Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c509fade-fb2a-4a04-9fb9-771b5aacbac0 amountCents=12550 offset=5
+payment-service-1  | 2026-11-29T20:47:02.194Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8eff9e6e-142b-4b9e-bdb3-28a2113de156 amountCents=12550 offset=6
+payment-service-1  | 2026-11-29T20:47:02.205Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=f8952c1d-49d9-45c1-a762-49424d4df61d amountCents=12550 offset=7
+payment-service-1  | 2026-11-29T20:47:02.451Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=66d0c8f2-1468-4822-a634-bfa52a6c41df amountCents=12550 offset=8
+payment-service-1  | 2026-11-29T20:47:02.467Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=319d1f92-ad57-4a95-baf9-7097dfddbc23 amountCents=12550 offset=9
+payment-service-1  | 2026-11-29T20:47:02.486Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=521970c9-cdd3-42ad-b5dc-d5aa77b30843 amountCents=12550 offset=10
+payment-service-1  | 2026-11-29T20:47:02.993Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=58a016fe-9676-45dc-b641-af0e59d2c341 amountCents=12550 offset=11
+payment-service-1  | 2026-11-29T20:47:03.002Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=657fa551-cff9-42d1-a861-d339a3127173 amountCents=12550 offset=12
+payment-service-1  | 2026-11-29T20:47:03.525Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=a4363f97-9061-40c0-b85f-7207aaec3c67 amountCents=12550 offset=13
+payment-service-1  | 2026-11-29T20:47:03.549Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=515255d3-7dbb-4294-a268-5a51020b35fc amountCents=12550 offset=14
+payment-service-1  | 2026-11-29T20:47:03.591Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4449e493-e6da-4ce6-aef7-5c879d9d038f amountCents=12550 offset=15
+payment-service-1  | 2026-11-29T20:47:04.126Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e0e52f00-58ed-4c5e-b6d9-6521caa01f7a amountCents=12550 offset=16
+payment-service-1  | 2026-11-29T20:47:04.148Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4115a5ba-bb2f-495e-a3f9-9345ce64ca98 amountCents=12550 offset=17
+payment-service-1  | 2026-11-29T20:47:04.181Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=f4c66b7b-4b09-4fad-9130-eb3ce1aa39b9 amountCents=12550 offset=18
+payment-service-1  | 2026-11-29T20:47:04.697Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=0d84d1b7-54f0-46f0-ac4b-4080dadfe9e0 amountCents=12550 offset=19
+payment-service-1  | 2026-11-29T20:47:04.709Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=1cd3ba41-6a45-4c42-8030-40c86ebff22e amountCents=12550 offset=20
+payment-service-1  | 2026-11-29T20:47:05.062Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node 1 disconnected.
+payment-service-1  | 2026-11-29T20:47:05.069Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cancelled in-flight FETCH request with correlation id 112 due to node 1 being disconnected (elapsed time since creation: 354ms, elapsed time since send: 354ms, throttle time: 0ms, request timeout: 30000ms)
+payment-service-1  | 2026-11-29T20:47:05.069Z  INFO 1 --- [ntainer#0-0-C-1] o.a.kafka.clients.FetchSessionHandler    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error sending fetch request (sessionId=936021198, epoch=71) to node 1:
+payment-service-1  | 
+payment-service-1  | org.apache.kafka.common.errors.DisconnectException
+payment-service-1  | 
+payment-service-1  | 2026-11-29T20:47:05.079Z  INFO 1 --- [| payment-group] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node -1 disconnected.
+payment-service-1  | 2026-11-29T20:47:14.148Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Disconnecting from node 1 due to socket connection setup timeout. The timeout value is 8967 ms.
+payment-service-1  | 2026-11-29T20:47:14.149Z  INFO 1 --- [ntainer#0-0-C-1] o.a.kafka.clients.FetchSessionHandler    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error sending fetch request (sessionId=936021198, epoch=INITIAL) to node 1:
+payment-service-1  | 
+payment-service-1  | org.apache.kafka.common.errors.DisconnectException
+payment-service-1  | 
+payment-service-1  | 2026-11-29T20:47:14.822Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3d7ac133-5447-4693-a2f0-1677dabaae52 amountCents=12550 offset=21
+payment-service-1  | 2026-11-29T20:47:14.843Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3412eac3-2aeb-473b-ab41-2a58ef2e4ef9 amountCents=12550 offset=22
+payment-service-1  | 2026-11-29T20:47:14.870Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=59e5f946-0ef4-4bee-bb2d-53772e5ec289 amountCents=12550 offset=23
+payment-service-1  | 2026-11-29T20:47:14.908Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cc91f961-8141-4fac-ba8f-d92f33541c0b amountCents=12550 offset=24
+payment-service-1  | 2026-11-29T20:47:14.945Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c3cc46d9-0096-432c-b85e-6318912c5bab amountCents=12550 offset=25
+payment-service-1  | 2026-11-29T20:47:14.963Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=538ddac1-b54c-48db-9dae-93862f69cb4e amountCents=12550 offset=26
+payment-service-1  | 2026-11-29T20:47:14.983Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c53e9670-fb72-4b50-861d-dd5498082ff7 amountCents=12550 offset=27
+payment-service-1  | 2026-11-29T20:47:14.995Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7c9d2c1c-c222-40b1-9204-72994f25f3eb amountCents=12550 offset=28
+payment-service-1  | 2026-11-29T20:47:15.020Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cf1add2a-d42a-4654-8bce-d09be657234b amountCents=12550 offset=29
+payment-service-1  | 2026-11-29T20:47:15.039Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=593c57b9-a83a-44ce-a6b6-5639701d7df7 amountCents=12550 offset=30
+payment-service-1  | 2026-11-29T20:47:15.051Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=6853b96c-da54-409d-a8d2-863dd6713e52 amountCents=12550 offset=31
+payment-service-1  | 2026-11-29T20:47:15.066Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7f34c88c-0384-4136-b33d-206b48d46b17 amountCents=12550 offset=32
+payment-service-1  | 2026-11-29T20:47:15.088Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=1c170281-2794-46e9-bd9c-ff171fb2866f amountCents=12550 offset=33
+payment-service-1  | 2026-11-29T20:47:15.105Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7f9ea6c9-3ad8-47af-935c-5a5cfa293302 amountCents=12550 offset=34
+payment-service-1  | 2026-11-29T20:47:15.142Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b78b6bb4-527c-45cb-9246-e83b6ff0dd36 amountCents=12550 offset=35
+payment-service-1  | 2026-11-29T20:47:15.157Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=5f3cc5c4-4680-4e35-bbfb-ae1a01a53c32 amountCents=12550 offset=36
+payment-service-1  | 2026-11-29T20:47:15.171Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=5dcb5e62-1462-4d88-82e7-fb736473423b amountCents=12550 offset=37
+payment-service-1  | 2026-11-29T20:47:15.185Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=20b3944a-75a8-4831-889f-67a14a652595 amountCents=12550 offset=38
+payment-service-1  | 2026-11-29T20:47:15.226Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=f14339f2-9c13-4635-a930-562c131c1b0a amountCents=12550 offset=39
+payment-service-1  | 2026-11-29T20:47:15.256Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=5b1c3144-cf36-4ade-9408-8a2a01d3af68 amountCents=12550 offset=40
+payment-service-1  | 2026-11-29T20:47:15.270Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d18fe0fe-6af1-4670-b855-1a8525c3778a amountCents=12550 offset=41
+payment-service-1  | 2026-11-29T20:47:15.297Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=755e5989-52cc-4e09-983f-cb8261ee1537 amountCents=12550 offset=42
+payment-service-1  | 2026-11-29T20:47:15.320Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=5aa4fb01-67c5-4025-ad85-f8494b9197e9 amountCents=12550 offset=43
+payment-service-1  | 2026-11-29T20:47:15.334Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=50b7fb92-539a-462f-9561-92b33a3a453d amountCents=12550 offset=44
+payment-service-1  | 2026-11-29T20:47:15.347Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d812da5f-86f3-4d05-bbf6-1474ec9ea685 amountCents=12550 offset=45
+payment-service-1  | 2026-11-29T20:47:15.845Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=11728858-c90b-471c-a38c-d4019fd68e7d amountCents=12550 offset=46
+payment-service-1  | 2026-11-29T20:47:15.853Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4ded82a9-295e-4612-ab1e-a0f82eb20174 amountCents=12550 offset=47
+payment-service-1  | 2026-11-29T20:47:15.860Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=1cd4432b-3a7d-45f2-8209-52827023dac9 amountCents=12550 offset=48
+payment-service-1  | 2026-11-29T20:47:15.869Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cd5ad59c-a330-416f-bea4-f7459685c34c amountCents=12550 offset=49
+payment-service-1  | 2026-11-29T20:47:15.877Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cdb4f3dc-66a1-4876-9c08-f9f1eb7c1b31 amountCents=12550 offset=50
+payment-service-1  | 2026-11-29T20:47:15.888Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=adecd7d4-6523-46cd-9c04-eb50c0d176f7 amountCents=12550 offset=51
+payment-service-1  | 2026-11-29T20:47:15.900Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=abf3f254-9d2e-497c-96e2-2d61b59a163f amountCents=12550 offset=52
+payment-service-1  | 2026-11-29T20:47:15.911Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7d375f44-dc08-4f98-b7de-18870a0f80e3 amountCents=12550 offset=53
+payment-service-1  | 2026-11-29T20:47:15.921Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3f2ae55e-cef5-4bb2-ac52-0921cfe144bd amountCents=12550 offset=54
+payment-service-1  | 2026-11-29T20:47:15.928Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=16d6fdfc-3bde-4480-afb0-2950b16b5c60 amountCents=12550 offset=55
+payment-service-1  | 2026-11-29T20:47:15.936Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=60432e03-a29d-42ed-8507-1717d4bdaa31 amountCents=12550 offset=56
+payment-service-1  | 2026-11-29T20:47:15.945Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=badec3f3-aeb9-4e44-8b5c-033011e4ef50 amountCents=12550 offset=57
+payment-service-1  | 2026-11-29T20:47:15.961Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=9045ca22-9b1c-4b37-ba0a-02cf3d3c914a amountCents=12550 offset=58
+payment-service-1  | 2026-11-29T20:47:15.974Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=abc3aef5-3275-4d3d-aaa5-017a05a9ee2d amountCents=12550 offset=59
+payment-service-1  | 2026-11-29T20:47:15.992Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=64a3d2a8-4050-4be6-91ef-a805d28a0049 amountCents=12550 offset=60
+payment-service-1  | 2026-11-29T20:47:16.007Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=28f5d17c-ed40-4e6c-aeaf-6e1ecc5bcdd6 amountCents=12550 offset=61
+payment-service-1  | 2026-11-29T20:47:16.025Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=81e586d8-c3bc-4498-93cc-21436a354997 amountCents=12550 offset=62
+payment-service-1  | 2026-11-29T20:47:16.052Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=faa7c0eb-b81d-48da-927b-243eb4a7bb39 amountCents=12550 offset=63
+payment-service-1  | 2026-11-29T20:47:16.068Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8d72d2e1-7662-4c1d-970b-3e0d89f1ce1d amountCents=12550 offset=64
+payment-service-1  | 2026-11-29T20:47:16.095Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=08a1b1de-482b-4725-813b-0657c5c3cd24 amountCents=12550 offset=65
+payment-service-1  | 2026-11-29T20:47:16.107Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=74e55b87-49cb-472b-bc9f-65de1b39a746 amountCents=12550 offset=66
+payment-service-1  | 2026-11-29T20:47:16.123Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8400dbb8-cb6d-4e2e-89a6-f12329e66503 amountCents=12550 offset=67
+payment-service-1  | 2026-11-29T20:47:16.134Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=05c9e408-bead-42e4-bf3f-e393779631b1 amountCents=12550 offset=68
+payment-service-1  | 2026-11-29T20:47:16.144Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=947b02ab-1b58-424a-bf35-a60648283944 amountCents=12550 offset=69
+payment-service-1  | 2026-11-29T20:47:16.159Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=366ad47d-f803-4836-9ec9-3b7c93369079 amountCents=12550 offset=70
+payment-service-1  | 2026-11-29T20:47:16.664Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c0a36fdf-3e37-4746-88bf-ac4d6e29d937 amountCents=12550 offset=71
+payment-service-1  | 2026-11-29T20:47:16.675Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=a1c4f2d8-2ffd-4c06-9166-d654699228de amountCents=12550 offset=72
+payment-service-1  | 2026-11-29T20:47:16.687Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3f32cc54-ea05-4d10-ad81-0781e75e4429 amountCents=12550 offset=73
+payment-service-1  | 2026-11-29T20:47:16.695Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b164666c-c861-4122-9826-8a5b0df25dea amountCents=12550 offset=74
+payment-service-1  | 2026-11-29T20:47:16.713Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7572b747-773b-4f81-8980-1c706a2a432c amountCents=12550 offset=75
+payment-service-1  | 2026-11-29T20:47:16.746Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=14f523a6-c505-451a-8254-9d5a95dad1e2 amountCents=12550 offset=76
+payment-service-1  | 2026-11-29T20:47:17.251Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=352135ec-a44e-44bd-bac0-8c024b2161ea amountCents=12550 offset=77
+payment-service-1  | 2026-11-29T20:47:17.274Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=ebb42478-9020-4fc3-a918-b9d2e6c27f8a amountCents=12550 offset=78
+payment-service-1  | 2026-11-29T20:47:17.785Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=67ea9cda-2e3d-4298-b903-647f670c0fa8 amountCents=12550 offset=79
+order-service-1    | 2026-11-29T20:47:15.334Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d812da5f-86f3-4d05-bbf6-1474ec9ea685 partition=0 offset=45
+order-service-1    | 2026-11-29T20:47:15.844Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=11728858-c90b-471c-a38c-d4019fd68e7d partition=0 offset=46
+order-service-1    | 2026-11-29T20:47:15.852Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4ded82a9-295e-4612-ab1e-a0f82eb20174 partition=0 offset=47
+order-service-1    | 2026-11-29T20:47:15.860Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=1cd4432b-3a7d-45f2-8209-52827023dac9 partition=0 offset=48
+order-service-1    | 2026-11-29T20:47:15.868Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cd5ad59c-a330-416f-bea4-f7459685c34c partition=0 offset=49
+order-service-1    | 2026-11-29T20:47:15.875Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cdb4f3dc-66a1-4876-9c08-f9f1eb7c1b31 partition=0 offset=50
+order-service-1    | 2026-11-29T20:47:15.888Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=adecd7d4-6523-46cd-9c04-eb50c0d176f7 partition=0 offset=51
+order-service-1    | 2026-11-29T20:47:15.902Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=abf3f254-9d2e-497c-96e2-2d61b59a163f partition=0 offset=52
+order-service-1    | 2026-11-29T20:47:15.909Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7d375f44-dc08-4f98-b7de-18870a0f80e3 partition=0 offset=53
+order-service-1    | 2026-11-29T20:47:15.917Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3f2ae55e-cef5-4bb2-ac52-0921cfe144bd partition=0 offset=54
+order-service-1    | 2026-11-29T20:47:15.925Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=16d6fdfc-3bde-4480-afb0-2950b16b5c60 partition=0 offset=55
+order-service-1    | 2026-11-29T20:47:15.933Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=60432e03-a29d-42ed-8507-1717d4bdaa31 partition=0 offset=56
+order-service-1    | 2026-11-29T20:47:15.941Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=badec3f3-aeb9-4e44-8b5c-033011e4ef50 partition=0 offset=57
+order-service-1    | 2026-11-29T20:47:15.960Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=9045ca22-9b1c-4b37-ba0a-02cf3d3c914a partition=0 offset=58
+order-service-1    | 2026-11-29T20:47:15.974Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=abc3aef5-3275-4d3d-aaa5-017a05a9ee2d partition=0 offset=59
+order-service-1    | 2026-11-29T20:47:15.993Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=64a3d2a8-4050-4be6-91ef-a805d28a0049 partition=0 offset=60
+order-service-1    | 2026-11-29T20:47:16.005Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=28f5d17c-ed40-4e6c-aeaf-6e1ecc5bcdd6 partition=0 offset=61
+order-service-1    | 2026-11-29T20:47:16.018Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=81e586d8-c3bc-4498-93cc-21436a354997 partition=0 offset=62
+order-service-1    | 2026-11-29T20:47:16.050Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=faa7c0eb-b81d-48da-927b-243eb4a7bb39 partition=0 offset=63
+order-service-1    | 2026-11-29T20:47:16.070Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8d72d2e1-7662-4c1d-970b-3e0d89f1ce1d partition=0 offset=64
+order-service-1    | 2026-11-29T20:47:16.096Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=08a1b1de-482b-4725-813b-0657c5c3cd24 partition=0 offset=65
+order-service-1    | 2026-11-29T20:47:16.108Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=74e55b87-49cb-472b-bc9f-65de1b39a746 partition=0 offset=66
+order-service-1    | 2026-11-29T20:47:16.120Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8400dbb8-cb6d-4e2e-89a6-f12329e66503 partition=0 offset=67
+order-service-1    | 2026-11-29T20:47:16.130Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=05c9e408-bead-42e4-bf3f-e393779631b1 partition=0 offset=68
+order-service-1    | 2026-11-29T20:47:16.142Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=947b02ab-1b58-424a-bf35-a60648283944 partition=0 offset=69
+order-service-1    | 2026-11-29T20:47:16.152Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=366ad47d-f803-4836-9ec9-3b7c93369079 partition=0 offset=70
+order-service-1    | 2026-11-29T20:47:16.662Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c0a36fdf-3e37-4746-88bf-ac4d6e29d937 partition=0 offset=71
+order-service-1    | 2026-11-29T20:47:16.671Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=a1c4f2d8-2ffd-4c06-9166-d654699228de partition=0 offset=72
+order-service-1    | 2026-11-29T20:47:16.683Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3f32cc54-ea05-4d10-ad81-0781e75e4429 partition=0 offset=73
+order-service-1    | 2026-11-29T20:47:16.696Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b164666c-c861-4122-9826-8a5b0df25dea partition=0 offset=74
+order-service-1    | 2026-11-29T20:47:16.710Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7572b747-773b-4f81-8980-1c706a2a432c partition=0 offset=75
+order-service-1    | 2026-11-29T20:47:16.733Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=14f523a6-c505-451a-8254-9d5a95dad1e2 partition=0 offset=76
+order-service-1    | 2026-11-29T20:47:17.250Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=352135ec-a44e-44bd-bac0-8c024b2161ea partition=0 offset=77
+order-service-1    | 2026-11-29T20:47:17.276Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=ebb42478-9020-4fc3-a918-b9d2e6c27f8a partition=0 offset=78
+order-service-1    | 2026-11-29T20:47:17.783Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=67ea9cda-2e3d-4298-b903-647f670c0fa8 partition=0 offset=79

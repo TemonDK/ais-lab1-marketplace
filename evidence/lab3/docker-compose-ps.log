@@ -1,0 +1,16 @@
+NAME                                     IMAGE                                   COMMAND                  SERVICE           CREATED         STATUS                        PORTS
+ais-lab1-marketplace-api-gateway-1       ais-lab1-marketplace-api-gateway        "java -jar /app/app.…"   api-gateway       2 minutes ago   Up About a minute (healthy)   0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp
+ais-lab1-marketplace-cart-db-1           postgres:16-alpine                      "docker-entrypoint.s…"   cart-db           2 minutes ago   Up 2 minutes (healthy)        5432/tcp
+ais-lab1-marketplace-cart-service-1      ais-lab1-marketplace-cart-service       "java -jar /app/app.…"   cart-service      2 minutes ago   Up 2 minutes (healthy)        8082/tcp
+ais-lab1-marketplace-catalog-db-1        postgres:16-alpine                      "docker-entrypoint.s…"   catalog-db        2 minutes ago   Up 2 minutes (healthy)        5432/tcp
+ais-lab1-marketplace-catalog-service-1   ais-lab1-marketplace-catalog-service    "java -jar /app/app.…"   catalog-service   2 minutes ago   Up 2 minutes (healthy)        8081/tcp
+ais-lab1-marketplace-kafka-1-1           confluentinc/cp-kafka:7.9.4             "/etc/confluent/dock…"   kafka-1           2 minutes ago   Up 33 seconds (healthy)       0.0.0.0:9091->9092/tcp, [::]:9091->9092/tcp
+ais-lab1-marketplace-kafka-2-1           confluentinc/cp-kafka:7.9.4             "/etc/confluent/dock…"   kafka-2           2 minutes ago   Up 2 minutes (healthy)        0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp
+ais-lab1-marketplace-kafka-3-1           confluentinc/cp-kafka:7.9.4             "/etc/confluent/dock…"   kafka-3           2 minutes ago   Up 2 minutes (healthy)        0.0.0.0:9093->9092/tcp, [::]:9093->9092/tcp
+ais-lab1-marketplace-kafka-ui-1          provectuslabs/kafka-ui:v0.7.2           "/bin/sh -c 'java --…"   kafka-ui          2 minutes ago   Up About a minute             0.0.0.0:8085->8080/tcp, [::]:8085->8080/tcp
+ais-lab1-marketplace-order-db-1          postgres:16-alpine                      "docker-entrypoint.s…"   order-db          2 minutes ago   Up 2 minutes (healthy)        5432/tcp
+ais-lab1-marketplace-order-service-1     ais-lab1-marketplace-order-service      "java -jar /app/app.…"   order-service     2 minutes ago   Up About a minute (healthy)   8083/tcp
+ais-lab1-marketplace-payment-db-1        postgres:16-alpine                      "docker-entrypoint.s…"   payment-db        2 minutes ago   Up 2 minutes (healthy)        5432/tcp
+ais-lab1-marketplace-payment-service-1   ais-lab1-marketplace-payment-service    "java -jar /app/app.…"   payment-service   2 minutes ago   Up 11 seconds (healthy)       8084/tcp
+ais-lab1-marketplace-redis-1             redis:7-alpine                          "docker-entrypoint.s…"   redis             2 minutes ago   Up 2 minutes (healthy)        6379/tcp
+ais-lab1-marketplace-schema-registry-1   confluentinc/cp-schema-registry:7.9.4   "/etc/confluent/dock…"   schema-registry   2 minutes ago   Up 2 minutes (healthy)        0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp
