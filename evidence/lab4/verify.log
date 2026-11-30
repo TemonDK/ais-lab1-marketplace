@@ -3,34 +3,34 @@ Ingress /api/v1/payments/stats: HTTP 200
 pod/app-kafka-0 condition met
 pod/app-kafka-1 condition met
 pod/app-kafka-2 condition met
-pod/app-order-db-659fd74755-85gnp condition met
-pod/app-order-service-7cccf9c8c8-9hll8 condition met
-pod/app-order-service-7cccf9c8c8-g847m condition met
-pod/app-order-service-7cccf9c8c8-jbjtz condition met
-pod/app-order-service-7cccf9c8c8-m8bgv condition met
-pod/app-order-service-7cccf9c8c8-p9gf8 condition met
-pod/app-payment-db-56b7487c99-s4k9w condition met
-pod/app-payment-service-78995794bc-km8wk condition met
-pod/app-payment-service-78995794bc-q7lw2 condition met
-pod/app-schema-registry-c55bf5d54-964vn condition met
-app-kafka-0                            1/1   Running   0               4m32s
-app-kafka-1                            1/1   Running   0               4m32s
-app-kafka-2                            1/1   Running   0               4m32s
-app-order-db-659fd74755-85gnp          1/1   Running   0               4m32s
-app-order-service-7cccf9c8c8-9hll8     1/1   Running   0               2m47s
-app-order-service-7cccf9c8c8-g847m     1/1   Running   0               4m32s
-app-order-service-7cccf9c8c8-jbjtz     1/1   Running   1 (4m8s ago)    4m32s
-app-order-service-7cccf9c8c8-m8bgv     1/1   Running   0               84s
-app-order-service-7cccf9c8c8-p9gf8     1/1   Running   0               2m47s
-app-payment-db-56b7487c99-s4k9w        1/1   Running   0               4m32s
-app-payment-service-78995794bc-km8wk   1/1   Running   1 (4m10s ago)   4m32s
-app-payment-service-78995794bc-q7lw2   1/1   Running   1 (4m11s ago)   4m32s
-app-schema-registry-c55bf5d54-964vn    1/1   Running   0               4m32s
+pod/app-order-db-659fd74755-qcz5q condition met
+pod/app-order-service-7cccf9c8c8-5qls2 condition met
+pod/app-order-service-7cccf9c8c8-6drv9 condition met
+pod/app-order-service-7cccf9c8c8-jb27x condition met
+pod/app-order-service-7cccf9c8c8-lvm9z condition met
+pod/app-order-service-7cccf9c8c8-xdh5s condition met
+pod/app-payment-db-56b7487c99-nf98c condition met
+pod/app-payment-service-78995794bc-cj59h condition met
+pod/app-payment-service-78995794bc-vx7rz condition met
+pod/app-schema-registry-c55bf5d54-xjtvh condition met
+app-kafka-0                            1/1   Running   0              4m17s
+app-kafka-1                            1/1   Running   0              4m17s
+app-kafka-2                            1/1   Running   0              4m17s
+app-order-db-659fd74755-qcz5q          1/1   Running   0              4m17s
+app-order-service-7cccf9c8c8-5qls2     1/1   Running   0              2m32s
+app-order-service-7cccf9c8c8-6drv9     1/1   Running   1 (4m3s ago)   4m17s
+app-order-service-7cccf9c8c8-jb27x     1/1   Running   0              2m32s
+app-order-service-7cccf9c8c8-lvm9z     1/1   Running   1 (4m3s ago)   4m17s
+app-order-service-7cccf9c8c8-xdh5s     1/1   Running   0              86s
+app-payment-db-56b7487c99-nf98c        1/1   Running   0              4m17s
+app-payment-service-78995794bc-cj59h   1/1   Running   1 (4m4s ago)   4m17s
+app-payment-service-78995794bc-vx7rz   1/1   Running   1 (4m4s ago)   4m17s
+app-schema-registry-c55bf5d54-xjtvh    1/1   Running   0              4m17s
 NAME                                                    REFERENCE                      TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
-horizontalpodautoscaler.autoscaling/app-order-service   Deployment/app-order-service   cpu: 243%/60%   2         5         5          4m32s
+horizontalpodautoscaler.autoscaling/app-order-service   Deployment/app-order-service   cpu: 178%/60%   2         5         5          4m17s
 
 NAME                                             MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
-poddisruptionbudget.policy/app-kafka             51%             N/A               1                     4m32s
-poddisruptionbudget.policy/app-order-service     N/A             25%               2                     4m32s
-poddisruptionbudget.policy/app-payment-service   N/A             25%               1                     4m32s
+poddisruptionbudget.policy/app-kafka             51%             N/A               1                     4m17s
+poddisruptionbudget.policy/app-order-service     N/A             25%               2                     4m17s
+poddisruptionbudget.policy/app-payment-service   N/A             25%               1                     4m17s
 PASS: all pods Running/Ready; both Ingress routes returned 200; namespace=lab4-environment
