@@ -1,0 +1,15 @@
+NAME                REFERENCE                      TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+app-order-service   Deployment/app-order-service   cpu: <unknown>/60%   2         5         2          85s
+app-order-service   Deployment/app-order-service   cpu: 62%/60%         2         5         2          90s
+app-order-service   Deployment/app-order-service   cpu: 92%/60%         2         5         2          105s
+app-order-service   Deployment/app-order-service   cpu: 1275%/60%       2         5         4          2m
+app-order-service   Deployment/app-order-service   cpu: 737%/60%        2         5         5          2m15s
+app-order-service   Deployment/app-order-service   cpu: 790%/60%        2         5         5          2m30s
+app-order-service   Deployment/app-order-service   cpu: 490%/60%        2         5         5          2m45s
+app-order-service   Deployment/app-order-service   cpu: 416%/60%        2         5         5          3m
+app-order-service   Deployment/app-order-service   cpu: 357%/60%        2         5         5          3m15s
+app-order-service   Deployment/app-order-service   cpu: 295%/60%        2         5         5          3m30s
+app-order-service   Deployment/app-order-service   cpu: 313%/60%        2         5         5          3m45s
+app-order-service   Deployment/app-order-service   cpu: 320%/60%        2         5         5          4m
+app-order-service   Deployment/app-order-service   cpu: 315%/60%        2         5         5          4m15s
+app-order-service   Deployment/app-order-service   cpu: 243%/60%        2         5         5          4m30s

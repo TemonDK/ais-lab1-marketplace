@@ -1,0 +1,2 @@
+2026-11-30T21:04:19Z deleting app-order-service-7cccf9c8c8-6m2wq while k6 is running
+pod "app-order-service-7cccf9c8c8-6m2wq" deleted

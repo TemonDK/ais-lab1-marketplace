@@ -1,0 +1,14 @@
+NAME                                   READY   STATUS    RESTARTS        AGE     IP           NODE                NOMINATED NODE   READINESS GATES
+app-kafka-0                            1/1     Running   0               4m33s   10.42.0.21   k3d-lab4-server-0   <none>           <none>
+app-kafka-1                            1/1     Running   0               4m33s   10.42.0.20   k3d-lab4-server-0   <none>           <none>
+app-kafka-2                            1/1     Running   0               4m33s   10.42.0.19   k3d-lab4-server-0   <none>           <none>
+app-order-db-659fd74755-85gnp          1/1     Running   0               4m33s   10.42.0.11   k3d-lab4-server-0   <none>           <none>
+app-order-service-7cccf9c8c8-9hll8     1/1     Running   0               2m48s   10.42.0.23   k3d-lab4-server-0   <none>           <none>
+app-order-service-7cccf9c8c8-g847m     1/1     Running   0               4m33s   10.42.0.12   k3d-lab4-server-0   <none>           <none>
+app-order-service-7cccf9c8c8-jbjtz     1/1     Running   1 (4m9s ago)    4m33s   10.42.0.14   k3d-lab4-server-0   <none>           <none>
+app-order-service-7cccf9c8c8-m8bgv     1/1     Running   0               85s     10.42.0.25   k3d-lab4-server-0   <none>           <none>
+app-order-service-7cccf9c8c8-p9gf8     1/1     Running   0               2m48s   10.42.0.22   k3d-lab4-server-0   <none>           <none>
+app-payment-db-56b7487c99-s4k9w        1/1     Running   0               4m33s   10.42.0.10   k3d-lab4-server-0   <none>           <none>
+app-payment-service-78995794bc-km8wk   1/1     Running   1 (4m11s ago)   4m33s   10.42.0.9    k3d-lab4-server-0   <none>           <none>
+app-payment-service-78995794bc-q7lw2   1/1     Running   1 (4m12s ago)   4m33s   10.42.0.15   k3d-lab4-server-0   <none>           <none>
+app-schema-registry-c55bf5d54-964vn    1/1     Running   0               4m33s   10.42.0.13   k3d-lab4-server-0   <none>           <none>

@@ -1,0 +1,649 @@
+---
+# Source: microservices-app/templates/database.yaml
+apiVersion: v1
+kind: Secret
+metadata:
+  name: app-db-secret
+type: Opaque
+stringData:
+  password: "marketplace"
+---
+# Source: microservices-app/charts/kafka/templates/configmap.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-kafka-config
+  namespace: lab4-environment
+  labels:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: kafka
+    app.kubernetes.io/version: 4.4.0
+    helm.sh/chart: kafka-0.3.0
+data:
+  server.properties: |
+    # --- KRaft (combined broker + controller) ---
+    process.roles=broker,controller
+    controller.listener.names=CONTROLLER
+    inter.broker.listener.name=INTERNAL
+    listener.security.protocol.map=CLIENT:PLAINTEXT,INTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+    listeners=CLIENT://:9092,INTERNAL://:9094,CONTROLLER://:9093
+    controller.quorum.voters=0@app-kafka-0.app-kafka-headless.lab4-environment.svc.cluster.local:9093
+
+    # --- Storage ---
+    log.dirs=/var/lib/kafka/data
+
+    # --- Topic defaults ---
+    num.partitions=3
+    default.replication.factor=1
+    offsets.topic.replication.factor=1
+    transaction.state.log.replication.factor=1
+    transaction.state.log.min.isr=1
+    auto.create.topics.enable=true
+    log.retention.hours=168
+---
+# Source: microservices-app/charts/kafka/templates/logging-configmap.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-kafka-log4j
+  namespace: lab4-environment
+  labels:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: kafka
+    app.kubernetes.io/version: 4.4.0
+    helm.sh/chart: kafka-0.3.0
+data:
+  log4j2.yaml: |
+    Configuration:
+      Appenders:
+        Console:
+          name: STDOUT
+          target: SYSTEM_OUT
+          PatternLayout:
+            Pattern: "[%d] %p %m (%c)%n"
+      Loggers:
+        Root:
+          level: INFO
+          AppenderRef:
+            - ref: STDOUT
+        Logger:
+          # Keep the per-request loggers quiet, matching Kafka's upstream defaults
+          - name: kafka.request.logger
+            level: WARN
+          - name: org.apache.kafka.network.RequestChannel$
+            level: WARN
+---
+# Source: microservices-app/templates/configmap.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  labels:
+    app.kubernetes.io/part-of: app
+    app.kubernetes.io/managed-by: Helm
+data:
+  KAFKA_BOOTSTRAP_SERVERS: app-kafka:9092
+  SCHEMA_REGISTRY_URL: http://app-schema-registry:8081
+  SERVER_SERVLET_CONTEXT_PATH: /api/v1
+  MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: "true"
+  SERVER_SHUTDOWN: graceful
+  SPRING_LIFECYCLE_TIMEOUT_PER_SHUTDOWN_PHASE: 25s
+---
+# Source: microservices-app/charts/kafka/templates/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-kafka
+  namespace: lab4-environment
+  labels:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: kafka
+    app.kubernetes.io/version: 4.4.0
+    helm.sh/chart: kafka-0.3.0
+spec:
+  type: ClusterIP
+  ports:
+    - port: 9092
+      targetPort: client
+      protocol: TCP
+      name: client
+  selector:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/name: kafka
+---
+# Source: microservices-app/charts/kafka/templates/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-kafka-headless
+  namespace: lab4-environment
+  labels:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: kafka
+    app.kubernetes.io/version: 4.4.0
+    helm.sh/chart: kafka-0.3.0
+spec:
+  type: ClusterIP
+  clusterIP: None
+  publishNotReadyAddresses: true
+  ports:
+    - port: 9092
+      targetPort: client
+      protocol: TCP
+      name: client
+    - port: 9094
+      targetPort: internal
+      protocol: TCP
+      name: internal
+    - port: 9093
+      targetPort: controller
+      protocol: TCP
+      name: controller
+  selector:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/name: kafka
+---
+# Source: microservices-app/templates/database.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-order-db
+spec:
+  selector: {app: order-db, app.kubernetes.io/instance: app}
+  ports: [{port: 5432, targetPort: postgres}]
+---
+# Source: microservices-app/templates/database.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-payment-db
+spec:
+  selector: {app: payment-db, app.kubernetes.io/instance: app}
+  ports: [{port: 5432, targetPort: postgres}]
+---
+# Source: microservices-app/templates/schema-registry.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-schema-registry
+spec:
+  selector: {app: schema-registry, app.kubernetes.io/instance: app}
+  ports: [{port: 8081, targetPort: http}]
+---
+# Source: microservices-app/templates/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-order-service
+  labels:
+    app.kubernetes.io/part-of: app
+    app.kubernetes.io/managed-by: Helm
+spec:
+  selector: {app: order-service, app.kubernetes.io/instance: app}
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+---
+# Source: microservices-app/templates/service.yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: app-payment-service
+  labels:
+    app.kubernetes.io/part-of: app
+    app.kubernetes.io/managed-by: Helm
+spec:
+  selector: {app: payment-service, app.kubernetes.io/instance: app}
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+---
+# Source: microservices-app/templates/database.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-order-db
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: order-db, app.kubernetes.io/instance: app}
+  template:
+    metadata:
+      labels: {app: order-db, app.kubernetes.io/instance: app}
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:16-alpine
+          ports: [{name: postgres, containerPort: 5432}]
+          env:
+            - {name: POSTGRES_DB, value: orders}
+            - {name: POSTGRES_USER, value: marketplace}
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: app-db-secret, key: password}
+          resources:
+            limits:
+              cpu: 200m
+              memory: 256Mi
+            requests:
+              cpu: 20m
+              memory: 64Mi
+          readinessProbe:
+            exec: {command: ["sh", "-c", "pg_isready -U $POSTGRES_USER -d $POSTGRES_DB"]}
+            periodSeconds: 5
+            timeoutSeconds: 3
+          volumeMounts: [{name: data, mountPath: /var/lib/postgresql/data}]
+      volumes: [{name: data, emptyDir: {}}]
+---
+# Source: microservices-app/templates/database.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-payment-db
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: payment-db, app.kubernetes.io/instance: app}
+  template:
+    metadata:
+      labels: {app: payment-db, app.kubernetes.io/instance: app}
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:16-alpine
+          ports: [{name: postgres, containerPort: 5432}]
+          env:
+            - {name: POSTGRES_DB, value: payments}
+            - {name: POSTGRES_USER, value: marketplace}
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: app-db-secret, key: password}
+          resources:
+            limits:
+              cpu: 200m
+              memory: 256Mi
+            requests:
+              cpu: 20m
+              memory: 64Mi
+          readinessProbe:
+            exec: {command: ["sh", "-c", "pg_isready -U $POSTGRES_USER -d $POSTGRES_DB"]}
+            periodSeconds: 5
+            timeoutSeconds: 3
+          volumeMounts: [{name: data, mountPath: /var/lib/postgresql/data}]
+      volumes: [{name: data, emptyDir: {}}]
+---
+# Source: microservices-app/templates/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-order-service
+  labels:
+    app.kubernetes.io/part-of: app
+    app.kubernetes.io/managed-by: Helm
+spec:
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  selector:
+    matchLabels: {app: order-service, app.kubernetes.io/instance: app}
+  template:
+    metadata:
+      labels: {app: order-service, app.kubernetes.io/instance: app}
+    spec:
+      terminationGracePeriodSeconds: 50
+      containers:
+        - name: order-service
+          image: lab4/order-service:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports: [{name: http, containerPort: 8083}]
+          envFrom:
+            - configMapRef: {name: app-config}
+          env:
+            - name: DB_URL
+              value: jdbc:postgresql://app-order-db:5432/orders
+            - name: DB_USER
+              value: "marketplace"
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: app-db-secret, key: password}
+            - name: JAVA_TOOL_OPTIONS
+              value: "-XX:MaxRAMPercentage=65 -XX:ActiveProcessorCount=2"
+          lifecycle:
+            preStop:
+              exec:
+                command: ["/bin/sh", "-c", "sleep 15"]
+          resources:
+            limits:
+              cpu: 500m
+              memory: 512Mi
+            requests:
+              cpu: 50m
+              memory: 256Mi
+          startupProbe:
+            httpGet: {path: /api/v1/actuator/health/liveness, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 40
+          livenessProbe:
+            httpGet: {path: /api/v1/actuator/health/liveness, port: http}
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          readinessProbe:
+            httpGet: {path: /api/v1/actuator/health/readiness, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
+---
+# Source: microservices-app/templates/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-payment-service
+  labels:
+    app.kubernetes.io/part-of: app
+    app.kubernetes.io/managed-by: Helm
+spec:
+  replicas: 1
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  selector:
+    matchLabels: {app: payment-service, app.kubernetes.io/instance: app}
+  template:
+    metadata:
+      labels: {app: payment-service, app.kubernetes.io/instance: app}
+    spec:
+      terminationGracePeriodSeconds: 50
+      containers:
+        - name: payment-service
+          image: lab4/payment-service:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports: [{name: http, containerPort: 8084}]
+          envFrom:
+            - configMapRef: {name: app-config}
+          env:
+            - name: DB_URL
+              value: jdbc:postgresql://app-payment-db:5432/payments
+            - name: DB_USER
+              value: "marketplace"
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: app-db-secret, key: password}
+            - name: JAVA_TOOL_OPTIONS
+              value: "-XX:MaxRAMPercentage=65 -XX:ActiveProcessorCount=2"
+          lifecycle:
+            preStop:
+              exec:
+                command: ["/bin/sh", "-c", "sleep 15"]
+          resources:
+            limits:
+              cpu: 500m
+              memory: 512Mi
+            requests:
+              cpu: 50m
+              memory: 256Mi
+          startupProbe:
+            httpGet: {path: /api/v1/actuator/health/liveness, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 40
+          livenessProbe:
+            httpGet: {path: /api/v1/actuator/health/liveness, port: http}
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          readinessProbe:
+            httpGet: {path: /api/v1/actuator/health/readiness, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
+---
+# Source: microservices-app/templates/schema-registry.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: app-schema-registry
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: schema-registry, app.kubernetes.io/instance: app}
+  template:
+    metadata:
+      labels: {app: schema-registry, app.kubernetes.io/instance: app}
+    spec:
+      containers:
+        - name: schema-registry
+          image: confluentinc/cp-schema-registry:7.9.4
+          ports: [{name: http, containerPort: 8081}]
+          env:
+            - {name: SCHEMA_REGISTRY_HOST_NAME, value: app-schema-registry}
+            - {name: SCHEMA_REGISTRY_LISTENERS, value: "http://0.0.0.0:8081"}
+            - {name: SCHEMA_REGISTRY_KAFKASTORE_BOOTSTRAP_SERVERS, value: "PLAINTEXT://app-kafka:9092"}
+            - {name: SCHEMA_REGISTRY_KAFKASTORE_TOPIC_REPLICATION_FACTOR, value: "1"}
+            - {name: SCHEMA_REGISTRY_HEAP_OPTS, value: "-Xms128m -Xmx256m"}
+          resources:
+            limits:
+              cpu: 500m
+              memory: 512Mi
+            requests:
+              cpu: 50m
+              memory: 256Mi
+          startupProbe:
+            httpGet: {path: /subjects, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 60
+          readinessProbe:
+            httpGet: {path: /subjects, port: http}
+            periodSeconds: 10
+            timeoutSeconds: 3
+---
+# Source: microservices-app/charts/kafka/templates/statefulset.yaml
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: app-kafka
+  namespace: lab4-environment
+  labels:
+    app.kubernetes.io/instance: app
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: kafka
+    app.kubernetes.io/version: 4.4.0
+    helm.sh/chart: kafka-0.3.0
+spec:
+  serviceName: app-kafka-headless
+  replicas: 1
+  revisionHistoryLimit: 10
+  updateStrategy:
+    type: RollingUpdate
+  podManagementPolicy: Parallel
+  selector:
+    matchLabels:
+      app.kubernetes.io/instance: app
+      app.kubernetes.io/name: kafka
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/instance: app
+        app.kubernetes.io/managed-by: Helm
+        app.kubernetes.io/name: kafka
+        app.kubernetes.io/version: 4.4.0
+        helm.sh/chart: kafka-0.3.0
+      annotations:
+        checksum/config: d0a3d1e86d534946af4806c7d7ddc88890784a1d61684cc6e99299358869f8c3
+    spec:
+      serviceAccountName: default
+      automountServiceAccountToken: false
+      securityContext: 
+        fsGroup: 1000
+      containers:
+        - name: kafka
+          securityContext: 
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop:
+              - ALL
+            privileged: false
+            readOnlyRootFilesystem: true
+            runAsGroup: 1000
+            runAsNonRoot: true
+            runAsUser: 1000
+            seLinuxOptions: {}
+            seccompProfile:
+              type: RuntimeDefault
+          image: "docker.io/apache/kafka:4.4.0@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f"
+          imagePullPolicy: "Always"
+          ports:
+            - name: client
+              containerPort: 9092
+              protocol: TCP
+            - name: internal
+              containerPort: 9094
+              protocol: TCP
+            - name: controller
+              containerPort: 9093
+              protocol: TCP
+          env:
+            - name: KAFKA_CLUSTER_ID
+              value: "oUl0u_8RQBym0t93b891HA"
+            - name: KAFKA_HEAP_OPTS
+              value: "-Xms256m -Xmx384m"
+            - name: LOG_DIR
+              value: /tmp/kafka-logs
+            - name: KAFKA_LOG4J_OPTS
+              value: "-Dlog4j2.configurationFile=file:/mnt/kafka/log4j/log4j2.yaml"
+            - name: NODE_ID_OFFSET
+              value: "0"
+          command: ["/bin/sh", "-ec"]
+          args:
+            - |
+              # Derive node.id and advertised.listeners from the pod ordinal
+              ORDINAL="${HOSTNAME##*-}"
+              NODE_ID=$((ORDINAL + NODE_ID_OFFSET))
+              RUNTIME_CONFIG=/opt/kafka/config-runtime/server.properties
+              ADVERTISED_HOST="app-kafka-${ORDINAL}.app-kafka-headless.lab4-environment.svc.cluster.local"
+
+              cp /mnt/kafka/config/server.properties "$RUNTIME_CONFIG"
+              {
+                echo "node.id=${NODE_ID}"
+                echo "advertised.listeners=CLIENT://${ADVERTISED_HOST}:9092,INTERNAL://${ADVERTISED_HOST}:9094"
+              } >> "$RUNTIME_CONFIG"
+
+              echo "Formatting KRaft storage (idempotent) for node ${NODE_ID}..."
+              /opt/kafka/bin/kafka-storage.sh format -t "${KAFKA_CLUSTER_ID}" -c "$RUNTIME_CONFIG" --ignore-formatted
+              exec /opt/kafka/bin/kafka-server-start.sh "$RUNTIME_CONFIG"
+          livenessProbe:
+            tcpSocket:
+              port: client
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 6
+            successThreshold: 1
+          readinessProbe:
+            tcpSocket:
+              port: client
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 6
+            successThreshold: 1
+          startupProbe:
+            tcpSocket:
+              port: client
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 30
+            successThreshold: 1
+          resources:
+            limits:
+              cpu: 600m
+              memory: 1Gi
+            requests:
+              cpu: 50m
+              memory: 512Mi
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/kafka
+            - name: config
+              mountPath: /mnt/kafka/config/server.properties
+              subPath: server.properties
+            - name: runtime-config
+              mountPath: /opt/kafka/config-runtime
+            - name: logs
+              mountPath: /tmp/kafka-logs
+            # Writable log dir for images (e.g. Docker Hardened Images) whose log4j config
+            # targets $KAFKA_HOME/logs; harmless for the stock image which uses LOG_DIR.
+            - name: app-logs
+              mountPath: /opt/kafka/logs
+            - name: log4j
+              mountPath: /mnt/kafka/log4j
+      volumes:
+        - name: config
+          configMap:
+            name: app-kafka-config
+        - name: runtime-config
+          emptyDir: {}
+        - name: logs
+          emptyDir: {}
+        - name: app-logs
+          emptyDir: {}
+        - name: log4j
+          configMap:
+            name: app-kafka-log4j
+  volumeClaimTemplates:
+    - apiVersion: v1
+      kind: PersistentVolumeClaim
+      metadata:
+        name: data
+        labels:
+          app.kubernetes.io/instance: app
+          app.kubernetes.io/name: kafka
+      spec:
+        accessModes:
+          - ReadWriteOnce
+        resources:
+          requests:
+            storage: "2Gi"
+---
+# Source: microservices-app/templates/ingress.yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: app-ingress
+  labels:
+    app.kubernetes.io/part-of: app
+    app.kubernetes.io/managed-by: Helm
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: "api.local"
+      http:
+        paths:
+          - path: /api/v1/orders
+            pathType: Prefix
+            backend:
+              service:
+                name: app-order-service
+                port: {number: 80}
+          - path: /api/v1/payments
+            pathType: Prefix
+            backend:
+              service:
+                name: app-payment-service
+                port: {number: 80}
+          - path: /api/v1/actuator/health
+            pathType: Prefix
+            backend:
+              service:
+                name: app-order-service
+                port: {number: 80}
