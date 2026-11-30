@@ -1,4 +1,4 @@
-Topic: order-created	TopicId: fFitePTtTDyeSDlVIV3rlw	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
+Topic: order-created	TopicId: gCWKErLWQBSsiDWnESJiWA	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
 	Topic: order-created	Partition: 0	Leader: 2	Replicas: 1,2,3	Isr: 2,3,1	Elr: 	LastKnownElr: 
 CLUSTER_OK RF=3 minISR=2 currentISR=3 leader=2
 SCHEMA_OK subject=order-created-value id=2 compatibility=BACKWARD

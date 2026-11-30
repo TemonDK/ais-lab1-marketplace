@@ -1,35 +1,35 @@
-order-service-1    | Picked up JAVA_TOOL_OPTIONS: -Xmx256m
-order-service-1    | 
-order-service-1    |   .   ____          _            __ _ _
-order-service-1    |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
-order-service-1    | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
-order-service-1    |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
-order-service-1    |   '  |____| .__|_| |_|_| |_\__, | / / / /
-order-service-1    |  =========|_|==============|___/=/_/_/_/
-order-service-1    | 
-order-service-1    |  :: Spring Boot ::               (v3.4.13)
-order-service-1    | 
-order-service-1    | 2026-11-30T20:50:20.717Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : Starting OrderApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by ? in /app)
-order-service-1    | 2026-11-30T20:50:20.728Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : No active profile set, falling back to 1 default profile: "default"
-order-service-1    | 2026-11-30T20:50:29.127Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
-order-service-1    | 2026-11-30T20:50:29.168Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-order-service-1    | 2026-11-30T20:50:29.169Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
-order-service-1    | 2026-11-30T20:50:29.243Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-order-service-1    | 2026-11-30T20:50:29.247Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7930 ms
-order-service-1    | 2026-11-30T20:50:29.875Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-order-service-1    | 2026-11-30T20:50:30.604Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@79d7035
-order-service-1    | 2026-11-30T20:50:30.606Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-order-service-1    | 2026-11-30T20:50:33.054Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-order-service-1    | 2026-11-30T20:50:33.307Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
-order-service-1    | 2026-11-30T20:50:33.353Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : Started OrderApplication in 14.796 seconds (process running for 17.011)
-order-service-1    | 2026-11-30T20:50:37.343Z  INFO 1 --- [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-order-service-1    | 2026-11-30T20:50:37.343Z  INFO 1 --- [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-order-service-1    | 2026-11-30T20:50:37.350Z  INFO 1 --- [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
-order-service-1    | 2026-11-30T20:50:58.121Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
-order-service-1    | 	acks = -1
-order-service-1    | 	auto.include.jmx.reporter = true
-order-service-1    | 	batch.size = 16384
-order-service-1    | 	bootstrap.servers = [kafka-1:29092, kafka-2:29092, kafka-3:29092]
+order-service-1  | Picked up JAVA_TOOL_OPTIONS: -Xmx256m
+order-service-1  | 
+order-service-1  |   .   ____          _            __ _ _
+order-service-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+order-service-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+order-service-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+order-service-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+order-service-1  |  =========|_|==============|___/=/_/_/_/
+order-service-1  | 
+order-service-1  |  :: Spring Boot ::               (v3.4.13)
+order-service-1  | 
+order-service-1  | 2026-11-30T21:01:07.146Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : Starting OrderApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by ? in /app)
+order-service-1  | 2026-11-30T21:01:07.154Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : No active profile set, falling back to 1 default profile: "default"
+order-service-1  | 2026-11-30T21:01:12.407Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+order-service-1  | 2026-11-30T21:01:12.427Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+order-service-1  | 2026-11-30T21:01:12.428Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+order-service-1  | 2026-11-30T21:01:12.501Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+order-service-1  | 2026-11-30T21:01:12.505Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5067 ms
+order-service-1  | 2026-11-30T21:01:12.998Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+order-service-1  | 2026-11-30T21:01:13.827Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2de9ca6
+order-service-1  | 2026-11-30T21:01:13.841Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+order-service-1  | 2026-11-30T21:01:16.594Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+order-service-1  | 2026-11-30T21:01:17.019Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+order-service-1  | 2026-11-30T21:01:17.134Z  INFO 1 --- [           main] edu.temondk.order.OrderApplication       : Started OrderApplication in 13.093 seconds (process running for 16.504)
+order-service-1  | 2026-11-30T21:01:21.813Z  INFO 1 --- [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+order-service-1  | 2026-11-30T21:01:21.813Z  INFO 1 --- [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+order-service-1  | 2026-11-30T21:01:21.820Z  INFO 1 --- [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+order-service-1  | 2026-11-30T21:01:34.851Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.ProducerConfig    : ProducerConfig values: 
+order-service-1  | 	acks = -1
+order-service-1  | 	auto.include.jmx.reporter = true
+order-service-1  | 	batch.size = 16384
+order-service-1  | 	bootstrap.servers = [kafka-1:29092, kafka-2:29092, kafka-3:29092]
 order-service-1    | 	buffer.memory = 33554432
 order-service-1    | 	client.dns.lookup = use_all_dns_ips
 order-service-1    | 	client.id = producer-1
@@ -38,6 +38,19 @@ order-service-1    | 	compression.lz4.level = 9
 order-service-1    | 	compression.type = none
 order-service-1    | 	compression.zstd.level = 3
 order-service-1    | 	connections.max.idle.ms = 540000
+order-service-1    | 	delivery.timeout.ms = 20000
+order-service-1    | 	enable.idempotence = true
+order-service-1    | 	enable.metrics.push = true
+order-service-1    | 	interceptor.classes = []
+order-service-1    | 	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+order-service-1    | 	linger.ms = 0
+order-service-1    | 	max.block.ms = 60000
+order-service-1    | 	max.in.flight.requests.per.connection = 5
+order-service-1    | 	max.request.size = 1048576
+order-service-1    | 	metadata.max.age.ms = 300000
+order-service-1    | 	metadata.max.idle.ms = 300000
+order-service-1    | 	metadata.recovery.strategy = none
+order-service-1    | 	metric.reporters = []
 payment-service-1  | Picked up JAVA_TOOL_OPTIONS: -Xmx256m
 payment-service-1  | 
 payment-service-1  |   .   ____          _            __ _ _
@@ -49,19 +62,19 @@ payment-service-1  |  =========|_|==============|___/=/_/_/_/
 payment-service-1  | 
 payment-service-1  |  :: Spring Boot ::               (v3.4.13)
 payment-service-1  | 
-payment-service-1  | 2026-11-30T20:50:20.836Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Starting PaymentApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by ? in /app)
-payment-service-1  | 2026-11-30T20:50:20.850Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : No active profile set, falling back to 1 default profile: "default"
-payment-service-1  | 2026-11-30T20:50:28.814Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
-payment-service-1  | 2026-11-30T20:50:28.839Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-payment-service-1  | 2026-11-30T20:50:28.839Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
-payment-service-1  | 2026-11-30T20:50:28.884Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-payment-service-1  | 2026-11-30T20:50:28.893Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7648 ms
-payment-service-1  | 2026-11-30T20:50:29.419Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-payment-service-1  | 2026-11-30T20:50:29.994Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@23310248
-payment-service-1  | 2026-11-30T20:50:29.998Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-payment-service-1  | 2026-11-30T20:50:31.940Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-payment-service-1  | 2026-11-30T20:50:32.487Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
-payment-service-1  | 2026-11-30T20:50:32.619Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+payment-service-1  | 2026-11-30T21:01:07.163Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Starting PaymentApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by ? in /app)
+payment-service-1  | 2026-11-30T21:01:07.186Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : No active profile set, falling back to 1 default profile: "default"
+payment-service-1  | 2026-11-30T21:01:12.560Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+payment-service-1  | 2026-11-30T21:01:12.595Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+payment-service-1  | 2026-11-30T21:01:12.596Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+payment-service-1  | 2026-11-30T21:01:12.650Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+payment-service-1  | 2026-11-30T21:01:12.654Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5208 ms
+payment-service-1  | 2026-11-30T21:01:13.478Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+payment-service-1  | 2026-11-30T21:01:14.158Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@49edcb30
+payment-service-1  | 2026-11-30T21:01:14.166Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+payment-service-1  | 2026-11-30T21:01:16.503Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+payment-service-1  | 2026-11-30T21:01:17.023Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+payment-service-1  | 2026-11-30T21:01:17.263Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
 payment-service-1  | 	allow.auto.create.topics = true
 payment-service-1  | 	auto.commit.interval.ms = 5000
 payment-service-1  | 	auto.include.jmx.reporter = true
@@ -81,24 +94,6 @@ payment-service-1  | 	fetch.max.wait.ms = 500
 payment-service-1  | 	fetch.min.bytes = 1
 payment-service-1  | 	group.id = payment-group
 payment-service-1  | 	group.instance.id = null
-payment-service-1  | 	group.protocol = classic
-payment-service-1  | 	group.remote.assignor = null
-payment-service-1  | 	heartbeat.interval.ms = 3000
-payment-service-1  | 	interceptor.classes = []
-payment-service-1  | 	internal.leave.group.on.close = true
-order-service-1    | 	delivery.timeout.ms = 20000
-order-service-1    | 	enable.idempotence = true
-order-service-1    | 	enable.metrics.push = true
-order-service-1    | 	interceptor.classes = []
-order-service-1    | 	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
-order-service-1    | 	linger.ms = 0
-order-service-1    | 	max.block.ms = 60000
-order-service-1    | 	max.in.flight.requests.per.connection = 5
-order-service-1    | 	max.request.size = 1048576
-order-service-1    | 	metadata.max.age.ms = 300000
-order-service-1    | 	metadata.max.idle.ms = 300000
-order-service-1    | 	metadata.recovery.strategy = none
-order-service-1    | 	metric.reporters = []
 order-service-1    | 	metrics.num.samples = 2
 order-service-1    | 	metrics.recording.level = INFO
 order-service-1    | 	metrics.sample.window.ms = 30000
@@ -110,6 +105,19 @@ order-service-1    | 	receive.buffer.bytes = 32768
 order-service-1    | 	reconnect.backoff.max.ms = 1000
 order-service-1    | 	reconnect.backoff.ms = 50
 order-service-1    | 	request.timeout.ms = 10000
+order-service-1    | 	retries = 2147483647
+order-service-1    | 	retry.backoff.max.ms = 1000
+order-service-1    | 	retry.backoff.ms = 100
+order-service-1    | 	sasl.client.callback.handler.class = null
+order-service-1    | 	sasl.jaas.config = null
+order-service-1    | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+order-service-1    | 	sasl.kerberos.min.time.before.relogin = 60000
+order-service-1    | 	sasl.kerberos.service.name = null
+payment-service-1  | 	group.protocol = classic
+payment-service-1  | 	group.remote.assignor = null
+payment-service-1  | 	heartbeat.interval.ms = 3000
+payment-service-1  | 	interceptor.classes = []
+payment-service-1  | 	internal.leave.group.on.close = true
 payment-service-1  | 	internal.throw.on.fetch.stable.offset.unsupported = false
 payment-service-1  | 	isolation.level = read_uncommitted
 payment-service-1  | 	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
@@ -127,22 +135,6 @@ payment-service-1  | 	receive.buffer.bytes = 65536
 payment-service-1  | 	reconnect.backoff.max.ms = 1000
 payment-service-1  | 	reconnect.backoff.ms = 50
 payment-service-1  | 	request.timeout.ms = 30000
-payment-service-1  | 	retry.backoff.max.ms = 1000
-payment-service-1  | 	retry.backoff.ms = 100
-payment-service-1  | 	sasl.client.callback.handler.class = null
-payment-service-1  | 	sasl.jaas.config = null
-payment-service-1  | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
-payment-service-1  | 	sasl.kerberos.min.time.before.relogin = 60000
-payment-service-1  | 	sasl.kerberos.service.name = null
-payment-service-1  | 	sasl.kerberos.ticket.renew.jitter = 0.05
-order-service-1    | 	retries = 2147483647
-order-service-1    | 	retry.backoff.max.ms = 1000
-order-service-1    | 	retry.backoff.ms = 100
-order-service-1    | 	sasl.client.callback.handler.class = null
-order-service-1    | 	sasl.jaas.config = null
-order-service-1    | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
-order-service-1    | 	sasl.kerberos.min.time.before.relogin = 60000
-order-service-1    | 	sasl.kerberos.service.name = null
 order-service-1    | 	sasl.kerberos.ticket.renew.jitter = 0.05
 order-service-1    | 	sasl.kerberos.ticket.renew.window.factor = 0.8
 order-service-1    | 	sasl.login.callback.handler.class = null
@@ -161,32 +153,14 @@ order-service-1    | 	sasl.oauthbearer.expected.audience = null
 order-service-1    | 	sasl.oauthbearer.expected.issuer = null
 order-service-1    | 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
 order-service-1    | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
-order-service-1    | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
-order-service-1    | 	sasl.oauthbearer.jwks.endpoint.url = null
-order-service-1    | 	sasl.oauthbearer.scope.claim.name = scope
-order-service-1    | 	sasl.oauthbearer.sub.claim.name = sub
-order-service-1    | 	sasl.oauthbearer.token.endpoint.url = null
-order-service-1    | 	security.protocol = PLAINTEXT
-order-service-1    | 	security.providers = null
-order-service-1    | 	send.buffer.bytes = 131072
-order-service-1    | 	socket.connection.setup.timeout.max.ms = 30000
-order-service-1    | 	socket.connection.setup.timeout.ms = 10000
-order-service-1    | 	ssl.cipher.suites = null
-order-service-1    | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
-order-service-1    | 	ssl.endpoint.identification.algorithm = https
-order-service-1    | 	ssl.engine.factory.class = null
-order-service-1    | 	ssl.key.password = null
-order-service-1    | 	ssl.keymanager.algorithm = SunX509
-order-service-1    | 	ssl.keystore.certificate.chain = null
-order-service-1    | 	ssl.keystore.key = null
-order-service-1    | 	ssl.keystore.location = null
-order-service-1    | 	ssl.keystore.password = null
-order-service-1    | 	ssl.keystore.type = JKS
-order-service-1    | 	ssl.protocol = TLSv1.3
-order-service-1    | 	ssl.provider = null
-order-service-1    | 	ssl.secure.random.implementation = null
-order-service-1    | 	ssl.trustmanager.algorithm = PKIX
-order-service-1    | 	ssl.truststore.certificates = null
+payment-service-1  | 	retry.backoff.max.ms = 1000
+payment-service-1  | 	retry.backoff.ms = 100
+payment-service-1  | 	sasl.client.callback.handler.class = null
+payment-service-1  | 	sasl.jaas.config = null
+payment-service-1  | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+payment-service-1  | 	sasl.kerberos.min.time.before.relogin = 60000
+payment-service-1  | 	sasl.kerberos.service.name = null
+payment-service-1  | 	sasl.kerberos.ticket.renew.jitter = 0.05
 payment-service-1  | 	sasl.kerberos.ticket.renew.window.factor = 0.8
 payment-service-1  | 	sasl.login.callback.handler.class = null
 payment-service-1  | 	sasl.login.class = null
@@ -230,13 +204,47 @@ payment-service-1  | 	ssl.protocol = TLSv1.3
 payment-service-1  | 	ssl.provider = null
 payment-service-1  | 	ssl.secure.random.implementation = null
 payment-service-1  | 	ssl.trustmanager.algorithm = PKIX
+order-service-1    | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+order-service-1    | 	sasl.oauthbearer.jwks.endpoint.url = null
+order-service-1    | 	sasl.oauthbearer.scope.claim.name = scope
+order-service-1    | 	sasl.oauthbearer.sub.claim.name = sub
+order-service-1    | 	sasl.oauthbearer.token.endpoint.url = null
+order-service-1    | 	security.protocol = PLAINTEXT
+order-service-1    | 	security.providers = null
+order-service-1    | 	send.buffer.bytes = 131072
+order-service-1    | 	socket.connection.setup.timeout.max.ms = 30000
+order-service-1    | 	socket.connection.setup.timeout.ms = 10000
+order-service-1    | 	ssl.cipher.suites = null
+order-service-1    | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+order-service-1    | 	ssl.endpoint.identification.algorithm = https
+order-service-1    | 	ssl.engine.factory.class = null
+order-service-1    | 	ssl.key.password = null
+order-service-1    | 	ssl.keymanager.algorithm = SunX509
+order-service-1    | 	ssl.keystore.certificate.chain = null
+order-service-1    | 	ssl.keystore.key = null
+order-service-1    | 	ssl.keystore.location = null
+order-service-1    | 	ssl.keystore.password = null
+order-service-1    | 	ssl.keystore.type = JKS
+order-service-1    | 	ssl.protocol = TLSv1.3
+order-service-1    | 	ssl.provider = null
+order-service-1    | 	ssl.secure.random.implementation = null
 payment-service-1  | 	ssl.truststore.certificates = null
 payment-service-1  | 	ssl.truststore.location = null
 payment-service-1  | 	ssl.truststore.password = null
 payment-service-1  | 	ssl.truststore.type = JKS
 payment-service-1  | 	value.deserializer = class io.confluent.kafka.serializers.KafkaAvroDeserializer
 payment-service-1  | 
-payment-service-1  | 2026-11-30T20:50:32.705Z  INFO 1 --- [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+payment-service-1  | 2026-11-30T21:01:17.463Z  INFO 1 --- [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+payment-service-1  | 2026-11-30T21:01:18.076Z  INFO 1 --- [           main] i.c.k.s.KafkaAvroDeserializerConfig      : KafkaAvroDeserializerConfig values: 
+payment-service-1  | 	auto.register.schemas = true
+payment-service-1  | 	avro.reflection.allow.null = false
+payment-service-1  | 	avro.use.logical.type.converters = false
+payment-service-1  | 	basic.auth.credentials.source = URL
+payment-service-1  | 	basic.auth.user.info = [hidden]
+payment-service-1  | 	bearer.auth.cache.expiry.buffer.seconds = 300
+payment-service-1  | 	bearer.auth.client.id = null
+order-service-1    | 	ssl.trustmanager.algorithm = PKIX
+order-service-1    | 	ssl.truststore.certificates = null
 order-service-1    | 	ssl.truststore.location = null
 order-service-1    | 	ssl.truststore.password = null
 order-service-1    | 	ssl.truststore.type = JKS
@@ -244,8 +252,8 @@ order-service-1    | 	transaction.timeout.ms = 60000
 order-service-1    | 	transactional.id = null
 order-service-1    | 	value.serializer = class io.confluent.kafka.serializers.KafkaAvroSerializer
 order-service-1    | 
-order-service-1    | 2026-11-30T20:50:58.156Z  INFO 1 --- [   scheduling-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
-order-service-1    | 2026-11-30T20:50:58.201Z  INFO 1 --- [   scheduling-1] i.c.k.s.KafkaAvroSerializerConfig        : KafkaAvroSerializerConfig values: 
+order-service-1    | 2026-11-30T21:01:34.974Z  INFO 1 --- [   scheduling-1] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+order-service-1    | 2026-11-30T21:01:35.062Z  INFO 1 --- [   scheduling-1] i.c.k.s.KafkaAvroSerializerConfig        : KafkaAvroSerializerConfig values: 
 order-service-1    | 	auto.register.schemas = true
 order-service-1    | 	avro.reflection.allow.null = false
 order-service-1    | 	avro.remove.java.properties = false
@@ -261,15 +269,7 @@ order-service-1    | 	bearer.auth.identity.pool.id = null
 order-service-1    | 	bearer.auth.issuer.endpoint.url = null
 order-service-1    | 	bearer.auth.logical.cluster = null
 order-service-1    | 	bearer.auth.scope = null
-payment-service-1  | 2026-11-30T20:50:33.120Z  INFO 1 --- [           main] i.c.k.s.KafkaAvroDeserializerConfig      : KafkaAvroDeserializerConfig values: 
-payment-service-1  | 	auto.register.schemas = true
 order-service-1    | 	bearer.auth.scope.claim.name = scope
-payment-service-1  | 	avro.reflection.allow.null = false
-payment-service-1  | 	avro.use.logical.type.converters = false
-payment-service-1  | 	basic.auth.credentials.source = URL
-payment-service-1  | 	basic.auth.user.info = [hidden]
-payment-service-1  | 	bearer.auth.cache.expiry.buffer.seconds = 300
-payment-service-1  | 	bearer.auth.client.id = null
 order-service-1    | 	bearer.auth.sub.claim.name = sub
 order-service-1    | 	bearer.auth.token = [hidden]
 order-service-1    | 	context.name.strategy = class io.confluent.kafka.serializers.context.NullContextNameStrategy
@@ -300,6 +300,7 @@ order-service-1    | 	schema.registry.ssl.endpoint.identification.algorithm = ht
 order-service-1    | 	schema.registry.ssl.engine.factory.class = null
 order-service-1    | 	schema.registry.ssl.key.password = null
 order-service-1    | 	schema.registry.ssl.keymanager.algorithm = SunX509
+payment-service-1  | 	bearer.auth.client.secret = null
 order-service-1    | 	schema.registry.ssl.keystore.certificate.chain = null
 order-service-1    | 	schema.registry.ssl.keystore.key = null
 order-service-1    | 	schema.registry.ssl.keystore.location = null
@@ -313,7 +314,6 @@ order-service-1    | 	schema.registry.ssl.truststore.certificates = null
 order-service-1    | 	schema.registry.ssl.truststore.location = null
 order-service-1    | 	schema.registry.ssl.truststore.password = null
 order-service-1    | 	schema.registry.ssl.truststore.type = JKS
-payment-service-1  | 	bearer.auth.client.secret = null
 payment-service-1  | 	bearer.auth.credentials.source = STATIC_TOKEN
 payment-service-1  | 	bearer.auth.custom.provider.class = null
 payment-service-1  | 	bearer.auth.identity.pool.id = null
@@ -333,29 +333,6 @@ payment-service-1  | 	latest.cache.ttl.sec = -1
 payment-service-1  | 	latest.compatibility.strict = true
 payment-service-1  | 	max.retries = 3
 payment-service-1  | 	max.schemas.per.subject = 1000
-order-service-1    | 	schema.registry.url = [http://schema-registry:8081]
-order-service-1    | 	schema.registry.url.randomize = false
-order-service-1    | 	use.latest.version = false
-order-service-1    | 	use.latest.with.metadata = null
-order-service-1    | 	use.schema.id = -1
-order-service-1    | 	value.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
-order-service-1    | 
-order-service-1    | 2026-11-30T20:50:58.310Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
-order-service-1    | 2026-11-30T20:50:58.350Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.ProducerConfig    : These configurations '[schema.registry.url, auto.register.schemas]' were supplied but are not used yet.
-order-service-1    | 2026-11-30T20:50:58.357Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
-order-service-1    | 2026-11-30T20:50:58.358Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
-order-service-1    | 2026-11-30T20:50:58.358Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796071858350
-order-service-1    | 2026-11-30T20:50:58.633Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
-order-service-1    | 2026-11-30T20:50:58.635Z  INFO 1 --- [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 1 with epoch 0
-order-service-1    | 2026-11-30T20:50:58.818Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e80f213e-723c-4c28-a1f0-f5fc0136e110 partition=0 offset=0
-order-service-1    | 2026-11-30T20:50:58.829Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2bc66ee8-0988-48b1-bd32-dc20f59807e7 partition=0 offset=1
-order-service-1    | 2026-11-30T20:50:58.843Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=585bb610-d244-4ad1-bc34-36cb95b44722 partition=0 offset=2
-order-service-1    | 2026-11-30T20:50:58.850Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=167eb77d-2b17-4728-ab03-9c24414158cf partition=0 offset=3
-order-service-1    | 2026-11-30T20:50:59.365Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=33c885bd-b443-445d-84c0-bbd57f8af5f0 partition=0 offset=4
-order-service-1    | 2026-11-30T20:51:00.156Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=acc6a2bd-d87d-4cf9-8aa0-ee4451922857 partition=0 offset=5
-order-service-1    | 2026-11-30T20:51:00.166Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=6dcad71a-4c17-4974-a0d0-69306913b616 partition=0 offset=6
-order-service-1    | 2026-11-30T20:51:00.175Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=f413586e-624c-4e1a-acf1-0de1d681cde0 partition=0 offset=7
-order-service-1    | 2026-11-30T20:51:00.684Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=37f8f40d-ae47-4f1e-9c4d-4f2f04e7f207 partition=0 offset=8
 payment-service-1  | 	normalize.schemas = false
 payment-service-1  | 	propagate.schema.tags = false
 payment-service-1  | 	proxy.host = 
@@ -397,633 +374,229 @@ payment-service-1  | 	use.latest.with.metadata = null
 payment-service-1  | 	use.schema.id = -1
 payment-service-1  | 	value.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
 payment-service-1  | 
-payment-service-1  | 2026-11-30T20:50:33.560Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : These configurations '[schema.registry.url, specific.avro.reader]' were supplied but are not used yet.
-payment-service-1  | 2026-11-30T20:50:33.563Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
-payment-service-1  | 2026-11-30T20:50:33.564Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
-payment-service-1  | 2026-11-30T20:50:33.564Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796071833560
-payment-service-1  | 2026-11-30T20:50:33.614Z  INFO 1 --- [           main] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Subscribed to topic(s): order-created
-payment-service-1  | 2026-11-30T20:50:33.676Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Started PaymentApplication in 15.3 seconds (process running for 17.387)
-payment-service-1  | 2026-11-30T20:50:34.001Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
-order-service-1    | 2026-11-30T20:51:00.693Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=673e3759-b3ec-489f-8b7a-c62553cc2450 partition=0 offset=9
-payment-service-1  | 2026-11-30T20:50:34.003Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-order-service-1    | 2026-11-30T20:51:01.215Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=bf8e048d-2530-4158-b2f6-3ed09c1cc177 partition=0 offset=10
-payment-service-1  | 2026-11-30T20:50:34.008Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
-payment-service-1  | 2026-11-30T20:50:34.059Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Request joining group due to: need to re-join with the given member-id: consumer-payment-group-1-4f58dc72-07a1-477d-a693-13d55cfb2c0b
-payment-service-1  | 2026-11-30T20:50:34.060Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
-payment-service-1  | 2026-11-30T20:50:34.106Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-payment-group-1-4f58dc72-07a1-477d-a693-13d55cfb2c0b', protocol='range'}
-payment-service-1  | 2026-11-30T20:50:34.133Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Finished assignment for group at generation 1: {consumer-payment-group-1-4f58dc72-07a1-477d-a693-13d55cfb2c0b=Assignment(partitions=[order-created-0])}
-payment-service-1  | 2026-11-30T20:50:34.198Z  INFO 1 --- [| payment-group] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-payment-group-1-4f58dc72-07a1-477d-a693-13d55cfb2c0b', protocol='range'}
-payment-service-1  | 2026-11-30T20:50:34.199Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Notifying assignor about the new Assignment(partitions=[order-created-0])
-payment-service-1  | 2026-11-30T20:50:34.208Z  INFO 1 --- [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Adding newly assigned partitions: order-created-0
-payment-service-1  | 2026-11-30T20:50:34.248Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Found no committed offset for partition order-created-0
-payment-service-1  | 2026-11-30T20:50:34.268Z  INFO 1 --- [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-payment-service-1  | 2026-11-30T20:50:34.268Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-payment-service-1  | 2026-11-30T20:50:34.270Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-payment-service-1  | 2026-11-30T20:50:34.282Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Resetting offset for partition order-created-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-1:29092 (id: 1 rack: null)], epoch=0}}.
-payment-service-1  | 2026-11-30T20:50:34.283Z  INFO 1 --- [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : payment-group: partitions assigned: [order-created-0]
-payment-service-1  | 2026-11-30T20:50:59.015Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e80f213e-723c-4c28-a1f0-f5fc0136e110 amountCents=12550 offset=0
-payment-service-1  | 2026-11-30T20:50:59.048Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2bc66ee8-0988-48b1-bd32-dc20f59807e7 amountCents=12550 offset=1
-payment-service-1  | 2026-11-30T20:50:59.057Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=585bb610-d244-4ad1-bc34-36cb95b44722 amountCents=12550 offset=2
-payment-service-1  | 2026-11-30T20:50:59.065Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=167eb77d-2b17-4728-ab03-9c24414158cf amountCents=12550 offset=3
-payment-service-1  | 2026-11-30T20:50:59.366Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=33c885bd-b443-445d-84c0-bbd57f8af5f0 amountCents=12550 offset=4
-payment-service-1  | 2026-11-30T20:51:00.157Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=acc6a2bd-d87d-4cf9-8aa0-ee4451922857 amountCents=12550 offset=5
-payment-service-1  | 2026-11-30T20:51:00.168Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=6dcad71a-4c17-4974-a0d0-69306913b616 amountCents=12550 offset=6
-payment-service-1  | 2026-11-30T20:51:00.174Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=f413586e-624c-4e1a-acf1-0de1d681cde0 amountCents=12550 offset=7
-order-service-1    | 2026-11-30T20:51:01.237Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2ba9f59b-6ba6-4663-9521-992590cd5e20 partition=0 offset=11
-order-service-1    | 2026-11-30T20:51:01.253Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e491d4be-1cc3-4ffe-b059-059bd2f05531 partition=0 offset=12
-order-service-1    | 2026-11-30T20:51:01.822Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=ca00bad0-697a-4d72-9765-097079689cee partition=0 offset=13
-order-service-1    | 2026-11-30T20:51:01.960Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=ca054edc-9d55-46c0-b86d-421a751db439 partition=0 offset=14
-order-service-1    | 2026-11-30T20:51:01.997Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2181faee-6ae9-40a7-8aa4-cb491dfb32cc partition=0 offset=15
-order-service-1    | 2026-11-30T20:51:02.522Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=9a51452b-d3b6-4eb0-9b55-8ee56242cd2e partition=0 offset=16
-order-service-1    | 2026-11-30T20:51:03.064Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7eb2c1fa-af3b-4c8a-b065-028bfa5180f4 partition=0 offset=17
-order-service-1    | 2026-11-30T20:51:03.098Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=923ad958-0827-48ef-8583-f4673c819126 partition=0 offset=18
-order-service-1    | 2026-11-30T20:51:03.159Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c3268e65-0458-43f1-b1f3-b2199965a550 partition=0 offset=19
-order-service-1    | 2026-11-30T20:51:03.685Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=9f247300-650e-4b25-b9aa-6d4c39f95a49 partition=0 offset=20
-order-service-1    | 2026-11-30T20:51:03.708Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=de82228d-b2c3-439f-80ee-ff5efbd65cc1 partition=0 offset=21
-order-service-1    | 2026-11-30T20:51:04.223Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e96078a4-63c5-4d8a-bc45-d0621d996584 partition=0 offset=22
-order-service-1    | 2026-11-30T20:51:04.237Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7828cb0c-be40-48e9-8b6d-4c09608b2af6 partition=0 offset=23
-order-service-1    | 2026-11-30T20:51:04.497Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node 1 disconnected.
-order-service-1    | 2026-11-30T20:51:04.521Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node -1 disconnected.
-order-service-1    | 2026-11-30T20:51:16.745Z  WARN 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : OUTBOX_RETRY event remains in PostgreSQL: TimeoutException: null
-order-service-1    | 2026-11-30T20:51:24.044Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node 1 disconnected.
-order-service-1    | 2026-11-30T20:51:24.044Z  WARN 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Connection to node 1 (kafka-1/172.18.0.7:29092) could not be established. Node may not be available.
-order-service-1    | 2026-11-30T20:51:24.109Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7ed7cef1-8ce7-4723-96fe-934a133c84b3 partition=0 offset=25
-order-service-1    | 2026-11-30T20:51:24.133Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=5095bcf1-8c7e-4119-8310-616452ff58ec partition=0 offset=26
-payment-service-1  | 2026-11-30T20:51:00.685Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=37f8f40d-ae47-4f1e-9c4d-4f2f04e7f207 amountCents=12550 offset=8
-payment-service-1  | 2026-11-30T20:51:00.694Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=673e3759-b3ec-489f-8b7a-c62553cc2450 amountCents=12550 offset=9
-payment-service-1  | 2026-11-30T20:51:01.217Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=bf8e048d-2530-4158-b2f6-3ed09c1cc177 amountCents=12550 offset=10
-order-service-1    | 2026-11-30T20:51:24.165Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b79b880b-437a-4923-87ff-e45e40a6844f partition=0 offset=27
-order-service-1    | 2026-11-30T20:51:24.182Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=33ec9c17-802f-4cd1-8838-63e6964401cb partition=0 offset=28
-order-service-1    | 2026-11-30T20:51:24.202Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=02133a40-0e45-4bfe-aa8f-3f5ac149f619 partition=0 offset=29
-order-service-1    | 2026-11-30T20:51:24.227Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=9194e545-1f08-4337-80de-e34bad4cc1d0 partition=0 offset=30
-order-service-1    | 2026-11-30T20:51:24.247Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8ab863b8-9f85-4419-b987-421675c9bcf5 partition=0 offset=31
-order-service-1    | 2026-11-30T20:51:24.270Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=58444361-19be-4e47-b19e-299e4f6adc2f partition=0 offset=32
-order-service-1    | 2026-11-30T20:51:24.291Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=53922793-908a-4ab7-9fff-865d62c3febe partition=0 offset=33
-order-service-1    | 2026-11-30T20:51:24.313Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4e36e7e0-7f7e-44c8-88f6-0e900325e7cf partition=0 offset=34
-order-service-1    | 2026-11-30T20:51:24.333Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=26138f57-0ea9-434e-9341-bf5cc79e4dfd partition=0 offset=35
-order-service-1    | 2026-11-30T20:51:24.345Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=98e9d137-d52b-4753-b0cb-4352ac492e54 partition=0 offset=36
-order-service-1    | 2026-11-30T20:51:24.358Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=705bec3e-4f86-4ab6-b11a-c4a0bfcc24b9 partition=0 offset=37
-order-service-1    | 2026-11-30T20:51:24.380Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2a165a79-2f26-450a-a476-bb22d52cc8c2 partition=0 offset=38
-order-service-1    | 2026-11-30T20:51:24.395Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=35986e37-3229-415d-a3fc-23ac0a49bb8f partition=0 offset=39
-order-service-1    | 2026-11-30T20:51:24.415Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=554e628c-067c-4597-9138-72018256214e partition=0 offset=40
-order-service-1    | 2026-11-30T20:51:24.435Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c3b1d3a7-b647-40f9-805c-3f02b949b99d partition=0 offset=41
-order-service-1    | 2026-11-30T20:51:24.463Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c5bb2467-176a-4cee-bb2f-df2130678e9e partition=0 offset=42
-order-service-1    | 2026-11-30T20:51:24.494Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=13ba0430-90c0-41be-bf00-33af00b3f5b3 partition=0 offset=43
-order-service-1    | 2026-11-30T20:51:24.510Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=32be8d7e-fa34-477e-a5fd-e04799077001 partition=0 offset=44
-order-service-1    | 2026-11-30T20:51:24.545Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8accd213-b8b1-436f-a2cf-71ba9aa449d1 partition=0 offset=45
-order-service-1    | 2026-11-30T20:51:24.579Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d34e5a29-ecaa-449a-9451-a1dfeb853d97 partition=0 offset=46
-order-service-1    | 2026-11-30T20:51:24.597Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4086eee4-439d-47ca-968f-9ef1f0ff2b12 partition=0 offset=47
-order-service-1    | 2026-11-30T20:51:24.613Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=809ce62d-a180-48df-98a4-6a5c1967204d partition=0 offset=48
-order-service-1    | 2026-11-30T20:51:24.634Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=656aa1ed-e51f-469a-9a68-ecc69b516193 partition=0 offset=49
-order-service-1    | 2026-11-30T20:51:25.150Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=a29ef7e8-dbd1-4f04-a9e2-d9f5bf2ed409 partition=0 offset=50
-order-service-1    | 2026-11-30T20:51:25.165Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4867adab-bdda-4b68-9782-293d95fc3ab2 partition=0 offset=51
-order-service-1    | 2026-11-30T20:51:25.268Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=6e4b3bd2-bcb5-4ce0-bbe7-9f2b3ef40c6c partition=0 offset=52
-order-service-1    | 2026-11-30T20:51:25.293Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=ef76bcce-dcb4-44a9-9000-5ae1ca216608 partition=0 offset=53
-order-service-1    | 2026-11-30T20:51:25.314Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=11c7fbd6-af31-4a4c-be5f-38b09c4140d0 partition=0 offset=54
-order-service-1    | 2026-11-30T20:51:25.330Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2616307e-2f25-4d81-8edb-c219a8bb67d2 partition=0 offset=55
-order-service-1    | 2026-11-30T20:51:25.347Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=81d637c1-f3a8-4508-9591-2af335067b6a partition=0 offset=56
-order-service-1    | 2026-11-30T20:51:25.364Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=0548c948-1c87-4751-b76f-782da56ff70e partition=0 offset=57
-order-service-1    | 2026-11-30T20:51:25.379Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d4c0ca8b-ed05-415b-9983-27155d34fe75 partition=0 offset=58
-payment-service-1  | 2026-11-30T20:51:01.241Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2ba9f59b-6ba6-4663-9521-992590cd5e20 amountCents=12550 offset=11
-payment-service-1  | 2026-11-30T20:51:01.256Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e491d4be-1cc3-4ffe-b059-059bd2f05531 amountCents=12550 offset=12
-payment-service-1  | 2026-11-30T20:51:01.821Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=ca00bad0-697a-4d72-9765-097079689cee amountCents=12550 offset=13
-payment-service-1  | 2026-11-30T20:51:01.962Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=ca054edc-9d55-46c0-b86d-421a751db439 amountCents=12550 offset=14
-payment-service-1  | 2026-11-30T20:51:01.998Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2181faee-6ae9-40a7-8aa4-cb491dfb32cc amountCents=12550 offset=15
-payment-service-1  | 2026-11-30T20:51:02.524Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=9a51452b-d3b6-4eb0-9b55-8ee56242cd2e amountCents=12550 offset=16
-payment-service-1  | 2026-11-30T20:51:03.063Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7eb2c1fa-af3b-4c8a-b065-028bfa5180f4 amountCents=12550 offset=17
-payment-service-1  | 2026-11-30T20:51:03.102Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=923ad958-0827-48ef-8583-f4673c819126 amountCents=12550 offset=18
-payment-service-1  | 2026-11-30T20:51:03.150Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c3268e65-0458-43f1-b1f3-b2199965a550 amountCents=12550 offset=19
-payment-service-1  | 2026-11-30T20:51:03.686Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=9f247300-650e-4b25-b9aa-6d4c39f95a49 amountCents=12550 offset=20
-payment-service-1  | 2026-11-30T20:51:03.729Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=de82228d-b2c3-439f-80ee-ff5efbd65cc1 amountCents=12550 offset=21
-payment-service-1  | 2026-11-30T20:51:04.224Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e96078a4-63c5-4d8a-bc45-d0621d996584 amountCents=12550 offset=22
-payment-service-1  | 2026-11-30T20:51:04.236Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7828cb0c-be40-48e9-8b6d-4c09608b2af6 amountCents=12550 offset=23
-payment-service-1  | 2026-11-30T20:51:04.503Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node 1 disconnected.
-payment-service-1  | 2026-11-30T20:51:04.507Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cancelled in-flight FETCH request with correlation id 122 due to node 1 being disconnected (elapsed time since creation: 269ms, elapsed time since send: 269ms, throttle time: 0ms, request timeout: 30000ms)
-payment-service-1  | 2026-11-30T20:51:04.507Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node -1 disconnected.
-order-service-1    | 2026-11-30T20:51:25.401Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=346882f4-5b38-4c00-9216-b5c03847199e partition=0 offset=59
-order-service-1    | 2026-11-30T20:51:25.422Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3f9b1ccb-e3c7-4a38-8b19-26bed16a4874 partition=0 offset=60
-order-service-1    | 2026-11-30T20:51:25.442Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=91307579-843a-426b-8686-fb4086d65f57 partition=0 offset=61
-order-service-1    | 2026-11-30T20:51:25.455Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2069b001-9a4d-470c-aa32-a2567b491511 partition=0 offset=62
-order-service-1    | 2026-11-30T20:51:25.470Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=88d659ab-c1fc-4241-b868-c92faa292241 partition=0 offset=63
-order-service-1    | 2026-11-30T20:51:25.512Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=6ab32257-6bde-4ee5-9e48-5f95fc78d6e8 partition=0 offset=64
-order-service-1    | 2026-11-30T20:51:25.534Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=01377b77-3d0f-4338-b9f3-c63c1031a10c partition=0 offset=65
-order-service-1    | 2026-11-30T20:51:25.550Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b5188ec8-fcaa-47fd-a8d5-9d59218fe4d0 partition=0 offset=66
-order-service-1    | 2026-11-30T20:51:25.571Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=09e51fb9-81e1-4e98-94e6-4db0fdb539cf partition=0 offset=67
-order-service-1    | 2026-11-30T20:51:25.596Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=30550aca-7563-4b48-9be4-0774f499ef83 partition=0 offset=68
-order-service-1    | 2026-11-30T20:51:25.622Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8b0f7ac1-8b34-47bc-9fb5-66218a8ca330 partition=0 offset=69
-order-service-1    | 2026-11-30T20:51:25.659Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8a1b195c-d709-481d-994e-7ccc2aa1b8fb partition=0 offset=70
-order-service-1    | 2026-11-30T20:51:25.694Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=32b97716-b69f-4d19-9891-b905ed14ea70 partition=0 offset=71
-order-service-1    | 2026-11-30T20:51:25.722Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d4c22443-8abb-43b5-8082-456f284aebf3 partition=0 offset=72
-order-service-1    | 2026-11-30T20:51:25.742Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=30d2a061-687a-4aaa-82da-75f2203d83f0 partition=0 offset=73
-order-service-1    | 2026-11-30T20:51:25.771Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=439c810d-2c03-44ce-bd93-f1d985621f85 partition=0 offset=74
-order-service-1    | 2026-11-30T20:51:26.291Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b4301687-fd93-42cb-a0d4-5a71710105b3 partition=0 offset=75
-order-service-1    | 2026-11-30T20:51:26.308Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=dec9df6b-810e-4303-a586-e8c12737556b partition=0 offset=76
-order-service-1    | 2026-11-30T20:51:26.332Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=988ca6f0-c0f9-4640-9822-a0db92736abb partition=0 offset=77
-order-service-1    | 2026-11-30T20:51:26.357Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4d015800-7d06-4d92-bf18-af9acf6e6470 partition=0 offset=78
-order-service-1    | 2026-11-30T20:51:26.377Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b182ccb6-e104-4e2c-8396-d4341dc2c5bf partition=0 offset=79
-order-service-1    | 2026-11-30T20:51:26.397Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=a7935778-d657-4a98-958c-c3a298f41a8a partition=0 offset=80
-payment-service-1  | 2026-11-30T20:51:04.507Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node 2147483646 disconnected.
-payment-service-1  | 2026-11-30T20:51:04.509Z  INFO 1 --- [| payment-group] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:04.508Z  INFO 1 --- [ntainer#0-0-C-1] o.a.kafka.clients.FetchSessionHandler    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error sending fetch request (sessionId=1233121229, epoch=77) to node 1:
+payment-service-1  | 2026-11-30T21:01:18.890Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : These configurations '[schema.registry.url, specific.avro.reader]' were supplied but are not used yet.
+payment-service-1  | 2026-11-30T21:01:18.892Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+payment-service-1  | 2026-11-30T21:01:18.892Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+payment-service-1  | 2026-11-30T21:01:18.893Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796072478890
+payment-service-1  | 2026-11-30T21:01:18.946Z  INFO 1 --- [           main] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Subscribed to topic(s): order-created
+payment-service-1  | 2026-11-30T21:01:19.107Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Started PaymentApplication in 14.972 seconds (process running for 18.457)
+payment-service-1  | 2026-11-30T21:01:20.097Z  INFO 1 --- [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+payment-service-1  | 2026-11-30T21:01:20.097Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+payment-service-1  | 2026-11-30T21:01:20.110Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+payment-service-1  | 2026-11-30T21:01:21.076Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
+order-service-1    | 	schema.registry.url = [http://schema-registry:8081]
+order-service-1    | 	schema.registry.url.randomize = false
+order-service-1    | 	use.latest.version = false
+order-service-1    | 	use.latest.with.metadata = null
+order-service-1    | 	use.schema.id = -1
+order-service-1    | 	value.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
+order-service-1    | 
+order-service-1    | 2026-11-30T21:01:35.349Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=producer-1] Instantiated an idempotent producer.
+order-service-1    | 2026-11-30T21:01:35.458Z  INFO 1 --- [   scheduling-1] o.a.k.clients.producer.ProducerConfig    : These configurations '[schema.registry.url, auto.register.schemas]' were supplied but are not used yet.
+order-service-1    | 2026-11-30T21:01:35.460Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+order-service-1    | 2026-11-30T21:01:35.460Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+order-service-1    | 2026-11-30T21:01:35.460Z  INFO 1 --- [   scheduling-1] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796072495458
+order-service-1    | 2026-11-30T21:01:36.054Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=producer-1] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
+order-service-1    | 2026-11-30T21:01:36.057Z  INFO 1 --- [ad | producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=producer-1] ProducerId set to 1 with epoch 0
+order-service-1    | 2026-11-30T21:01:36.369Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=fd2aa480-37e5-4e18-a026-95fca023070d partition=0 offset=0
+order-service-1    | 2026-11-30T21:01:36.393Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=03b42e00-cd5c-4b98-ade2-db6c3c3920e8 partition=0 offset=1
+order-service-1    | 2026-11-30T21:01:36.419Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=5f72b62a-e5b9-41f2-843e-c10756c7e85e partition=0 offset=2
+order-service-1    | 2026-11-30T21:01:36.443Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=83924e68-c82a-4812-a154-4ebfc350a1c9 partition=0 offset=3
+order-service-1    | 2026-11-30T21:01:36.461Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=bda0d176-e2aa-429e-8d1b-38c219202a09 partition=0 offset=4
+order-service-1    | 2026-11-30T21:01:36.488Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=c0e3f3ac-4e46-4b34-9a7f-cb939e0907fc partition=0 offset=5
+order-service-1    | 2026-11-30T21:01:36.520Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=dc64bf4b-1551-4b0a-b333-12be57df744a partition=0 offset=6
+order-service-1    | 2026-11-30T21:01:36.570Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=158055ed-f48e-486a-ac27-67ba8d59ea8d partition=0 offset=7
+order-service-1    | 2026-11-30T21:01:36.629Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cee0524b-acd9-479d-a8a1-e5fe7f90c071 partition=0 offset=8
+order-service-1    | 2026-11-30T21:01:37.144Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8d42c134-bed1-4767-b5f7-f831530b74db partition=0 offset=9
+order-service-1    | 2026-11-30T21:01:37.158Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=21c27462-e9c2-4f49-897a-eb70a3bc4e48 partition=0 offset=10
+order-service-1    | 2026-11-30T21:01:37.683Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e2afe93f-4fb9-4b1b-ab91-2555420bf248 partition=0 offset=11
+order-service-1    | 2026-11-30T21:01:37.718Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=da1dbfbc-192a-4ec8-b332-2fbf3e6c23ae partition=0 offset=12
+order-service-1    | 2026-11-30T21:01:37.736Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=1eb54c3c-625e-450c-9165-424a6b0e42e4 partition=0 offset=13
+order-service-1    | 2026-11-30T21:01:38.268Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=0e2c18c5-7cd1-4015-a122-20960bbe9284 partition=0 offset=14
+order-service-1    | 2026-11-30T21:01:38.280Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=14ae1a72-df8a-456a-8a4d-01b5530c3747 partition=0 offset=15
+order-service-1    | 2026-11-30T21:01:38.798Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8b5c98a6-4248-42de-bb6d-97c8e075f2a1 partition=0 offset=16
+order-service-1    | 2026-11-30T21:01:38.811Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=ffc8d4b1-a735-4c68-8327-2db88d388788 partition=0 offset=17
+order-service-1    | 2026-11-30T21:01:38.835Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b2e1f844-c776-4b51-8f28-b0575fd8d76f partition=0 offset=18
+order-service-1    | 2026-11-30T21:01:39.295Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node -1 disconnected.
+order-service-1    | 2026-11-30T21:01:39.302Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node 1 disconnected.
+order-service-1    | 2026-11-30T21:01:39.303Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Cancelled in-flight METADATA request with correlation id 25 due to node 1 being disconnected (elapsed time since creation: 1ms, elapsed time since send: 1ms, throttle time: 0ms, request timeout: 10000ms)
+order-service-1    | 2026-11-30T21:01:39.361Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node 1 disconnected.
+order-service-1    | 2026-11-30T21:01:39.362Z  WARN 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Connection to node 1 (kafka-1/172.18.0.7:29092) could not be established. Node may not be available.
+order-service-1    | 2026-11-30T21:01:51.344Z  WARN 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : OUTBOX_RETRY event remains in PostgreSQL: TimeoutException: null
+order-service-1    | 2026-11-30T21:01:58.975Z  INFO 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Node 1 disconnected.
+order-service-1    | 2026-11-30T21:01:58.975Z  WARN 1 --- [ad | producer-1] org.apache.kafka.clients.NetworkClient   : [Producer clientId=producer-1] Connection to node 1 (kafka-1/172.18.0.7:29092) could not be established. Node may not be available.
+order-service-1    | 2026-11-30T21:01:59.028Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=430d0360-718e-43d9-a7e5-edbaa72e334a partition=0 offset=20
+order-service-1    | 2026-11-30T21:01:59.050Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3637676b-4b62-40c2-9283-cd83e553e8f9 partition=0 offset=21
+order-service-1    | 2026-11-30T21:01:59.117Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=148437d6-8f07-43b2-aa0d-75ab7ad3cea6 partition=0 offset=22
+order-service-1    | 2026-11-30T21:01:59.158Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=651e3c17-3af1-4736-a07e-aa5d720e3513 partition=0 offset=23
+order-service-1    | 2026-11-30T21:01:59.187Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=af4d52f1-710d-493b-af31-cf34d651d3c1 partition=0 offset=24
+order-service-1    | 2026-11-30T21:01:59.220Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=082aa04c-d164-4d9e-a57a-7c49e331def1 partition=0 offset=25
+order-service-1    | 2026-11-30T21:01:59.257Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3fdc7f6c-23aa-4c24-a0b0-e2d794187505 partition=0 offset=26
+order-service-1    | 2026-11-30T21:01:59.282Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=571d2935-1a84-43ba-aea9-3d9ce852be5d partition=0 offset=27
+order-service-1    | 2026-11-30T21:01:59.313Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=18425105-8a66-4c08-a1f6-e8ad65e1f256 partition=0 offset=28
+order-service-1    | 2026-11-30T21:01:59.344Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=125c3dc4-409a-4cd3-ac33-3c24897950c9 partition=0 offset=29
+order-service-1    | 2026-11-30T21:01:59.372Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=83565808-ee51-4564-ad17-340f11c3fcda partition=0 offset=30
+order-service-1    | 2026-11-30T21:01:59.415Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=0e6f7c03-180d-4950-a977-db64a439337e partition=0 offset=31
+order-service-1    | 2026-11-30T21:01:59.485Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d6b0c1a1-3b87-4c7c-a3d7-4802b504e562 partition=0 offset=32
+order-service-1    | 2026-11-30T21:01:59.515Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=6a15d81e-07a1-42df-9c60-bcb227b201e5 partition=0 offset=33
+order-service-1    | 2026-11-30T21:01:59.548Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=1ceef893-64ad-4abe-96d4-2678a21f9fa6 partition=0 offset=34
+order-service-1    | 2026-11-30T21:01:59.583Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e15cd0c7-c420-4209-89ae-f1b78bcbc94e partition=0 offset=35
+order-service-1    | 2026-11-30T21:01:59.628Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=cd4a736d-6b71-4caa-a95c-acfea64d3d07 partition=0 offset=36
+order-service-1    | 2026-11-30T21:01:59.649Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=11a7a2e8-8720-47db-af23-7ceb892b37ee partition=0 offset=37
+order-service-1    | 2026-11-30T21:01:59.679Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2fdedab8-1cf6-482a-af5f-3a2c99ec3d9b partition=0 offset=38
+order-service-1    | 2026-11-30T21:01:59.705Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2c1ece1d-c387-403f-b157-c59ac2ed39d6 partition=0 offset=39
+order-service-1    | 2026-11-30T21:01:59.729Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4ee758b9-5687-486a-a5a2-8d95fefb4eaf partition=0 offset=40
+order-service-1    | 2026-11-30T21:01:59.748Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=11103c8e-624f-4557-ac25-283370a15d90 partition=0 offset=41
+order-service-1    | 2026-11-30T21:01:59.788Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=45e73348-9f9c-4719-823c-b2344c98b81d partition=0 offset=42
+order-service-1    | 2026-11-30T21:01:59.827Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=55b59710-d539-4272-b08d-c13a0e95f4c3 partition=0 offset=43
+order-service-1    | 2026-11-30T21:01:59.877Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=a6d96df3-4bb7-4c86-86c1-6e9d652e5266 partition=0 offset=44
+order-service-1    | 2026-11-30T21:02:00.401Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=86b83076-533c-470c-8fd2-323fd6a3547b partition=0 offset=45
+order-service-1    | 2026-11-30T21:02:00.426Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=13f36835-aaed-4e2c-ba21-32fef8bd7f4f partition=0 offset=46
+order-service-1    | 2026-11-30T21:02:00.451Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=1f453d05-a3f3-4607-9aea-097193c45eb5 partition=0 offset=47
+order-service-1    | 2026-11-30T21:02:00.470Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=086ed24d-b42f-463e-8a5e-9b68bbd64d68 partition=0 offset=48
+order-service-1    | 2026-11-30T21:02:00.492Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8a5a092d-8aa7-437c-b8f1-1a4f0a5062d9 partition=0 offset=49
+order-service-1    | 2026-11-30T21:02:00.515Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d9ad4717-0646-4972-8ae4-f6a182c63163 partition=0 offset=50
+order-service-1    | 2026-11-30T21:02:00.535Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=dba18836-d2da-45f4-8e52-7564e1356f6c partition=0 offset=51
+order-service-1    | 2026-11-30T21:02:00.565Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=f34fbbae-c746-4d56-8e06-ad529642841c partition=0 offset=52
+order-service-1    | 2026-11-30T21:02:00.602Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b21b9bbe-43b1-447a-8bd7-491d4553a110 partition=0 offset=53
+order-service-1    | 2026-11-30T21:02:00.634Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=4d22e085-a946-40ed-be44-2d921b3c6e30 partition=0 offset=54
+order-service-1    | 2026-11-30T21:02:00.650Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=821442fa-c3e7-4961-9b9c-aaf3140359aa partition=0 offset=55
+order-service-1    | 2026-11-30T21:02:00.673Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=79f9f91b-0f0e-4087-9c9b-31955dbdfc16 partition=0 offset=56
+order-service-1    | 2026-11-30T21:02:00.693Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=00ef3f70-784f-4215-8591-634d74824324 partition=0 offset=57
+order-service-1    | 2026-11-30T21:02:00.705Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=55ce339e-2615-4e7e-814c-15b9fbc178a8 partition=0 offset=58
+order-service-1    | 2026-11-30T21:02:00.719Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=aa6dda9d-654e-4511-94e2-50bdfcf84afc partition=0 offset=59
+order-service-1    | 2026-11-30T21:02:00.732Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=39fbcfcd-73eb-4679-9a2c-6e5079ddd2f3 partition=0 offset=60
+order-service-1    | 2026-11-30T21:02:00.751Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=80c4b753-65fa-4351-846b-83d7eac58f00 partition=0 offset=61
+order-service-1    | 2026-11-30T21:02:00.764Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=3d7b142b-fee4-4c10-9d00-0545192a320f partition=0 offset=62
+order-service-1    | 2026-11-30T21:02:00.779Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=6c322b3c-23ee-4f25-9d47-8727f68c3cc0 partition=0 offset=63
+order-service-1    | 2026-11-30T21:02:00.792Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=21e7ac3a-3697-4224-9bd9-9b5d588ac373 partition=0 offset=64
+order-service-1    | 2026-11-30T21:02:00.815Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=fefd340b-cfbb-4e8d-aeaf-5ef861e63e61 partition=0 offset=65
+order-service-1    | 2026-11-30T21:02:00.844Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b137057a-3ebf-439d-ab25-4306aed7e064 partition=0 offset=66
+order-service-1    | 2026-11-30T21:02:00.868Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2de5d0f4-9c58-4dbc-b655-98813b328695 partition=0 offset=67
+order-service-1    | 2026-11-30T21:02:00.897Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2a0ba205-374c-4b76-986f-55018ebf96f6 partition=0 offset=68
+order-service-1    | 2026-11-30T21:02:00.916Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=09ee72d1-0964-4b69-a3ce-d1dadb00540e partition=0 offset=69
+order-service-1    | 2026-11-30T21:02:01.425Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=0cacf441-e094-4e86-8393-207642cfb607 partition=0 offset=70
+order-service-1    | 2026-11-30T21:02:01.440Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=949a4931-feaf-468a-9cb6-e9069210c517 partition=0 offset=71
+order-service-1    | 2026-11-30T21:02:01.451Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=2de1a946-a57f-4727-ba1e-ef61e7f85cf9 partition=0 offset=72
+order-service-1    | 2026-11-30T21:02:01.466Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=0ca01ea7-25e0-4640-ad1a-ef7193f139a6 partition=0 offset=73
+order-service-1    | 2026-11-30T21:02:01.480Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=fe744cfd-4cef-49b1-9603-44ae4cd72b49 partition=0 offset=74
+order-service-1    | 2026-11-30T21:02:01.493Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=d6969797-974c-4756-9990-ebd667a4a406 partition=0 offset=75
+order-service-1    | 2026-11-30T21:02:01.521Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=7b41ce81-e40b-4461-b737-4c6bfd84841a partition=0 offset=76
+order-service-1    | 2026-11-30T21:02:01.538Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=e5c9b0ea-d136-4523-a1e7-bc3d885c9c80 partition=0 offset=77
+order-service-1    | 2026-11-30T21:02:01.560Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=b2e2150b-59bd-4016-9823-3aff6d9485c3 partition=0 offset=78
+order-service-1    | 2026-11-30T21:02:01.579Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=8dbed8ee-0344-45c9-b066-f4ee52515cae partition=0 offset=79
+payment-service-1  | 2026-11-30T21:01:21.083Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
+payment-service-1  | 2026-11-30T21:01:21.090Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
+payment-service-1  | 2026-11-30T21:01:21.152Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Request joining group due to: need to re-join with the given member-id: consumer-payment-group-1-c17a5020-9f65-45c0-b40d-33260e38bd0a
+payment-service-1  | 2026-11-30T21:01:21.154Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
+payment-service-1  | 2026-11-30T21:01:21.189Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully joined group with generation Generation{generationId=1, memberId='consumer-payment-group-1-c17a5020-9f65-45c0-b40d-33260e38bd0a', protocol='range'}
+payment-service-1  | 2026-11-30T21:01:21.228Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Finished assignment for group at generation 1: {consumer-payment-group-1-c17a5020-9f65-45c0-b40d-33260e38bd0a=Assignment(partitions=[order-created-0])}
+payment-service-1  | 2026-11-30T21:01:21.280Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully synced group in generation Generation{generationId=1, memberId='consumer-payment-group-1-c17a5020-9f65-45c0-b40d-33260e38bd0a', protocol='range'}
+payment-service-1  | 2026-11-30T21:01:21.282Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Notifying assignor about the new Assignment(partitions=[order-created-0])
+payment-service-1  | 2026-11-30T21:01:21.299Z  INFO 1 --- [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Adding newly assigned partitions: order-created-0
+payment-service-1  | 2026-11-30T21:01:21.428Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Found no committed offset for partition order-created-0
+order-service-1    | 2026-11-30T21:02:01.591Z  INFO 1 --- [   scheduling-1] edu.temondk.order.OutboxPublisher        : ORDER_PUBLISHED orderId=fedb09a8-c889-4234-87cf-fb17602ef7fa partition=0 offset=80
+payment-service-1  | 2026-11-30T21:01:21.622Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Resetting offset for partition order-created-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-1:29092 (id: 1 rack: null)], epoch=0}}.
+payment-service-1  | 2026-11-30T21:01:21.629Z  INFO 1 --- [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : payment-group: partitions assigned: [order-created-0]
+payment-service-1  | 2026-11-30T21:01:36.786Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=fd2aa480-37e5-4e18-a026-95fca023070d amountCents=12550 offset=0
+payment-service-1  | 2026-11-30T21:01:36.850Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=03b42e00-cd5c-4b98-ade2-db6c3c3920e8 amountCents=12550 offset=1
+payment-service-1  | 2026-11-30T21:01:36.866Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=5f72b62a-e5b9-41f2-843e-c10756c7e85e amountCents=12550 offset=2
+payment-service-1  | 2026-11-30T21:01:36.881Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=83924e68-c82a-4812-a154-4ebfc350a1c9 amountCents=12550 offset=3
+payment-service-1  | 2026-11-30T21:01:36.894Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=bda0d176-e2aa-429e-8d1b-38c219202a09 amountCents=12550 offset=4
+payment-service-1  | 2026-11-30T21:01:36.905Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c0e3f3ac-4e46-4b34-9a7f-cb939e0907fc amountCents=12550 offset=5
+payment-service-1  | 2026-11-30T21:01:36.923Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=dc64bf4b-1551-4b0a-b333-12be57df744a amountCents=12550 offset=6
+payment-service-1  | 2026-11-30T21:01:36.940Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=158055ed-f48e-486a-ac27-67ba8d59ea8d amountCents=12550 offset=7
+payment-service-1  | 2026-11-30T21:01:36.955Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cee0524b-acd9-479d-a8a1-e5fe7f90c071 amountCents=12550 offset=8
+payment-service-1  | 2026-11-30T21:01:37.145Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8d42c134-bed1-4767-b5f7-f831530b74db amountCents=12550 offset=9
+payment-service-1  | 2026-11-30T21:01:37.159Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=21c27462-e9c2-4f49-897a-eb70a3bc4e48 amountCents=12550 offset=10
+payment-service-1  | 2026-11-30T21:01:37.689Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e2afe93f-4fb9-4b1b-ab91-2555420bf248 amountCents=12550 offset=11
+payment-service-1  | 2026-11-30T21:01:37.719Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=da1dbfbc-192a-4ec8-b332-2fbf3e6c23ae amountCents=12550 offset=12
+payment-service-1  | 2026-11-30T21:01:37.745Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=1eb54c3c-625e-450c-9165-424a6b0e42e4 amountCents=12550 offset=13
+payment-service-1  | 2026-11-30T21:01:38.269Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=0e2c18c5-7cd1-4015-a122-20960bbe9284 amountCents=12550 offset=14
+payment-service-1  | 2026-11-30T21:01:38.280Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=14ae1a72-df8a-456a-8a4d-01b5530c3747 amountCents=12550 offset=15
+payment-service-1  | 2026-11-30T21:01:38.798Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8b5c98a6-4248-42de-bb6d-97c8e075f2a1 amountCents=12550 offset=16
+payment-service-1  | 2026-11-30T21:01:38.812Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=ffc8d4b1-a735-4c68-8327-2db88d388788 amountCents=12550 offset=17
+payment-service-1  | 2026-11-30T21:01:38.835Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b2e1f844-c776-4b51-8f28-b0575fd8d76f amountCents=12550 offset=18
+payment-service-1  | 2026-11-30T21:01:39.295Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node 2147483646 disconnected.
+payment-service-1  | 2026-11-30T21:01:39.303Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: true. Rediscovery will be attempted.
+payment-service-1  | 2026-11-30T21:01:39.307Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node 1 disconnected.
+payment-service-1  | 2026-11-30T21:01:39.310Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cancelled in-flight FETCH request with correlation id 79 due to node 1 being disconnected (elapsed time since creation: 475ms, elapsed time since send: 475ms, throttle time: 0ms, request timeout: 30000ms)
+payment-service-1  | 2026-11-30T21:01:39.310Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Node -1 disconnected.
+payment-service-1  | 2026-11-30T21:01:39.310Z  INFO 1 --- [ntainer#0-0-C-1] o.a.kafka.clients.FetchSessionHandler    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error sending fetch request (sessionId=863604028, epoch=43) to node 1:
 payment-service-1  | 
 payment-service-1  | org.apache.kafka.common.errors.DisconnectException
 payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:04.540Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:04.540Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:04.540Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:04.652Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:04.673Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1: Temporary failure in name resolution
-payment-service-1  | 	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method) ~[na:na]
-payment-service-1  | 	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAddressesFromNameService(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress$NameServiceAddresses.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:04.675Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:04.675Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:04.868Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:04.868Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:04.869Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:04.869Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:05.272Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:05.272Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:05.273Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:05.273Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:06.017Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:06.017Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:06.019Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:06.019Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:07.022Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:07.022Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:07.022Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:07.022Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:08.004Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:08.004Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:08.004Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:08.992Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:08.992Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:08.993Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:08.993Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.246Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 1 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.trySend(ConsumerNetworkClient.java:514) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:271) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:252) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.pollForFetches(LegacyKafkaConsumer.java:687) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:618) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:09.247Z  INFO 1 --- [ntainer#0-0-C-1] o.a.kafka.clients.FetchSessionHandler    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error sending fetch request (sessionId=1233121229, epoch=INITIAL) to node 1:
+payment-service-1  | 2026-11-30T21:01:39.325Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
+payment-service-1  | 2026-11-30T21:01:39.325Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+payment-service-1  | 2026-11-30T21:01:39.326Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
+payment-service-1  | 2026-11-30T21:01:39.420Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
+payment-service-1  | 2026-11-30T21:01:48.303Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Disconnecting from node 2147483646 due to socket connection setup timeout. The timeout value is 8815 ms.
+payment-service-1  | 2026-11-30T21:01:48.304Z  INFO 1 --- [| payment-group] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: null. isDisconnected: true. Rediscovery will be attempted.
+payment-service-1  | 2026-11-30T21:01:48.311Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-2:29092 (id: 2147483645 rack: null)
+payment-service-1  | 2026-11-30T21:01:51.062Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Disconnecting from node 1 due to socket connection setup timeout. The timeout value is 11635 ms.
+payment-service-1  | 2026-11-30T21:01:51.063Z  INFO 1 --- [ntainer#0-0-C-1] o.a.kafka.clients.FetchSessionHandler    : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error sending fetch request (sessionId=863604028, epoch=INITIAL) to node 1:
 payment-service-1  | 
 payment-service-1  | org.apache.kafka.common.errors.DisconnectException
 payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:09.252Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.252Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:09.252Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.353Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.354Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:09.354Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.599Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.600Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:09.600Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.956Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:09.956Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:09.956Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:10.657Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:10.658Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:10.658Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:10.658Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:11.662Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:11.662Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:11.663Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:11.663Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:12.665Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:12.668Z  WARN 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Error connecting to node kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 
-payment-service-1  | java.net.UnknownHostException: kafka-1
-payment-service-1  | 	at java.base/java.net.InetAddress$CachedLookup.get(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName0(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.net.InetAddress.getAllByName(Unknown Source) ~[na:na]
-payment-service-1  | 	at org.apache.kafka.clients.DefaultHostResolver.resolve(DefaultHostResolver.java:27) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClientUtils.resolve(ClientUtils.java:124) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.resolveAddresses(ClusterConnectionStates.java:536) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.currentAddress(ClusterConnectionStates.java:511) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates$NodeConnectionState.access$200(ClusterConnectionStates.java:466) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.ClusterConnectionStates.currentAddress(ClusterConnectionStates.java:173) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.initiateConnect(NetworkClient.java:1070) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClient.ready(NetworkClient.java:320) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.NetworkClientUtils.tryConnect(NetworkClientUtils.java:141) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.tryConnect(ConsumerNetworkClient.java:589) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:937) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator$FindCoordinatorResponseHandler.onSuccess(AbstractCoordinator.java:913) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture$1.onSuccess(RequestFuture.java:206) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.fireSuccess(RequestFuture.java:169) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.RequestFuture.complete(RequestFuture.java:129) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient$RequestFutureCompletionHandler.fireCompletion(ConsumerNetworkClient.java:616) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.firePendingCompletedRequests(ConsumerNetworkClient.java:428) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:313) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerNetworkClient.poll(ConsumerNetworkClient.java:231) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:289) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.AbstractCoordinator.ensureCoordinatorReady(AbstractCoordinator.java:263) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.coordinatorUnknownAndUnreadySync(ConsumerCoordinator.java:450) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.ConsumerCoordinator.poll(ConsumerCoordinator.java:482) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.updateAssignmentMetadataIfNeeded(LegacyKafkaConsumer.java:652) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:611) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.internals.LegacyKafkaConsumer.poll(LegacyKafkaConsumer.java:591) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:874) ~[kafka-clients-3.8.1.jar!/:na]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollConsumer(KafkaMessageListenerContainer.java:1692) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.doPoll(KafkaMessageListenerContainer.java:1667) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.pollAndInvoke(KafkaMessageListenerContainer.java:1445) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at org.springframework.kafka.listener.KafkaMessageListenerContainer$ListenerConsumer.run(KafkaMessageListenerContainer.java:1335) ~[spring-kafka-3.3.11.jar!/:3.3.11]
-payment-service-1  | 	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(Unknown Source) ~[na:na]
-payment-service-1  | 	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
-payment-service-1  | 
-payment-service-1  | 2026-11-30T20:51:12.669Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Group coordinator kafka-1:29092 (id: 2147483646 rack: null) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
-payment-service-1  | 2026-11-30T20:51:12.669Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Requesting disconnect from last known coordinator kafka-1:29092 (id: 2147483646 rack: null)
-payment-service-1  | 2026-11-30T20:51:13.682Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-2:29092 (id: 2147483645 rack: null)
-payment-service-1  | 2026-11-30T20:51:24.103Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7ed7cef1-8ce7-4723-96fe-934a133c84b3 amountCents=12550 offset=24
-payment-service-1  | 2026-11-30T20:51:24.165Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7ed7cef1-8ce7-4723-96fe-934a133c84b3 already processed offset=25
-payment-service-1  | 2026-11-30T20:51:24.185Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=5095bcf1-8c7e-4119-8310-616452ff58ec amountCents=12550 offset=26
-payment-service-1  | 2026-11-30T20:51:24.216Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b79b880b-437a-4923-87ff-e45e40a6844f amountCents=12550 offset=27
-payment-service-1  | 2026-11-30T20:51:24.230Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=33ec9c17-802f-4cd1-8838-63e6964401cb amountCents=12550 offset=28
-payment-service-1  | 2026-11-30T20:51:24.247Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=02133a40-0e45-4bfe-aa8f-3f5ac149f619 amountCents=12550 offset=29
-payment-service-1  | 2026-11-30T20:51:24.265Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=9194e545-1f08-4337-80de-e34bad4cc1d0 amountCents=12550 offset=30
-payment-service-1  | 2026-11-30T20:51:24.277Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8ab863b8-9f85-4419-b987-421675c9bcf5 amountCents=12550 offset=31
-payment-service-1  | 2026-11-30T20:51:24.293Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=58444361-19be-4e47-b19e-299e4f6adc2f amountCents=12550 offset=32
-payment-service-1  | 2026-11-30T20:51:24.317Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=53922793-908a-4ab7-9fff-865d62c3febe amountCents=12550 offset=33
-payment-service-1  | 2026-11-30T20:51:24.334Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4e36e7e0-7f7e-44c8-88f6-0e900325e7cf amountCents=12550 offset=34
-payment-service-1  | 2026-11-30T20:51:24.346Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=26138f57-0ea9-434e-9341-bf5cc79e4dfd amountCents=12550 offset=35
-payment-service-1  | 2026-11-30T20:51:24.371Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=98e9d137-d52b-4753-b0cb-4352ac492e54 amountCents=12550 offset=36
-payment-service-1  | 2026-11-30T20:51:24.391Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=705bec3e-4f86-4ab6-b11a-c4a0bfcc24b9 amountCents=12550 offset=37
-payment-service-1  | 2026-11-30T20:51:24.409Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2a165a79-2f26-450a-a476-bb22d52cc8c2 amountCents=12550 offset=38
-payment-service-1  | 2026-11-30T20:51:24.423Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=35986e37-3229-415d-a3fc-23ac0a49bb8f amountCents=12550 offset=39
-payment-service-1  | 2026-11-30T20:51:24.449Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=554e628c-067c-4597-9138-72018256214e amountCents=12550 offset=40
-payment-service-1  | 2026-11-30T20:51:24.471Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c3b1d3a7-b647-40f9-805c-3f02b949b99d amountCents=12550 offset=41
-payment-service-1  | 2026-11-30T20:51:24.486Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=c5bb2467-176a-4cee-bb2f-df2130678e9e amountCents=12550 offset=42
-payment-service-1  | 2026-11-30T20:51:24.507Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=13ba0430-90c0-41be-bf00-33af00b3f5b3 amountCents=12550 offset=43
-payment-service-1  | 2026-11-30T20:51:24.529Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=32be8d7e-fa34-477e-a5fd-e04799077001 amountCents=12550 offset=44
-payment-service-1  | 2026-11-30T20:51:24.551Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8accd213-b8b1-436f-a2cf-71ba9aa449d1 amountCents=12550 offset=45
-payment-service-1  | 2026-11-30T20:51:24.585Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d34e5a29-ecaa-449a-9451-a1dfeb853d97 amountCents=12550 offset=46
-payment-service-1  | 2026-11-30T20:51:24.604Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4086eee4-439d-47ca-968f-9ef1f0ff2b12 amountCents=12550 offset=47
-payment-service-1  | 2026-11-30T20:51:24.626Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=809ce62d-a180-48df-98a4-6a5c1967204d amountCents=12550 offset=48
-payment-service-1  | 2026-11-30T20:51:24.641Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=656aa1ed-e51f-469a-9a68-ecc69b516193 amountCents=12550 offset=49
-payment-service-1  | 2026-11-30T20:51:25.154Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=a29ef7e8-dbd1-4f04-a9e2-d9f5bf2ed409 amountCents=12550 offset=50
-payment-service-1  | 2026-11-30T20:51:25.172Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4867adab-bdda-4b68-9782-293d95fc3ab2 amountCents=12550 offset=51
-payment-service-1  | 2026-11-30T20:51:25.270Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=6e4b3bd2-bcb5-4ce0-bbe7-9f2b3ef40c6c amountCents=12550 offset=52
-payment-service-1  | 2026-11-30T20:51:25.295Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=ef76bcce-dcb4-44a9-9000-5ae1ca216608 amountCents=12550 offset=53
-payment-service-1  | 2026-11-30T20:51:25.314Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=11c7fbd6-af31-4a4c-be5f-38b09c4140d0 amountCents=12550 offset=54
-payment-service-1  | 2026-11-30T20:51:25.328Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2616307e-2f25-4d81-8edb-c219a8bb67d2 amountCents=12550 offset=55
-payment-service-1  | 2026-11-30T20:51:25.348Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=81d637c1-f3a8-4508-9591-2af335067b6a amountCents=12550 offset=56
-payment-service-1  | 2026-11-30T20:51:25.364Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=0548c948-1c87-4751-b76f-782da56ff70e amountCents=12550 offset=57
-payment-service-1  | 2026-11-30T20:51:25.382Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d4c0ca8b-ed05-415b-9983-27155d34fe75 amountCents=12550 offset=58
-payment-service-1  | 2026-11-30T20:51:25.402Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=346882f4-5b38-4c00-9216-b5c03847199e amountCents=12550 offset=59
-payment-service-1  | 2026-11-30T20:51:25.425Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3f9b1ccb-e3c7-4a38-8b19-26bed16a4874 amountCents=12550 offset=60
-payment-service-1  | 2026-11-30T20:51:25.446Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=91307579-843a-426b-8686-fb4086d65f57 amountCents=12550 offset=61
-payment-service-1  | 2026-11-30T20:51:25.463Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2069b001-9a4d-470c-aa32-a2567b491511 amountCents=12550 offset=62
-payment-service-1  | 2026-11-30T20:51:25.480Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=88d659ab-c1fc-4241-b868-c92faa292241 amountCents=12550 offset=63
-payment-service-1  | 2026-11-30T20:51:25.524Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=6ab32257-6bde-4ee5-9e48-5f95fc78d6e8 amountCents=12550 offset=64
-payment-service-1  | 2026-11-30T20:51:25.538Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=01377b77-3d0f-4338-b9f3-c63c1031a10c amountCents=12550 offset=65
-payment-service-1  | 2026-11-30T20:51:25.552Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b5188ec8-fcaa-47fd-a8d5-9d59218fe4d0 amountCents=12550 offset=66
-payment-service-1  | 2026-11-30T20:51:25.571Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=09e51fb9-81e1-4e98-94e6-4db0fdb539cf amountCents=12550 offset=67
-payment-service-1  | 2026-11-30T20:51:25.592Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=30550aca-7563-4b48-9be4-0774f499ef83 amountCents=12550 offset=68
-payment-service-1  | 2026-11-30T20:51:25.626Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8b0f7ac1-8b34-47bc-9fb5-66218a8ca330 amountCents=12550 offset=69
-payment-service-1  | 2026-11-30T20:51:25.659Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8a1b195c-d709-481d-994e-7ccc2aa1b8fb amountCents=12550 offset=70
-payment-service-1  | 2026-11-30T20:51:25.701Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=32b97716-b69f-4d19-9891-b905ed14ea70 amountCents=12550 offset=71
-payment-service-1  | 2026-11-30T20:51:25.736Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d4c22443-8abb-43b5-8082-456f284aebf3 amountCents=12550 offset=72
-payment-service-1  | 2026-11-30T20:51:25.763Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=30d2a061-687a-4aaa-82da-75f2203d83f0 amountCents=12550 offset=73
-payment-service-1  | 2026-11-30T20:51:25.792Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=439c810d-2c03-44ce-bd93-f1d985621f85 amountCents=12550 offset=74
-payment-service-1  | 2026-11-30T20:51:26.294Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b4301687-fd93-42cb-a0d4-5a71710105b3 amountCents=12550 offset=75
-payment-service-1  | 2026-11-30T20:51:26.324Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=dec9df6b-810e-4303-a586-e8c12737556b amountCents=12550 offset=76
-payment-service-1  | 2026-11-30T20:51:26.343Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=988ca6f0-c0f9-4640-9822-a0db92736abb amountCents=12550 offset=77
-payment-service-1  | 2026-11-30T20:51:26.371Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4d015800-7d06-4d92-bf18-af9acf6e6470 amountCents=12550 offset=78
-payment-service-1  | 2026-11-30T20:51:26.381Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b182ccb6-e104-4e2c-8396-d4341dc2c5bf amountCents=12550 offset=79
-payment-service-1  | 2026-11-30T20:51:26.398Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=a7935778-d657-4a98-958c-c3a298f41a8a amountCents=12550 offset=80
+payment-service-1  | 2026-11-30T21:01:59.017Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=430d0360-718e-43d9-a7e5-edbaa72e334a amountCents=12550 offset=19
+payment-service-1  | 2026-11-30T21:01:59.108Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=430d0360-718e-43d9-a7e5-edbaa72e334a already processed offset=20
+payment-service-1  | 2026-11-30T21:01:59.142Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3637676b-4b62-40c2-9283-cd83e553e8f9 amountCents=12550 offset=21
+payment-service-1  | 2026-11-30T21:01:59.173Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=148437d6-8f07-43b2-aa0d-75ab7ad3cea6 amountCents=12550 offset=22
+payment-service-1  | 2026-11-30T21:01:59.203Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=651e3c17-3af1-4736-a07e-aa5d720e3513 amountCents=12550 offset=23
+payment-service-1  | 2026-11-30T21:01:59.249Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=af4d52f1-710d-493b-af31-cf34d651d3c1 amountCents=12550 offset=24
+payment-service-1  | 2026-11-30T21:01:59.271Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=082aa04c-d164-4d9e-a57a-7c49e331def1 amountCents=12550 offset=25
+payment-service-1  | 2026-11-30T21:01:59.298Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3fdc7f6c-23aa-4c24-a0b0-e2d794187505 amountCents=12550 offset=26
+payment-service-1  | 2026-11-30T21:01:59.324Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=571d2935-1a84-43ba-aea9-3d9ce852be5d amountCents=12550 offset=27
+payment-service-1  | 2026-11-30T21:01:59.360Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=18425105-8a66-4c08-a1f6-e8ad65e1f256 amountCents=12550 offset=28
+payment-service-1  | 2026-11-30T21:01:59.393Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=125c3dc4-409a-4cd3-ac33-3c24897950c9 amountCents=12550 offset=29
+payment-service-1  | 2026-11-30T21:01:59.439Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=83565808-ee51-4564-ad17-340f11c3fcda amountCents=12550 offset=30
+payment-service-1  | 2026-11-30T21:01:59.497Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=0e6f7c03-180d-4950-a977-db64a439337e amountCents=12550 offset=31
+payment-service-1  | 2026-11-30T21:01:59.541Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d6b0c1a1-3b87-4c7c-a3d7-4802b504e562 amountCents=12550 offset=32
+payment-service-1  | 2026-11-30T21:01:59.569Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=6a15d81e-07a1-42df-9c60-bcb227b201e5 amountCents=12550 offset=33
+payment-service-1  | 2026-11-30T21:01:59.610Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=1ceef893-64ad-4abe-96d4-2678a21f9fa6 amountCents=12550 offset=34
+payment-service-1  | 2026-11-30T21:01:59.646Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e15cd0c7-c420-4209-89ae-f1b78bcbc94e amountCents=12550 offset=35
+payment-service-1  | 2026-11-30T21:01:59.690Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=cd4a736d-6b71-4caa-a95c-acfea64d3d07 amountCents=12550 offset=36
+payment-service-1  | 2026-11-30T21:01:59.713Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=11a7a2e8-8720-47db-af23-7ceb892b37ee amountCents=12550 offset=37
+payment-service-1  | 2026-11-30T21:01:59.736Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2fdedab8-1cf6-482a-af5f-3a2c99ec3d9b amountCents=12550 offset=38
+payment-service-1  | 2026-11-30T21:01:59.771Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2c1ece1d-c387-403f-b157-c59ac2ed39d6 amountCents=12550 offset=39
+payment-service-1  | 2026-11-30T21:01:59.803Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4ee758b9-5687-486a-a5a2-8d95fefb4eaf amountCents=12550 offset=40
+payment-service-1  | 2026-11-30T21:01:59.878Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=11103c8e-624f-4557-ac25-283370a15d90 amountCents=12550 offset=41
+payment-service-1  | 2026-11-30T21:01:59.901Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=45e73348-9f9c-4719-823c-b2344c98b81d amountCents=12550 offset=42
+payment-service-1  | 2026-11-30T21:01:59.930Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=55b59710-d539-4272-b08d-c13a0e95f4c3 amountCents=12550 offset=43
+payment-service-1  | 2026-11-30T21:01:59.952Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=a6d96df3-4bb7-4c86-86c1-6e9d652e5266 amountCents=12550 offset=44
+payment-service-1  | 2026-11-30T21:02:00.401Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=86b83076-533c-470c-8fd2-323fd6a3547b amountCents=12550 offset=45
+payment-service-1  | 2026-11-30T21:02:00.429Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=13f36835-aaed-4e2c-ba21-32fef8bd7f4f amountCents=12550 offset=46
+payment-service-1  | 2026-11-30T21:02:00.448Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=1f453d05-a3f3-4607-9aea-097193c45eb5 amountCents=12550 offset=47
+payment-service-1  | 2026-11-30T21:02:00.475Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=086ed24d-b42f-463e-8a5e-9b68bbd64d68 amountCents=12550 offset=48
+payment-service-1  | 2026-11-30T21:02:00.496Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8a5a092d-8aa7-437c-b8f1-1a4f0a5062d9 amountCents=12550 offset=49
+payment-service-1  | 2026-11-30T21:02:00.512Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d9ad4717-0646-4972-8ae4-f6a182c63163 amountCents=12550 offset=50
+payment-service-1  | 2026-11-30T21:02:00.532Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=dba18836-d2da-45f4-8e52-7564e1356f6c amountCents=12550 offset=51
+payment-service-1  | 2026-11-30T21:02:00.565Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=f34fbbae-c746-4d56-8e06-ad529642841c amountCents=12550 offset=52
+payment-service-1  | 2026-11-30T21:02:00.601Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b21b9bbe-43b1-447a-8bd7-491d4553a110 amountCents=12550 offset=53
+payment-service-1  | 2026-11-30T21:02:00.641Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=4d22e085-a946-40ed-be44-2d921b3c6e30 amountCents=12550 offset=54
+payment-service-1  | 2026-11-30T21:02:00.657Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=821442fa-c3e7-4961-9b9c-aaf3140359aa amountCents=12550 offset=55
+payment-service-1  | 2026-11-30T21:02:00.678Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=79f9f91b-0f0e-4087-9c9b-31955dbdfc16 amountCents=12550 offset=56
+payment-service-1  | 2026-11-30T21:02:00.692Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=00ef3f70-784f-4215-8591-634d74824324 amountCents=12550 offset=57
+payment-service-1  | 2026-11-30T21:02:00.710Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=55ce339e-2615-4e7e-814c-15b9fbc178a8 amountCents=12550 offset=58
+payment-service-1  | 2026-11-30T21:02:00.731Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=aa6dda9d-654e-4511-94e2-50bdfcf84afc amountCents=12550 offset=59
+payment-service-1  | 2026-11-30T21:02:00.746Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=39fbcfcd-73eb-4679-9a2c-6e5079ddd2f3 amountCents=12550 offset=60
+payment-service-1  | 2026-11-30T21:02:00.764Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=80c4b753-65fa-4351-846b-83d7eac58f00 amountCents=12550 offset=61
+payment-service-1  | 2026-11-30T21:02:00.787Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=3d7b142b-fee4-4c10-9d00-0545192a320f amountCents=12550 offset=62
+payment-service-1  | 2026-11-30T21:02:00.811Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=6c322b3c-23ee-4f25-9d47-8727f68c3cc0 amountCents=12550 offset=63
+payment-service-1  | 2026-11-30T21:02:00.834Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=21e7ac3a-3697-4224-9bd9-9b5d588ac373 amountCents=12550 offset=64
+payment-service-1  | 2026-11-30T21:02:00.857Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=fefd340b-cfbb-4e8d-aeaf-5ef861e63e61 amountCents=12550 offset=65
+payment-service-1  | 2026-11-30T21:02:00.875Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b137057a-3ebf-439d-ab25-4306aed7e064 amountCents=12550 offset=66
+payment-service-1  | 2026-11-30T21:02:00.888Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2de5d0f4-9c58-4dbc-b655-98813b328695 amountCents=12550 offset=67
+payment-service-1  | 2026-11-30T21:02:00.913Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2a0ba205-374c-4b76-986f-55018ebf96f6 amountCents=12550 offset=68
+payment-service-1  | 2026-11-30T21:02:00.921Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=09ee72d1-0964-4b69-a3ce-d1dadb00540e amountCents=12550 offset=69
+payment-service-1  | 2026-11-30T21:02:01.427Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=0cacf441-e094-4e86-8393-207642cfb607 amountCents=12550 offset=70
+payment-service-1  | 2026-11-30T21:02:01.439Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=949a4931-feaf-468a-9cb6-e9069210c517 amountCents=12550 offset=71
+payment-service-1  | 2026-11-30T21:02:01.453Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=2de1a946-a57f-4727-ba1e-ef61e7f85cf9 amountCents=12550 offset=72
+payment-service-1  | 2026-11-30T21:02:01.469Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=0ca01ea7-25e0-4640-ad1a-ef7193f139a6 amountCents=12550 offset=73
+payment-service-1  | 2026-11-30T21:02:01.484Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=fe744cfd-4cef-49b1-9603-44ae4cd72b49 amountCents=12550 offset=74
+payment-service-1  | 2026-11-30T21:02:01.497Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=d6969797-974c-4756-9990-ebd667a4a406 amountCents=12550 offset=75
+payment-service-1  | 2026-11-30T21:02:01.522Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=7b41ce81-e40b-4461-b737-4c6bfd84841a amountCents=12550 offset=76
+payment-service-1  | 2026-11-30T21:02:01.538Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=e5c9b0ea-d136-4523-a1e7-bc3d885c9c80 amountCents=12550 offset=77
+payment-service-1  | 2026-11-30T21:02:01.560Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=b2e2150b-59bd-4016-9823-3aff6d9485c3 amountCents=12550 offset=78
+payment-service-1  | 2026-11-30T21:02:01.583Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=8dbed8ee-0344-45c9-b066-f4ee52515cae amountCents=12550 offset=79
+payment-service-1  | 2026-11-30T21:02:01.595Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : PAYMENT_RECORDED orderId=fedb09a8-c889-4234-87cf-fb17602ef7fa amountCents=12550 offset=80
