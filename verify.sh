@@ -3,10 +3,11 @@ set -euo pipefail
 namespace="${LAB4_NAMESPACE:-lab4-environment}"
 port="${INGRESS_PORT:-8088}"
 base="http://127.0.0.1:$port"
+host="${LAB4_HOST:-api.local}"
 for endpoint in /api/v1/actuator/health /api/v1/payments/stats; do
   ready=0
   for _ in $(seq 1 36); do
-    code="$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: api.local' "$base$endpoint" || true)"
+    code="$(curl -s -o /dev/null -w '%{http_code}' -H "Host: $host" "$base$endpoint" || true)"
     if [[ "$code" == 200 ]]; then ready=1; break; fi
     sleep 5
   done

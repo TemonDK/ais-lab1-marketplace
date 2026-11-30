@@ -5,6 +5,7 @@ orderService:
   tag: "1.0.0"
   replicaCount: 1
   port: 8083
+  servicePort: 80
   resources:
     requests: {cpu: 50m, memory: 256Mi}
     limits: {cpu: 500m, memory: 512Mi}
@@ -13,6 +14,7 @@ paymentService:
   tag: "1.0.0"
   replicaCount: 1
   port: 8084
+  servicePort: 80
   resources:
     requests: {cpu: 50m, memory: 256Mi}
     limits: {cpu: 500m, memory: 512Mi}
@@ -35,6 +37,9 @@ ingress:
   enabled: true
   className: traefik
   host: api.local
+  orderPath: /api/v1/orders
+  paymentPath: /api/v1/payments
+  healthPath: /api/v1/actuator/health
   port: 8088
 hpa:
   enabled: false
@@ -47,6 +52,8 @@ pdb:
 kafka:
   enabled: true
   replicaCount: 1
+  service:
+    ports: {client: 9092}
   podDisruptionBudget: {enabled: false}
   auth:
     client: {enabled: false}

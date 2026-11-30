@@ -5,7 +5,7 @@ metadata:
   labels:
     {{- include "app.labels" . | nindent 4 }}
 data:
-  KAFKA_BOOTSTRAP_SERVERS: {{ include "app.fullname" . }}-kafka:9092
+  KAFKA_BOOTSTRAP_SERVERS: {{ include "app.fullname" . }}-kafka:{{ .Values.kafka.service.ports.client }}
   SCHEMA_REGISTRY_URL: http://{{ include "app.fullname" . }}-schema-registry:{{ .Values.schemaRegistry.port }}
   SERVER_SERVLET_CONTEXT_PATH: /api/v1
   MANAGEMENT_ENDPOINT_HEALTH_PROBES_ENABLED: "true"

@@ -66,6 +66,8 @@ jobs:
           grep -q 'gateway_502_503_504' evidence/lab4/k6-load.log
           kubectl -n lab4-environment get pods -o wide > evidence/lab4/pods.log
           kubectl -n lab4-environment get hpa -o wide >> evidence/lab4/hpa-poll.log
+      - name: Wait for HPA cooldown and return to minimum
+        run: bash scripts/lab4/wait-scale-down.sh
       - name: Publish measured evidence and Lab 4 tag
         run: |
           set -euo pipefail
@@ -76,9 +78,12 @@ jobs:
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
-          if ! git rev-parse lab4-complete >/dev/null 2>&1; then
-            git tag -a lab4-complete -m 'Лабораторная работа №4: Kubernetes и Helm, проверены нагрузка и HPA'
-            git push origin lab4-complete
+          if old_tag=$(git rev-parse refs/tags/lab4-complete 2>/dev/null); then
+            git tag -fa lab4-complete -m 'Лабораторная работа №4: Kubernetes, Helm, HPA и проверенный cooldown'
+            git push --force-with-lease=refs/tags/lab4-complete:$old_tag origin refs/tags/lab4-complete
+          else
+            git tag -a lab4-complete -m 'Лабораторная работа №4: Kubernetes, Helm, HPA и проверенный cooldown'
+            git push origin refs/tags/lab4-complete
           fi
       - name: Failure diagnostics
         if: failure()

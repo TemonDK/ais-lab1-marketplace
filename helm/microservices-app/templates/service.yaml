@@ -10,7 +10,7 @@ spec:
   selector: {app: {{ $name }}-service, app.kubernetes.io/instance: {{ $root.Release.Name }}}
   ports:
     - name: http
-      port: 80
+      port: {{ $s.servicePort | default 80 }}
       targetPort: http
 ---
 {{- end }}
