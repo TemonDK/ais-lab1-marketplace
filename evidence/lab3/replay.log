@@ -9,19 +9,19 @@ payment-service-1  |  =========|_|==============|___/=/_/_/_/
 payment-service-1  | 
 payment-service-1  |  :: Spring Boot ::               (v3.4.13)
 payment-service-1  | 
-payment-service-1  | 2026-11-29T20:47:43.733Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Starting PaymentApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by root in /app)
-payment-service-1  | 2026-11-29T20:47:43.736Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : No active profile set, falling back to 1 default profile: "default"
-payment-service-1  | 2026-11-29T20:47:46.014Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
-payment-service-1  | 2026-11-29T20:47:46.031Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-payment-service-1  | 2026-11-29T20:47:46.032Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
-payment-service-1  | 2026-11-29T20:47:46.067Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-payment-service-1  | 2026-11-29T20:47:46.068Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2247 ms
-payment-service-1  | 2026-11-29T20:47:46.556Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-payment-service-1  | 2026-11-29T20:47:46.942Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5f9f3e58
-payment-service-1  | 2026-11-29T20:47:46.944Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-payment-service-1  | 2026-11-29T20:47:48.514Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-payment-service-1  | 2026-11-29T20:47:48.781Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
-payment-service-1  | 2026-11-29T20:47:48.845Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
+payment-service-1  | 2026-11-30T20:38:46.866Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Starting PaymentApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/app/app.jar started by ? in /app)
+payment-service-1  | 2026-11-30T20:38:46.868Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : No active profile set, falling back to 1 default profile: "default"
+payment-service-1  | 2026-11-30T20:38:48.634Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+payment-service-1  | 2026-11-30T20:38:48.650Z  INFO 1 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+payment-service-1  | 2026-11-30T20:38:48.651Z  INFO 1 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+payment-service-1  | 2026-11-30T20:38:48.680Z  INFO 1 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+payment-service-1  | 2026-11-30T20:38:48.681Z  INFO 1 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1748 ms
+payment-service-1  | 2026-11-30T20:38:48.850Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+payment-service-1  | 2026-11-30T20:38:49.011Z  INFO 1 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@172f4514
+payment-service-1  | 2026-11-30T20:38:49.013Z  INFO 1 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+payment-service-1  | 2026-11-30T20:38:49.623Z  INFO 1 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+payment-service-1  | 2026-11-30T20:38:49.715Z  INFO 1 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+payment-service-1  | 2026-11-30T20:38:49.765Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : ConsumerConfig values: 
 payment-service-1  | 	allow.auto.create.topics = true
 payment-service-1  | 	auto.commit.interval.ms = 5000
 payment-service-1  | 	auto.include.jmx.reporter = true
@@ -120,8 +120,8 @@ payment-service-1  | 	ssl.truststore.password = null
 payment-service-1  | 	ssl.truststore.type = JKS
 payment-service-1  | 	value.deserializer = class io.confluent.kafka.serializers.KafkaAvroDeserializer
 payment-service-1  | 
-payment-service-1  | 2026-11-29T20:47:48.890Z  INFO 1 --- [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
-payment-service-1  | 2026-11-29T20:47:49.116Z  INFO 1 --- [           main] i.c.k.s.KafkaAvroDeserializerConfig      : KafkaAvroDeserializerConfig values: 
+payment-service-1  | 2026-11-30T20:38:49.809Z  INFO 1 --- [           main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+payment-service-1  | 2026-11-30T20:38:49.905Z  INFO 1 --- [           main] i.c.k.s.KafkaAvroDeserializerConfig      : KafkaAvroDeserializerConfig values: 
 payment-service-1  | 	auto.register.schemas = true
 payment-service-1  | 	avro.reflection.allow.null = false
 payment-service-1  | 	avro.use.logical.type.converters = false
@@ -190,101 +190,104 @@ payment-service-1  | 	use.latest.with.metadata = null
 payment-service-1  | 	use.schema.id = -1
 payment-service-1  | 	value.subject.name.strategy = class io.confluent.kafka.serializers.subject.TopicNameStrategy
 payment-service-1  | 
-payment-service-1  | 2026-11-29T20:47:49.641Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : These configurations '[schema.registry.url, specific.avro.reader]' were supplied but are not used yet.
-payment-service-1  | 2026-11-29T20:47:49.646Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
-payment-service-1  | 2026-11-29T20:47:49.649Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
-payment-service-1  | 2026-11-29T20:47:49.649Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1795985269643
-payment-service-1  | 2026-11-29T20:47:49.685Z  INFO 1 --- [           main] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Subscribed to topic(s): order-created
-payment-service-1  | 2026-11-29T20:47:49.754Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Started PaymentApplication in 6.586 seconds (process running for 7.193)
-payment-service-1  | 2026-11-29T20:47:50.076Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
-payment-service-1  | 2026-11-29T20:47:50.085Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-2:29092 (id: 2147483645 rack: null)
-payment-service-1  | 2026-11-29T20:47:50.088Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
-payment-service-1  | 2026-11-29T20:47:50.104Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Request joining group due to: need to re-join with the given member-id: consumer-payment-group-1-97d95f2e-63f0-443d-9627-e5cadb01e52b
-payment-service-1  | 2026-11-29T20:47:50.105Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
-payment-service-1  | 2026-11-29T20:47:50.109Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully joined group with generation Generation{generationId=3, memberId='consumer-payment-group-1-97d95f2e-63f0-443d-9627-e5cadb01e52b', protocol='range'}
-payment-service-1  | 2026-11-29T20:47:50.116Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Finished assignment for group at generation 3: {consumer-payment-group-1-97d95f2e-63f0-443d-9627-e5cadb01e52b=Assignment(partitions=[order-created-0])}
-payment-service-1  | 2026-11-29T20:47:50.124Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully synced group in generation Generation{generationId=3, memberId='consumer-payment-group-1-97d95f2e-63f0-443d-9627-e5cadb01e52b', protocol='range'}
-payment-service-1  | 2026-11-29T20:47:50.125Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Notifying assignor about the new Assignment(partitions=[order-created-0])
-payment-service-1  | 2026-11-29T20:47:50.128Z  INFO 1 --- [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Adding newly assigned partitions: order-created-0
-payment-service-1  | 2026-11-29T20:47:50.135Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition order-created-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-2:29092 (id: 2 rack: null)], epoch=1}}
-payment-service-1  | 2026-11-29T20:47:50.137Z  INFO 1 --- [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : payment-group: partitions assigned: [order-created-0]
-payment-service-1  | 2026-11-29T20:47:50.484Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=365a8bb7-8317-44f5-8047-d758b8c176d0 already processed offset=0
-payment-service-1  | 2026-11-29T20:47:50.495Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cfe72127-3e19-42c5-8d3b-48ec5725c007 already processed offset=1
-payment-service-1  | 2026-11-29T20:47:50.504Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f522a718-e9ae-4e29-8a6b-6b6a070d7c91 already processed offset=2
-payment-service-1  | 2026-11-29T20:47:50.512Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=a696fad0-445e-4c4e-a241-7318eb271062 already processed offset=3
-payment-service-1  | 2026-11-29T20:47:50.524Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=9c124aad-592b-482e-8eda-2bd0adc04415 already processed offset=4
-payment-service-1  | 2026-11-29T20:47:50.533Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c509fade-fb2a-4a04-9fb9-771b5aacbac0 already processed offset=5
-payment-service-1  | 2026-11-29T20:47:50.543Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=8eff9e6e-142b-4b9e-bdb3-28a2113de156 already processed offset=6
-payment-service-1  | 2026-11-29T20:47:50.556Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f8952c1d-49d9-45c1-a762-49424d4df61d already processed offset=7
-payment-service-1  | 2026-11-29T20:47:50.564Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=66d0c8f2-1468-4822-a634-bfa52a6c41df already processed offset=8
-payment-service-1  | 2026-11-29T20:47:50.572Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=319d1f92-ad57-4a95-baf9-7097dfddbc23 already processed offset=9
-payment-service-1  | 2026-11-29T20:47:50.580Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=521970c9-cdd3-42ad-b5dc-d5aa77b30843 already processed offset=10
-payment-service-1  | 2026-11-29T20:47:50.590Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=58a016fe-9676-45dc-b641-af0e59d2c341 already processed offset=11
-payment-service-1  | 2026-11-29T20:47:50.599Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=657fa551-cff9-42d1-a861-d339a3127173 already processed offset=12
-payment-service-1  | 2026-11-29T20:47:50.608Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=a4363f97-9061-40c0-b85f-7207aaec3c67 already processed offset=13
-payment-service-1  | 2026-11-29T20:47:50.619Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=515255d3-7dbb-4294-a268-5a51020b35fc already processed offset=14
-payment-service-1  | 2026-11-29T20:47:50.629Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=4449e493-e6da-4ce6-aef7-5c879d9d038f already processed offset=15
-payment-service-1  | 2026-11-29T20:47:50.635Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=e0e52f00-58ed-4c5e-b6d9-6521caa01f7a already processed offset=16
-payment-service-1  | 2026-11-29T20:47:50.640Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=4115a5ba-bb2f-495e-a3f9-9345ce64ca98 already processed offset=17
-payment-service-1  | 2026-11-29T20:47:50.645Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f4c66b7b-4b09-4fad-9130-eb3ce1aa39b9 already processed offset=18
-payment-service-1  | 2026-11-29T20:47:50.652Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0d84d1b7-54f0-46f0-ac4b-4080dadfe9e0 already processed offset=19
-payment-service-1  | 2026-11-29T20:47:50.658Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=1cd3ba41-6a45-4c42-8030-40c86ebff22e already processed offset=20
-payment-service-1  | 2026-11-29T20:47:50.665Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=3d7ac133-5447-4693-a2f0-1677dabaae52 already processed offset=21
-payment-service-1  | 2026-11-29T20:47:50.671Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=3412eac3-2aeb-473b-ab41-2a58ef2e4ef9 already processed offset=22
-payment-service-1  | 2026-11-29T20:47:50.675Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=59e5f946-0ef4-4bee-bb2d-53772e5ec289 already processed offset=23
-payment-service-1  | 2026-11-29T20:47:50.680Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cc91f961-8141-4fac-ba8f-d92f33541c0b already processed offset=24
-payment-service-1  | 2026-11-29T20:47:50.685Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c3cc46d9-0096-432c-b85e-6318912c5bab already processed offset=25
-payment-service-1  | 2026-11-29T20:47:50.691Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=538ddac1-b54c-48db-9dae-93862f69cb4e already processed offset=26
-payment-service-1  | 2026-11-29T20:47:50.705Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c53e9670-fb72-4b50-861d-dd5498082ff7 already processed offset=27
-payment-service-1  | 2026-11-29T20:47:50.711Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7c9d2c1c-c222-40b1-9204-72994f25f3eb already processed offset=28
-payment-service-1  | 2026-11-29T20:47:50.721Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cf1add2a-d42a-4654-8bce-d09be657234b already processed offset=29
-payment-service-1  | 2026-11-29T20:47:50.729Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=593c57b9-a83a-44ce-a6b6-5639701d7df7 already processed offset=30
-payment-service-1  | 2026-11-29T20:47:50.738Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=6853b96c-da54-409d-a8d2-863dd6713e52 already processed offset=31
-payment-service-1  | 2026-11-29T20:47:50.748Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7f34c88c-0384-4136-b33d-206b48d46b17 already processed offset=32
-payment-service-1  | 2026-11-29T20:47:50.754Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=1c170281-2794-46e9-bd9c-ff171fb2866f already processed offset=33
-payment-service-1  | 2026-11-29T20:47:50.762Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7f9ea6c9-3ad8-47af-935c-5a5cfa293302 already processed offset=34
-payment-service-1  | 2026-11-29T20:47:50.771Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=b78b6bb4-527c-45cb-9246-e83b6ff0dd36 already processed offset=35
-payment-service-1  | 2026-11-29T20:47:50.778Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5f3cc5c4-4680-4e35-bbfb-ae1a01a53c32 already processed offset=36
-payment-service-1  | 2026-11-29T20:47:50.793Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5dcb5e62-1462-4d88-82e7-fb736473423b already processed offset=37
-payment-service-1  | 2026-11-29T20:47:50.803Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=20b3944a-75a8-4831-889f-67a14a652595 already processed offset=38
-payment-service-1  | 2026-11-29T20:47:50.814Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f14339f2-9c13-4635-a930-562c131c1b0a already processed offset=39
-payment-service-1  | 2026-11-29T20:47:50.823Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5b1c3144-cf36-4ade-9408-8a2a01d3af68 already processed offset=40
-payment-service-1  | 2026-11-29T20:47:50.829Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=d18fe0fe-6af1-4670-b855-1a8525c3778a already processed offset=41
-payment-service-1  | 2026-11-29T20:47:50.837Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=755e5989-52cc-4e09-983f-cb8261ee1537 already processed offset=42
-payment-service-1  | 2026-11-29T20:47:50.842Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5aa4fb01-67c5-4025-ad85-f8494b9197e9 already processed offset=43
-payment-service-1  | 2026-11-29T20:47:50.849Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=50b7fb92-539a-462f-9561-92b33a3a453d already processed offset=44
-payment-service-1  | 2026-11-29T20:47:50.853Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=d812da5f-86f3-4d05-bbf6-1474ec9ea685 already processed offset=45
-payment-service-1  | 2026-11-29T20:47:50.860Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=11728858-c90b-471c-a38c-d4019fd68e7d already processed offset=46
-payment-service-1  | 2026-11-29T20:47:50.867Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=4ded82a9-295e-4612-ab1e-a0f82eb20174 already processed offset=47
-payment-service-1  | 2026-11-29T20:47:50.872Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=1cd4432b-3a7d-45f2-8209-52827023dac9 already processed offset=48
-payment-service-1  | 2026-11-29T20:47:50.877Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cd5ad59c-a330-416f-bea4-f7459685c34c already processed offset=49
-payment-service-1  | 2026-11-29T20:47:50.882Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cdb4f3dc-66a1-4876-9c08-f9f1eb7c1b31 already processed offset=50
-payment-service-1  | 2026-11-29T20:47:50.889Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=adecd7d4-6523-46cd-9c04-eb50c0d176f7 already processed offset=51
-payment-service-1  | 2026-11-29T20:47:50.897Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=abf3f254-9d2e-497c-96e2-2d61b59a163f already processed offset=52
-payment-service-1  | 2026-11-29T20:47:50.905Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7d375f44-dc08-4f98-b7de-18870a0f80e3 already processed offset=53
-payment-service-1  | 2026-11-29T20:47:50.911Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=3f2ae55e-cef5-4bb2-ac52-0921cfe144bd already processed offset=54
-payment-service-1  | 2026-11-29T20:47:50.922Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=16d6fdfc-3bde-4480-afb0-2950b16b5c60 already processed offset=55
-payment-service-1  | 2026-11-29T20:47:50.930Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=60432e03-a29d-42ed-8507-1717d4bdaa31 already processed offset=56
-payment-service-1  | 2026-11-29T20:47:50.936Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=badec3f3-aeb9-4e44-8b5c-033011e4ef50 already processed offset=57
-payment-service-1  | 2026-11-29T20:47:50.942Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=9045ca22-9b1c-4b37-ba0a-02cf3d3c914a already processed offset=58
-payment-service-1  | 2026-11-29T20:47:50.950Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=abc3aef5-3275-4d3d-aaa5-017a05a9ee2d already processed offset=59
-payment-service-1  | 2026-11-29T20:47:50.957Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=64a3d2a8-4050-4be6-91ef-a805d28a0049 already processed offset=60
-payment-service-1  | 2026-11-29T20:47:50.979Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=28f5d17c-ed40-4e6c-aeaf-6e1ecc5bcdd6 already processed offset=61
-payment-service-1  | 2026-11-29T20:47:50.989Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=81e586d8-c3bc-4498-93cc-21436a354997 already processed offset=62
-payment-service-1  | 2026-11-29T20:47:50.997Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=faa7c0eb-b81d-48da-927b-243eb4a7bb39 already processed offset=63
-payment-service-1  | 2026-11-29T20:47:51.003Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=8d72d2e1-7662-4c1d-970b-3e0d89f1ce1d already processed offset=64
-payment-service-1  | 2026-11-29T20:47:51.015Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=08a1b1de-482b-4725-813b-0657c5c3cd24 already processed offset=65
-payment-service-1  | 2026-11-29T20:47:51.024Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=74e55b87-49cb-472b-bc9f-65de1b39a746 already processed offset=66
-payment-service-1  | 2026-11-29T20:47:51.029Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=8400dbb8-cb6d-4e2e-89a6-f12329e66503 already processed offset=67
-payment-service-1  | 2026-11-29T20:47:51.036Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=05c9e408-bead-42e4-bf3f-e393779631b1 already processed offset=68
-payment-service-1  | 2026-11-29T20:47:51.040Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=947b02ab-1b58-424a-bf35-a60648283944 already processed offset=69
-payment-service-1  | 2026-11-29T20:47:51.052Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=366ad47d-f803-4836-9ec9-3b7c93369079 already processed offset=70
-payment-service-1  | 2026-11-29T20:47:51.058Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c0a36fdf-3e37-4746-88bf-ac4d6e29d937 already processed offset=71
-payment-service-1  | 2026-11-29T20:47:51.079Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=a1c4f2d8-2ffd-4c06-9166-d654699228de already processed offset=72
-payment-service-1  | 2026-11-29T20:47:51.092Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=3f32cc54-ea05-4d10-ad81-0781e75e4429 already processed offset=73
-payment-service-1  | 2026-11-29T20:47:51.106Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=b164666c-c861-4122-9826-8a5b0df25dea already processed offset=74
-payment-service-1  | 2026-11-29T20:47:51.113Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7572b747-773b-4f81-8980-1c706a2a432c already processed offset=75
-payment-service-1  | 2026-11-29T20:47:51.118Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=14f523a6-c505-451a-8254-9d5a95dad1e2 already processed offset=76
-payment-service-1  | 2026-11-29T20:47:51.124Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=352135ec-a44e-44bd-bac0-8c024b2161ea already processed offset=77
-payment-service-1  | 2026-11-29T20:47:51.129Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=ebb42478-9020-4fc3-a918-b9d2e6c27f8a already processed offset=78
-payment-service-1  | 2026-11-29T20:47:51.134Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=67ea9cda-2e3d-4298-b903-647f670c0fa8 already processed offset=79
+payment-service-1  | 2026-11-30T20:38:50.178Z  INFO 1 --- [           main] o.a.k.clients.consumer.ConsumerConfig    : These configurations '[schema.registry.url, specific.avro.reader]' were supplied but are not used yet.
+payment-service-1  | 2026-11-30T20:38:50.180Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka version: 3.8.1
+payment-service-1  | 2026-11-30T20:38:50.180Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka commitId: 70d6ff42debf7e17
+payment-service-1  | 2026-11-30T20:38:50.180Z  INFO 1 --- [           main] o.a.kafka.common.utils.AppInfoParser     : Kafka startTimeMs: 1796071130179
+payment-service-1  | 2026-11-30T20:38:50.201Z  INFO 1 --- [           main] o.a.k.c.c.internals.LegacyKafkaConsumer  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Subscribed to topic(s): order-created
+payment-service-1  | 2026-11-30T20:38:50.264Z  INFO 1 --- [           main] edu.temondk.payment.PaymentApplication   : Started PaymentApplication in 4.061 seconds (process running for 4.664)
+payment-service-1  | 2026-11-30T20:38:50.570Z  INFO 1 --- [ntainer#0-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Cluster ID: 9WnbYbfxSjuM3E6tPZqsJg
+payment-service-1  | 2026-11-30T20:38:50.573Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Discovered group coordinator kafka-1:29092 (id: 2147483646 rack: null)
+payment-service-1  | 2026-11-30T20:38:50.576Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
+payment-service-1  | 2026-11-30T20:38:50.591Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Request joining group due to: need to re-join with the given member-id: consumer-payment-group-1-dfc4dcc6-e46b-4c5c-a5d6-cca0f09aba87
+payment-service-1  | 2026-11-30T20:38:50.591Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] (Re-)joining group
+payment-service-1  | 2026-11-30T20:38:50.609Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully joined group with generation Generation{generationId=3, memberId='consumer-payment-group-1-dfc4dcc6-e46b-4c5c-a5d6-cca0f09aba87', protocol='range'}
+payment-service-1  | 2026-11-30T20:38:50.620Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Finished assignment for group at generation 3: {consumer-payment-group-1-dfc4dcc6-e46b-4c5c-a5d6-cca0f09aba87=Assignment(partitions=[order-created-0])}
+payment-service-1  | 2026-11-30T20:38:50.635Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Successfully synced group in generation Generation{generationId=3, memberId='consumer-payment-group-1-dfc4dcc6-e46b-4c5c-a5d6-cca0f09aba87', protocol='range'}
+payment-service-1  | 2026-11-30T20:38:50.635Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Notifying assignor about the new Assignment(partitions=[order-created-0])
+payment-service-1  | 2026-11-30T20:38:50.639Z  INFO 1 --- [ntainer#0-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-payment-group-1, groupId=payment-group] Adding newly assigned partitions: order-created-0
+payment-service-1  | 2026-11-30T20:38:50.654Z  INFO 1 --- [ntainer#0-0-C-1] o.a.k.c.c.internals.ConsumerUtils        : Setting offset for partition order-created-0 to the committed offset FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka-1:29092 (id: 1 rack: null)], epoch=1}}
+payment-service-1  | 2026-11-30T20:38:50.659Z  INFO 1 --- [ntainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : payment-group: partitions assigned: [order-created-0]
+payment-service-1  | 2026-11-30T20:38:50.748Z  INFO 1 --- [nio-8084-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+payment-service-1  | 2026-11-30T20:38:50.749Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+payment-service-1  | 2026-11-30T20:38:50.751Z  INFO 1 --- [nio-8084-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+payment-service-1  | 2026-11-30T20:38:51.111Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=83966cb5-9e1f-4229-897f-32b83bd91368 already processed offset=0
+payment-service-1  | 2026-11-30T20:38:51.125Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=33c188ef-e5eb-44b6-9083-cf5966707e5e already processed offset=1
+payment-service-1  | 2026-11-30T20:38:51.132Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=4d25e88e-f8f1-4842-a1b8-fa4456da7193 already processed offset=2
+payment-service-1  | 2026-11-30T20:38:51.138Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5dedb13c-5e9f-4f31-b4b0-154cfc4e3aae already processed offset=3
+payment-service-1  | 2026-11-30T20:38:51.146Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=449bb06c-cced-4fcd-9845-f555448a8179 already processed offset=4
+payment-service-1  | 2026-11-30T20:38:51.152Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=11825c54-38a6-40d3-9d36-154f2ccf478a already processed offset=5
+payment-service-1  | 2026-11-30T20:38:51.162Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7de47a0c-1ce3-4fca-8cf5-02b6b41e38c9 already processed offset=6
+payment-service-1  | 2026-11-30T20:38:51.170Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=fccc5184-1e31-4d94-8774-3f072af60e0f already processed offset=7
+payment-service-1  | 2026-11-30T20:38:51.181Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=b830ffca-7af7-46a2-8540-caa64660f6a3 already processed offset=8
+payment-service-1  | 2026-11-30T20:38:51.190Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=ec591c1c-06b2-43dc-bf09-e2a66bbd8e92 already processed offset=9
+payment-service-1  | 2026-11-30T20:38:51.196Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=2dcf0e80-16b0-4334-a14a-223922adcb14 already processed offset=10
+payment-service-1  | 2026-11-30T20:38:51.203Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=e3d6249f-a91d-4863-9d9f-1d8b961e3415 already processed offset=11
+payment-service-1  | 2026-11-30T20:38:51.210Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=75e4444a-f98a-4cc8-a131-49720aada5bf already processed offset=12
+payment-service-1  | 2026-11-30T20:38:51.219Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=b865725b-b87a-4e9d-82af-8f656fea2fc0 already processed offset=13
+payment-service-1  | 2026-11-30T20:38:51.229Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c198eefa-93a9-4985-96d5-0af58aadf985 already processed offset=14
+payment-service-1  | 2026-11-30T20:38:51.236Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7a14fe57-2d14-4fbc-b0a3-76fd9dc8ec74 already processed offset=15
+payment-service-1  | 2026-11-30T20:38:51.249Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c4f2abac-b59d-4d46-8b8e-553a6ee0c6bc already processed offset=16
+payment-service-1  | 2026-11-30T20:38:51.255Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=20709198-021f-4855-894c-206883527da4 already processed offset=17
+payment-service-1  | 2026-11-30T20:38:51.263Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=3544e97f-8335-47d1-9e0a-ab1ea3cca0de already processed offset=18
+payment-service-1  | 2026-11-30T20:38:51.267Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=421d0fb8-6e7f-4fba-b140-07dcd1ec6792 already processed offset=19
+payment-service-1  | 2026-11-30T20:38:51.272Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0e923d52-77c7-4f52-b3a3-122ad42d1251 already processed offset=20
+payment-service-1  | 2026-11-30T20:38:51.279Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=670aa020-768c-4eaf-b7f3-ad76b51a6de0 already processed offset=21
+payment-service-1  | 2026-11-30T20:38:51.282Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=b36c3e2c-edb7-4bcc-ad9f-0f89f197da7b already processed offset=22
+payment-service-1  | 2026-11-30T20:38:51.289Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=548bbf0d-7c16-4e33-a0d2-08a4129842b9 already processed offset=23
+payment-service-1  | 2026-11-30T20:38:51.293Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=64758bda-a948-4ac8-bb28-8f6554f819b9 already processed offset=24
+payment-service-1  | 2026-11-30T20:38:51.296Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=6fcdeaa6-c6f2-455e-8e29-55fb780b46cf already processed offset=25
+payment-service-1  | 2026-11-30T20:38:51.303Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=ad0a1058-4733-4805-a11f-661c8209770e already processed offset=26
+payment-service-1  | 2026-11-30T20:38:51.306Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0c8160cc-0201-481d-95b0-2874ac8bb672 already processed offset=27
+payment-service-1  | 2026-11-30T20:38:51.310Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0eac1571-8d59-4f92-8ec0-0fa27a2a9516 already processed offset=28
+payment-service-1  | 2026-11-30T20:38:51.313Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=876f762e-cf34-4276-bbd2-6222a5832586 already processed offset=29
+payment-service-1  | 2026-11-30T20:38:51.316Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7ae974ba-d17b-46a9-9fdc-828bdc05123a already processed offset=30
+payment-service-1  | 2026-11-30T20:38:51.319Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=212ffdce-f5aa-4da9-82af-0ed47da414d4 already processed offset=31
+payment-service-1  | 2026-11-30T20:38:51.322Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=99e7209d-40ee-44f4-96ea-46a56e18e82d already processed offset=32
+payment-service-1  | 2026-11-30T20:38:51.326Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=284a75b1-bf2c-461f-a2dd-ce598c5e8363 already processed offset=33
+payment-service-1  | 2026-11-30T20:38:51.329Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7906184d-780e-4eed-85c2-0c54c98eeb4f already processed offset=34
+payment-service-1  | 2026-11-30T20:38:51.333Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=fbe7222d-4b59-4113-addd-1d624ed3524d already processed offset=35
+payment-service-1  | 2026-11-30T20:38:51.336Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=76c94a38-50a7-4f06-ab75-f572ea89fa4a already processed offset=36
+payment-service-1  | 2026-11-30T20:38:51.340Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=6ee78dec-a2b7-428f-b725-90e80e7f13d7 already processed offset=37
+payment-service-1  | 2026-11-30T20:38:51.344Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=aea9eb59-6056-481c-be87-0a9dc82a9205 already processed offset=38
+payment-service-1  | 2026-11-30T20:38:51.348Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=fd4b3483-bf16-4be6-8382-abe159de8f97 already processed offset=39
+payment-service-1  | 2026-11-30T20:38:51.352Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=857ba1c9-ae9d-4e3c-90b4-47fd5057fe59 already processed offset=40
+payment-service-1  | 2026-11-30T20:38:51.356Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=bde7f148-98a9-4eef-9c34-35759209c284 already processed offset=41
+payment-service-1  | 2026-11-30T20:38:51.359Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cf493c81-3a89-4308-94cd-48481720a6c1 already processed offset=42
+payment-service-1  | 2026-11-30T20:38:51.362Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5d539f29-9afd-4d6a-a229-55ff2a8878af already processed offset=43
+payment-service-1  | 2026-11-30T20:38:51.366Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=da3aeefa-3cb3-43a2-9a71-fc62dee15e67 already processed offset=44
+payment-service-1  | 2026-11-30T20:38:51.370Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=cd499637-0993-4d2e-a448-1216836180d6 already processed offset=45
+payment-service-1  | 2026-11-30T20:38:51.376Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f145e7d2-2f45-485d-ad34-76ccc9bfedea already processed offset=46
+payment-service-1  | 2026-11-30T20:38:51.382Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=07248915-0e1a-4cb0-8046-b31bc93186ea already processed offset=47
+payment-service-1  | 2026-11-30T20:38:51.390Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0e913c33-ead6-40e9-80f9-d0cf0a6054d0 already processed offset=48
+payment-service-1  | 2026-11-30T20:38:51.395Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=9872102e-ee30-4a82-9a40-379b896b5c7b already processed offset=49
+payment-service-1  | 2026-11-30T20:38:51.398Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f3d3e233-d385-4ddb-9cc4-7d0172e21168 already processed offset=50
+payment-service-1  | 2026-11-30T20:38:51.401Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=461fe066-fa49-4b9d-a9a7-974b7aa36871 already processed offset=51
+payment-service-1  | 2026-11-30T20:38:51.403Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7025c632-1f3e-4a53-b009-4936ee374a83 already processed offset=52
+payment-service-1  | 2026-11-30T20:38:51.406Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=2e89ffbd-5f34-42a0-b7e0-5b442cb2a136 already processed offset=53
+payment-service-1  | 2026-11-30T20:38:51.412Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=d702d847-efbc-4384-adef-10721c174681 already processed offset=54
+payment-service-1  | 2026-11-30T20:38:51.416Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=46a9de6e-1c35-4089-8711-e22b764c4e47 already processed offset=55
+payment-service-1  | 2026-11-30T20:38:51.419Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=581eb96b-2952-491f-a3a4-ad6490f0facd already processed offset=56
+payment-service-1  | 2026-11-30T20:38:51.422Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=4000965c-8788-4f90-b8f2-106bb4d98b70 already processed offset=57
+payment-service-1  | 2026-11-30T20:38:51.424Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=f84833a7-2edb-49ca-abd3-8658f2d916f6 already processed offset=58
+payment-service-1  | 2026-11-30T20:38:51.427Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=a18f4ca5-6ad2-431e-93d3-ce0455477cec already processed offset=59
+payment-service-1  | 2026-11-30T20:38:51.429Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=41796c28-d17d-485c-945b-13984b96f985 already processed offset=60
+payment-service-1  | 2026-11-30T20:38:51.431Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=078381b5-ad3c-4457-a84b-653bf2924041 already processed offset=61
+payment-service-1  | 2026-11-30T20:38:51.435Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=2a49d358-0a31-4de9-a395-2e6acb4d9ae4 already processed offset=62
+payment-service-1  | 2026-11-30T20:38:51.438Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=6382a5db-4bb4-4379-a39b-15ce9e0553d8 already processed offset=63
+payment-service-1  | 2026-11-30T20:38:51.441Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=5173e925-4a9b-4915-befe-2b5821a28db3 already processed offset=64
+payment-service-1  | 2026-11-30T20:38:51.443Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=a79ede04-27cd-4308-9dfa-b9aed08ba770 already processed offset=65
+payment-service-1  | 2026-11-30T20:38:51.446Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=c9246783-0263-408c-8c5d-62a1431b0740 already processed offset=66
+payment-service-1  | 2026-11-30T20:38:51.448Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=2498bc9e-b5b4-4d5b-86ff-3fc663232d1f already processed offset=67
+payment-service-1  | 2026-11-30T20:38:51.450Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=2d2082a8-07d9-446d-9cae-b01bdc12e88f already processed offset=68
+payment-service-1  | 2026-11-30T20:38:51.452Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=38021f06-7a55-40b8-94cb-a25b84c12c38 already processed offset=69
+payment-service-1  | 2026-11-30T20:38:51.457Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=eab48d99-ad4a-4ae1-8fb6-2cfa7250f847 already processed offset=70
+payment-service-1  | 2026-11-30T20:38:51.463Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=ecc61571-8931-44cd-a782-a7e0d70dcf42 already processed offset=71
+payment-service-1  | 2026-11-30T20:38:51.466Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=22eb6706-dbfd-4f34-89cf-423d67d79a7d already processed offset=72
+payment-service-1  | 2026-11-30T20:38:51.469Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=8ad6d420-f1fc-4543-a5c3-d87286ff6b14 already processed offset=73
+payment-service-1  | 2026-11-30T20:38:51.471Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0da628e2-bcf0-40a5-bb89-e4d5f0279ed7 already processed offset=74
+payment-service-1  | 2026-11-30T20:38:51.475Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=7107ffdc-b610-4979-9f42-f4ad7cbc8178 already processed offset=75
+payment-service-1  | 2026-11-30T20:38:51.478Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=678adf66-65c0-4fcc-9204-9b9132119673 already processed offset=76
+payment-service-1  | 2026-11-30T20:38:51.482Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=4575102a-3115-4dbd-b8f6-e94bb995119b already processed offset=77
+payment-service-1  | 2026-11-30T20:38:51.485Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=99733740-da05-479a-8c96-a61e86723e5c already processed offset=78
+payment-service-1  | 2026-11-30T20:38:51.490Z  INFO 1 --- [ntainer#0-0-C-1] edu.temondk.payment.PaymentConsumer      : REPLAY_SKIP orderId=0a648727-0834-4661-988c-d5a66b22de78 already processed offset=79
