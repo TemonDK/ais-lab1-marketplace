@@ -1,28 +1,28 @@
 BEFORE CHAOS
-Topic: order-created	TopicId: VpBPClT9RxmR4p1wm35YgA	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
-	Topic: order-created	Partition: 0	Leader: 3	Replicas: 3,1,2	Isr: 3,1,2	Elr: 	LastKnownElr: 
-CLUSTER_OK RF=3 minISR=2 currentISR=3 leader=3
+Topic: order-created	TopicId: fFitePTtTDyeSDlVIV3rlw	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
+	Topic: order-created	Partition: 0	Leader: 1	Replicas: 1,2,3	Isr: 1,2,3	Elr: 	LastKnownElr: 
+CLUSTER_OK RF=3 minISR=2 currentISR=3 leader=1
 SCHEMA_OK subject=order-created-value id=1 compatibility=BACKWARD
 KAFKA_UI_OK http://localhost:8085/
 evidence/lab3/cluster-before.png: PNG image data, 1600 x 1000, 8-bit/color RGB, non-interlaced
 evidence/lab3/schema-backward.png: PNG image data, 1600 x 1000, 8-bit/color RGB, non-interlaced
 PAYMENTS_BEFORE=0
-KILL_LEADER=kafka-3 (SIGKILL) while load is still active
-Topic: order-created	TopicId: VpBPClT9RxmR4p1wm35YgA	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
-	Topic: order-created	Partition: 0	Leader: 1	Replicas: 3,1,2	Isr: 1,2	Elr: 	LastKnownElr: 
-CLUSTER_OK RF=3 minISR=2 currentISR=2 leader=1
+KILL_LEADER=kafka-1 (SIGKILL) while load is still active
+Topic: order-created	TopicId: fFitePTtTDyeSDlVIV3rlw	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
+	Topic: order-created	Partition: 0	Leader: 2	Replicas: 1,2,3	Isr: 2,3	Elr: 	LastKnownElr: 
+CLUSTER_OK RF=3 minISR=2 currentISR=2 leader=2
 SCHEMA_OK subject=order-created-value id=2 compatibility=BACKWARD
 KAFKA_UI_OK http://localhost:8085/
 evidence/lab3/leader-failed.png: PNG image data, 1600 x 1000, 8-bit/color RGB, non-interlaced
 LOAD_ACCEPTED=80
-Topic: order-created	TopicId: VpBPClT9RxmR4p1wm35YgA	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
-	Topic: order-created	Partition: 0	Leader: 1	Replicas: 3,1,2	Isr: 1,2,3	Elr: 	LastKnownElr: 
-CLUSTER_OK RF=3 minISR=2 currentISR=3 leader=1
+Topic: order-created	TopicId: fFitePTtTDyeSDlVIV3rlw	PartitionCount: 1	ReplicationFactor: 3	Configs: min.insync.replicas=2
+	Topic: order-created	Partition: 0	Leader: 2	Replicas: 1,2,3	Isr: 2,3,1	Elr: 	LastKnownElr: 
+CLUSTER_OK RF=3 minISR=2 currentISR=3 leader=2
 SCHEMA_OK subject=order-created-value id=2 compatibility=BACKWARD
 KAFKA_UI_OK http://localhost:8085/
 evidence/lab3/cluster-recovered.png: PNG image data, 1600 x 1000, 8-bit/color RGB, non-interlaced
 CHAOS_OK accepted=80 recorded=80 (no accepted order lost)
 REPLAY_BEFORE=80
 
-GROUP                          TOPIC                          PARTITION  NEW-OFFSET     payment-group                  order-created                  0          0              REPLAY_OK records_before=80 records_after=80 duplicates_skipped=80
+GROUP                          TOPIC                          PARTITION  NEW-OFFSET     payment-group                  order-created                  0          0              REPLAY_OK records_before=80 records_after=80 duplicates_skipped=81
 evidence/lab3/after-replay.png: PNG image data, 1600 x 1000, 8-bit/color RGB, non-interlaced
