@@ -1,0 +1,13 @@
+{{- if .Values.pdb.enabled }}
+{{- range $name := list "order" "payment" }}
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: {{ include "app.fullname" $ }}-{{ $name }}-service
+spec:
+  maxUnavailable: {{ $.Values.pdb.maxUnavailable | quote }}
+  selector:
+    matchLabels: {app: {{ $name }}-service, app.kubernetes.io/instance: {{ $.Release.Name }}}
+---
+{{- end }}
+{{- end }}

@@ -7,13 +7,14 @@
 
 ## Навигация по лабораторным
 
-Это один проект, который развивается от архитектурной модели к коду. Ссылка на `main` открывает текущее состояние. Теги `lab1-complete`, `lab2-complete` и `lab3-complete` сохраняют состояние проекта на момент сдачи каждой работы.
+Это один проект, который развивается от архитектурной модели к коду. Ссылка на `main` открывает текущее состояние. Теги `lab1-complete`, `lab2-complete`, `lab3-complete` и `lab4-complete` сохраняют состояние проекта на момент сдачи каждой работы.
 
 | Работа | Что проверять | Состояние на момент сдачи | Материалы |
 | --- | --- | --- | --- |
 | № 1 | Архитектура, контексты и решения | [Открыть ЛР № 1](https://github.com/TemonDK/ais-lab1-marketplace/tree/lab1-complete) | [Диаграммы](docs/architecture/), [ADR](docs/adr/), SVG в `evidence/` |
 | № 2 | Два сервиса, OpenAPI, шлюз, Pact и Docker Compose | [Открыть ЛР № 2](https://github.com/TemonDK/ais-lab1-marketplace/tree/lab2-complete) | [Отчёт ЛР № 2](README.md#лабораторная-работа--2-контрактное-взаимодействие-catalog-и-cart), [контракт](docs/api/openapi.yaml), [код](src/), [тесты](tests/), [логи](evidence/) |
 | № 3 | Kafka, Avro, отказ лидера и Replay | [Открыть ЛР № 3](https://github.com/TemonDK/ais-lab1-marketplace/tree/lab3-complete) | [Описание и запуск](README.md#лабораторная-работа--3-события-заказов-и-отказоустойчивость-kafka), [схема](docs/schema/OrderCreatedEvent.avsc), [код](src/), [доказательства](evidence/lab3/) |
+| № 4 | Kubernetes, Helm, Ingress, HPA, отказ пода | [Открыть ЛР № 4](https://github.com/TemonDK/ais-lab1-marketplace/tree/lab4-complete) | [Запуск и результаты](README.md#лабораторная-работа--4-kubernetes-и-helm), [чарт](helm/microservices-app/), [нагрузка](tests/load/lab4.js), [доказательства](evidence/lab4/) |
 
 При проверке конкретной работы открывайте соответствующий тег: так изменения следующих лабораторных не меняют уже сданный результат. Для следующих работ таблица дополняется новой строкой, а новые файлы размещаются по структуре их методичек.
 
@@ -231,3 +232,35 @@ make down            # остановка с сохранением томов �
 Результаты фактического прогона публикуются в [`evidence/lab3/`](evidence/lab3/): `cluster-before.log`, `after-failure.log`, `recovered.log`, `chaos-replay.log`, `load.log`, `offset-reset.log`, `replay.log`, `processing.log`, `docker-compose-ps.log`. Снимки `cluster-before.png`, `schema-backward.png`, `leader-failed.png`, `cluster-recovered.png`, `after-replay.png` сделаны из Kafka UI во время того же запуска; `replay-terminal.png` показывает реальный вывод в терминале после сброса offset. Сгенерированные логи CI показывают команды и итоги без придуманных результатов. Контрольная метка `lab3-complete` создаётся только после успешного сценария в GitHub Actions. Ссылка для сдачи: эта метка репозитория.
 
 **Вывод:** сервис заказа может принять заказ и пережить краткий отказ Kafka без потери записи для отправки. Репликация с ISR не меньше двух сохраняет подтверждённые события при падении одного брокера; повторное чтение старых событий не удваивает условные записи Payment.
+
+
+## Лабораторная работа № 4. Kubernetes и Helm
+
+**Цель:** перенести сервисы заказов и платежей из Docker Compose в Kubernetes, описать развертывание Helm-чартом и проверить масштабирование и непрерывность обслуживания.
+
+### Состав и запуск
+
+Вход: `Ingress (api.local:8088) → Service → Deployment` для Order/Payment. Два PostgreSQL и Schema Registry находятся в том же пространстве имен; Kafka подключена как внешняя зависимость зонтичного Helm-чарта (CloudPirates Kafka, официальный образ Apache). Контракт Avro и бизнес-код лабораторной № 3 не менялись. В локальном k3d образы собираются Docker и загружаются командой `k3d image import`, поэтому публичный реестр не требуется. Traefik и Metrics Server входят в k3s, который запускает k3d. Системные дополнения Kubernetes находятся в `kube-system`, все ресурсы приложения и его зависимостей находятся строго в `lab4-environment`.
+
+Требуется Linux или WSL2, запущенный Docker и установленные `k3d`, `kubectl`, `helm`, `make`, `curl`. На компьютере с ресурсами не менее 4 CPU и 8 ГиБ ОЗУ из корня репозитория запустить:
+
+```bash
+make deploy
+./verify.sh
+make payment-logs
+```
+
+`make deploy` создает k3d-кластер и Ingress-порт `8088`, собирает два многоэтапных образа с `USER 1001`, импортирует их в кластер, скачивает внешний Kafka-чарт, проверяет Helm, устанавливает профиль prod и вызывает `verify.sh`. Повторный запуск обновляет Helm-релиз. Для профиля разработки: `LAB4_PROFILE=dev make deploy`. Профиль dev не содержит HPA/PDB; prod задает Order min=2, max=5, CPU=60%, PDB 25% и Kafka из 3 брокеров. Параметры образов, портов, CPU, памяти и маршрута находятся в `helm/microservices-app/values*.yaml`. Перед независимым рендерингом чарта: `helm dependency update helm/microservices-app`; архив Kafka уже также сохранен в `charts/`. Корневой `verify.sh` ждёт HTTP 200 от `/api/v1/actuator/health` и `/api/v1/payments/stats` через Ingress, а также все поды в Running/Ready. Пример запроса:
+
+```bash
+curl -H 'Host: api.local' http://127.0.0.1:8088/api/v1/payments/stats
+curl -H 'Host: api.local' -H 'Content-Type: application/json' \
+  -d '{"buyerId":"student-1","amountCents":1000}' \
+  http://127.0.0.1:8088/api/v1/orders
+kubectl -n lab4-environment get hpa --watch
+kubectl -n lab4-environment top pods
+```
+
+Нагрузка: `tests/load/lab4.js` (50 виртуальных пользователей, 30 с разгона, 120 с удержания, 30 с снижения). CI выполняет ее через `grafana/k6`, на 95-й секунде удаляет одну реплику Order и требует ноль HTTP 502/503/504 и ноль ошибочных запросов. При росте HPA свыше двух реплик снимается **настоящий** экран двух параллельных терминалов (k6 и `kubectl get hpa --watch`); текстовые логи нагрузки, CPU, HPA и проверки сохраняются в `evidence/lab4/`. Уменьшение числа реплик после нагрузки запаздывает из-за штатного окна стабилизации HPA. Сводные журналы Payment доступны через `make payment-logs` (`kubectl logs -l app=payment-service --tail=50`). Удаление лабораторного кластера: `k3d cluster delete lab4`, удаление только приложения: `kubectl delete namespace lab4-environment`.
+
+**Граница результата:** PostgreSQL здесь запущен с временным диском `emptyDir` и одной репликой на базу. Это стенд для проверки Kubernetes и HPA, а не долговременное промышленное хранение заказов; при удалении пода БД данные потеряются. PDB защищает только от добровольного выселения подов, а доступность при принудительном удалении Order проверяется нагрузочным опытом. Не следует трактовать этот опыт как гарантию отсутствия простоя при потере узла, базы данных или самого кластера.

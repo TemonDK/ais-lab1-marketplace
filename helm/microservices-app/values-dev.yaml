@@ -1,0 +1,10 @@
+orderService:
+  replicaCount: 1
+paymentService:
+  replicaCount: 1
+kafka:
+  replicaCount: 1
+hpa:
+  enabled: false
+pdb:
+  enabled: false

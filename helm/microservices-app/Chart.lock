@@ -1,0 +1,6 @@
+dependencies:
+- name: kafka
+  repository: oci://registry-1.docker.io/cloudpirates
+  version: 0.3.0
+digest: sha256:6af9d5acfaed81d5f93655865b5e3b3ca947f9c7d95c395353ac55522ab77935
+generated: "2026-11-30T21:30:49.656592142+01:00"

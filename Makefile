@@ -23,9 +23,9 @@ pact:
 	mvn -B -pl src/cart-service test
 	mvn -B -pl src/catalog-service test
 
-.PHONY: deploy verify-cluster load chaos replay logs
+.PHONY: deploy verify-cluster load chaos replay logs payment-logs
 deploy:
-	docker compose up -d --build
+	bash scripts/lab4/deploy.sh
 
 verify-cluster:
 	bash scripts/lab3/verify-cluster.sh 3
@@ -41,3 +41,6 @@ replay:
 
 logs:
 	docker compose logs --no-color --follow order-service payment-service
+
+payment-logs:
+	bash scripts/lab4/logs.sh

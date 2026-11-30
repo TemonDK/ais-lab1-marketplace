@@ -1,0 +1,20 @@
+orderService:
+  replicaCount: 2
+  resources:
+    requests: {cpu: 20m, memory: 256Mi}
+    limits: {cpu: 500m, memory: 512Mi}
+paymentService:
+  replicaCount: 2
+schemaRegistry:
+  topicReplicationFactor: 3
+kafka:
+  replicaCount: 3
+  podDisruptionBudget: {enabled: true, minAvailable: "51%"}
+hpa:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 60
+pdb:
+  enabled: true
+  maxUnavailable: "25%"

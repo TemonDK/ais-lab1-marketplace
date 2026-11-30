@@ -1,0 +1,16 @@
+{{- range $name, $s := dict "order" .Values.orderService "payment" .Values.paymentService }}
+{{- $root := $ }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "app.fullname" $root }}-{{ $name }}-service
+  labels:
+    {{- include "app.labels" $root | nindent 4 }}
+spec:
+  selector: {app: {{ $name }}-service, app.kubernetes.io/instance: {{ $root.Release.Name }}}
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+---
+{{- end }}

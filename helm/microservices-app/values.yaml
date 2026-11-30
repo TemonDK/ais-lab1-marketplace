@@ -1,0 +1,61 @@
+nameOverride: ""
+imagePullPolicy: IfNotPresent
+orderService:
+  image: lab4/order-service
+  tag: "1.0.0"
+  replicaCount: 1
+  port: 8083
+  resources:
+    requests: {cpu: 50m, memory: 256Mi}
+    limits: {cpu: 500m, memory: 512Mi}
+paymentService:
+  image: lab4/payment-service
+  tag: "1.0.0"
+  replicaCount: 1
+  port: 8084
+  resources:
+    requests: {cpu: 50m, memory: 256Mi}
+    limits: {cpu: 500m, memory: 512Mi}
+database:
+  image: postgres:16-alpine
+  port: 5432
+  username: marketplace
+  password: marketplace
+  resources:
+    requests: {cpu: 20m, memory: 64Mi}
+    limits: {cpu: 200m, memory: 256Mi}
+schemaRegistry:
+  image: confluentinc/cp-schema-registry:7.9.4
+  port: 8081
+  topicReplicationFactor: 1
+  resources:
+    requests: {cpu: 50m, memory: 256Mi}
+    limits: {cpu: 500m, memory: 512Mi}
+ingress:
+  enabled: true
+  className: traefik
+  host: api.local
+  port: 8088
+hpa:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 60
+pdb:
+  enabled: false
+  maxUnavailable: "25%"
+kafka:
+  enabled: true
+  replicaCount: 1
+  podDisruptionBudget: {enabled: false}
+  auth:
+    client: {enabled: false}
+    interBroker: {enabled: false}
+    controller: {enabled: false}
+  heapOpts: "-Xms256m -Xmx384m"
+  persistence:
+    enabled: true
+    size: 2Gi
+  resources:
+    requests: {cpu: 50m, memory: 512Mi}
+    limits: {cpu: 600m, memory: 1Gi}

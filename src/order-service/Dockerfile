@@ -7,5 +7,6 @@ RUN mvn -B -ntp -f src/order-service/pom.xml package -DskipTests
 FROM eclipse-temurin:21-jre
 WORKDIR /app
 COPY --from=build /build/src/order-service/target/order-service-1.0.0.jar app.jar
+USER 1001
 EXPOSE 8083
 ENTRYPOINT ["java","-jar","/app/app.jar"]

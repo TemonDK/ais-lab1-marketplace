@@ -1,0 +1,60 @@
+{{- range $name, $s := dict "order" .Values.orderService "payment" .Values.paymentService }}
+{{- $root := $ }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "app.fullname" $root }}-{{ $name }}-service
+  labels:
+    {{- include "app.labels" $root | nindent 4 }}
+spec:
+  {{- if not $root.Values.hpa.enabled }}
+  replicas: {{ $s.replicaCount }}
+  {{- else }}
+  replicas: {{ max $s.replicaCount $root.Values.hpa.minReplicas }}
+  {{- end }}
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  selector:
+    matchLabels: {app: {{ $name }}-service, app.kubernetes.io/instance: {{ $root.Release.Name }}}
+  template:
+    metadata:
+      labels: {app: {{ $name }}-service, app.kubernetes.io/instance: {{ $root.Release.Name }}}
+    spec:
+      terminationGracePeriodSeconds: 35
+      containers:
+        - name: {{ $name }}-service
+          image: {{ required "Service image is required" $s.image }}:{{ required "Service tag is required" $s.tag }}
+          imagePullPolicy: {{ $root.Values.imagePullPolicy }}
+          ports: [{name: http, containerPort: {{ $s.port }}}]
+          envFrom:
+            - configMapRef: {name: {{ include "app.fullname" $root }}-config}
+          env:
+            - name: DB_URL
+              value: jdbc:postgresql://{{ include "app.fullname" $root }}-{{ $name }}-db:{{ $root.Values.database.port }}/{{ if eq $name "order" }}orders{{ else }}payments{{ end }}
+            - name: DB_USER
+              value: {{ $root.Values.database.username | quote }}
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: {{ include "app.fullname" $root }}-db-secret, key: password}
+            - name: JAVA_TOOL_OPTIONS
+              value: "-XX:MaxRAMPercentage=65 -XX:ActiveProcessorCount=2"
+          resources:
+            {{- toYaml $s.resources | nindent 12 }}
+          startupProbe:
+            httpGet: {path: /api/v1/actuator/health/liveness, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 40
+          livenessProbe:
+            httpGet: {path: /api/v1/actuator/health/liveness, port: http}
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          readinessProbe:
+            httpGet: {path: /api/v1/actuator/health/readiness, port: http}
+            periodSeconds: 5
+            timeoutSeconds: 3
+            failureThreshold: 3
+---
+{{- end }}

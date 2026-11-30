@@ -1,0 +1,50 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: {{ include "app.fullname" . }}-db-secret
+type: Opaque
+stringData:
+  password: {{ required "database.password is required" .Values.database.password | quote }}
+---
+{{- range $name, $dbName := dict "order" "orders" "payment" "payments" }}
+{{- $root := $ }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "app.fullname" $root }}-{{ $name }}-db
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: {{ $name }}-db, app.kubernetes.io/instance: {{ $root.Release.Name }}}
+  template:
+    metadata:
+      labels: {app: {{ $name }}-db, app.kubernetes.io/instance: {{ $root.Release.Name }}}
+    spec:
+      containers:
+        - name: postgres
+          image: {{ $root.Values.database.image }}
+          ports: [{name: postgres, containerPort: {{ $root.Values.database.port }}}]
+          env:
+            - {name: POSTGRES_DB, value: {{ $dbName }}}
+            - {name: POSTGRES_USER, value: {{ $root.Values.database.username }}}
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: {{ include "app.fullname" $root }}-db-secret, key: password}
+          resources:
+            {{- toYaml $root.Values.database.resources | nindent 12 }}
+          readinessProbe:
+            exec: {command: ["sh", "-c", "pg_isready -U $POSTGRES_USER -d $POSTGRES_DB"]}
+            periodSeconds: 5
+            timeoutSeconds: 3
+          volumeMounts: [{name: data, mountPath: /var/lib/postgresql/data}]
+      volumes: [{name: data, emptyDir: {}}]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "app.fullname" $root }}-{{ $name }}-db
+spec:
+  selector: {app: {{ $name }}-db, app.kubernetes.io/instance: {{ $root.Release.Name }}}
+  ports: [{port: {{ $root.Values.database.port }}, targetPort: postgres}]
+---
+{{- end }}

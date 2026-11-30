@@ -1,0 +1,97 @@
+name: Lab 4 Kubernetes, Helm, HPA and chaos
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lab4.yml'
+      - 'helm/**'
+      - 'src/order-service/Dockerfile'
+      - 'src/payment-service/Dockerfile'
+      - 'scripts/lab4/**'
+      - 'tests/load/lab4.js'
+      - 'verify.sh'
+      - 'Makefile'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install pinned local cluster and Helm tools
+        run: |
+          set -euo pipefail
+          curl -fsSL https://github.com/k3d-io/k3d/releases/download/v5.8.3/k3d-linux-amd64 -o /tmp/k3d
+          curl -fsSL https://dl.k8s.io/release/v1.32.11/bin/linux/amd64/kubectl -o /tmp/kubectl
+          curl -fsSL https://get.helm.sh/helm-v3.17.3-linux-amd64.tar.gz -o /tmp/helm.tar.gz
+          tar -xzf /tmp/helm.tar.gz -C /tmp linux-amd64/helm
+          sudo install -m 755 /tmp/k3d /usr/local/bin/k3d
+          sudo install -m 755 /tmp/kubectl /usr/local/bin/kubectl
+          sudo install -m 755 /tmp/linux-amd64/helm /usr/local/bin/helm
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xterm xvfb imagemagick fonts-dejavu-core
+      - name: Lint both Helm profiles and preserve rendered manifests
+        run: |
+          set -euo pipefail
+          helm dependency update helm/microservices-app
+          helm lint helm/microservices-app -f helm/microservices-app/values-dev.yaml
+          helm lint helm/microservices-app -f helm/microservices-app/values-prod.yaml
+          mkdir -p evidence/lab4
+          helm template app helm/microservices-app -n lab4-environment -f helm/microservices-app/values-dev.yaml > evidence/lab4/helm-dev.yaml
+          helm template app helm/microservices-app -n lab4-environment -f helm/microservices-app/values-prod.yaml > evidence/lab4/helm-prod.yaml
+          if grep -Eq '^kind: (HorizontalPodAutoscaler|PodDisruptionBudget)$' evidence/lab4/helm-dev.yaml; then exit 1; fi
+          grep -q '^kind: HorizontalPodAutoscaler$' evidence/lab4/helm-prod.yaml
+          grep -q '^kind: PodDisruptionBudget$' evidence/lab4/helm-prod.yaml
+      - name: Build, deploy into Kubernetes and check Ingress
+        run: make deploy
+      - name: Load, scale, delete pod and capture live evidence
+        run: xvfb-run -a -s '-screen 0 1700x900x24' bash scripts/lab4/capture-ui.sh
+      - name: Check Avro delivery and replica metrics
+        run: |
+          set -euo pipefail
+          curl -fsS -H 'Host: api.local' http://127.0.0.1:8088/api/v1/payments/stats | tee evidence/lab4/payment-stats.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          count = json.loads(Path('evidence/lab4/payment-stats.json').read_text())['recordedPayments']
+          assert count > 0, 'No Avro orders delivered to Payment'
+          print('Recorded payments:', count)
+          PY
+          grep -q 'PAYMENT_RECORDED' evidence/lab4/payment-logs.log
+          grep -q 'gateway_502_503_504' evidence/lab4/k6-load.log
+          kubectl -n lab4-environment get pods -o wide > evidence/lab4/pods.log
+          kubectl -n lab4-environment get hpa -o wide >> evidence/lab4/hpa-poll.log
+      - name: Publish measured evidence and Lab 4 tag
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evidence/lab4/
+          git commit -m 'test(lab4): проверка Helm, HPA и удаления пода [skip ci]'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+          if ! git rev-parse lab4-complete >/dev/null 2>&1; then
+            git tag -a lab4-complete -m 'Лабораторная работа №4: Kubernetes и Helm, проверены нагрузка и HPA'
+            git push origin lab4-complete
+          fi
+      - name: Failure diagnostics
+        if: failure()
+        run: |
+          mkdir -p evidence/lab4
+          kubectl -n lab4-environment get all -o wide > evidence/lab4/failure-status.log 2>&1 || true
+          kubectl -n lab4-environment get events --sort-by=.lastTimestamp > evidence/lab4/failure-events.log 2>&1 || true
+          kubectl -n lab4-environment describe pods > evidence/lab4/failure-pods.log 2>&1 || true
+          kubectl -n lab4-environment logs -l app=order-service --tail=100 --max-log-requests=10 > evidence/lab4/failure-order.log 2>&1 || true
+          kubectl -n lab4-environment logs -l app=schema-registry --tail=100 > evidence/lab4/failure-schema.log 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab4-diagnostics
+          path: evidence/lab4/
+          if-no-files-found: ignore
