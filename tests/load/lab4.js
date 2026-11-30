@@ -20,6 +20,7 @@ export default function () {
     buyerId: `lab4-${__VU}-${__ITER}`, amountCents: 1000,
   }), { headers: { Host: 'api.local', 'Content-Type': 'application/json' }, timeout: '10s' });
   if ([502, 503, 504].includes(res.status)) gatewayErrors.add(1);
+  if (res.status !== 201) console.error(`HTTP ${res.status} at ${new Date().toISOString()}: ${String(res.body).slice(0, 200)}`);
   check(res, { 'order created (201)': r => r.status === 201 });
   sleep(1);
 }

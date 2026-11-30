@@ -50,7 +50,7 @@ jobs:
       - name: Build, deploy into Kubernetes and check Ingress
         run: make deploy
       - name: Load, scale, delete pod and capture live evidence
-        run: xvfb-run -a -s '-screen 0 1700x900x24' bash scripts/lab4/capture-ui.sh
+        run: xvfb-run -a -s '-screen 0 2000x900x24' bash scripts/lab4/capture-ui.sh
       - name: Check Avro delivery and replica metrics
         run: |
           set -euo pipefail

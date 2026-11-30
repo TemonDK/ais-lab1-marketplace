@@ -6,9 +6,9 @@ mkdir -p evidence/lab4
 namespace="${LAB4_NAMESPACE:-lab4-environment}"
 : > evidence/lab4/hpa-watch.log
 : > evidence/lab4/k6-load.log
-xterm -title 'k6 load through Ingress' -fa 'DejaVu Sans Mono' -fs 12 -geometry 97x42+5+5 \
+xterm -title 'k6 load through Ingress' -fa 'DejaVu Sans Mono' -fs 10 -geometry 132x42+5+5 \
   -e bash -lc 'tail -n +1 -f evidence/lab4/k6-load.log' &
-xterm -title 'kubectl get hpa --watch' -fa 'DejaVu Sans Mono' -fs 12 -geometry 97x42+850+5 \
+xterm -title 'kubectl get hpa --watch' -fa 'DejaVu Sans Mono' -fs 10 -geometry 132x42+1000+5 \
   -e bash -lc "kubectl -n $namespace get hpa --watch | tee evidence/lab4/hpa-watch.log" &
 sleep 4
 # host networking reaches k3d's published Ingress port on the runner
@@ -24,7 +24,7 @@ for second in $(seq 1 210); do
     replicas="$(kubectl -n "$namespace" get hpa app-order-service -o jsonpath='{.status.currentReplicas}')"
     if [[ "$replicas" =~ ^[0-9]+$ ]] && (( replicas > 2 && captured == 0 )); then
       sleep 3
-      import -display localhost:99 -window root evidence/lab4/hpa-load.png 2>/dev/null || import -window root evidence/lab4/hpa-load.png
+      import -window root evidence/lab4/hpa-load.png
       captured=1
     fi
   fi

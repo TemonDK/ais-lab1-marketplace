@@ -21,7 +21,7 @@ spec:
     metadata:
       labels: {app: {{ $name }}-service, app.kubernetes.io/instance: {{ $root.Release.Name }}}
     spec:
-      terminationGracePeriodSeconds: 35
+      terminationGracePeriodSeconds: 50
       containers:
         - name: {{ $name }}-service
           image: {{ required "Service image is required" $s.image }}:{{ required "Service tag is required" $s.tag }}
@@ -39,6 +39,10 @@ spec:
                 secretKeyRef: {name: {{ include "app.fullname" $root }}-db-secret, key: password}
             - name: JAVA_TOOL_OPTIONS
               value: "-XX:MaxRAMPercentage=65 -XX:ActiveProcessorCount=2"
+          lifecycle:
+            preStop:
+              exec:
+                command: ["/bin/sh", "-c", "sleep 15"]
           resources:
             {{- toYaml $s.resources | nindent 12 }}
           startupProbe:
